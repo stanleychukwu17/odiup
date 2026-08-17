@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"free9ja/api/internal/utils"
+	"odiup/api/internal/utils"
 
 	"github.com/joho/godotenv"
 )
@@ -41,26 +41,10 @@ type R2Config struct {
 	SecretAccessKey string // R2 API token secret (required)
 	BucketName      string // Target bucket name (required)
 	// PublicURL is the custom domain or r2.dev URL used to build public object URLs.
-	// e.g. "https://files.free9ja.com" or "https://pub-xxx.r2.dev"
+	// e.g. "https://files.OdiUp.com" or "https://pub-xxx.r2.dev"
 	PublicURL string
 	ZoneID    string // Cloudflare Zone ID for Edge Cache purging
 	APIToken  string // Cloudflare API Token for Edge Cache purging
-}
-
-// MonnifyConfig holds credentials for the Monnify payment gateway.
-// Used for creating reserved virtual accounts and verifying webhook signatures.
-type MonnifyConfig struct {
-	// BaseURL is the Monnify API root.
-	// Sandbox:    https://sandbox.monnify.com
-	// Production: https://api.monnify.com
-	BaseURL string
-
-	// APIKey and SecretKey are found on the Monnify Dashboard → Settings → API Keys.
-	APIKey    string
-	SecretKey string
-
-	// ContractCode identifies your business contract on Monnify.
-	ContractCode string
 }
 
 // Config holds the complete application configuration.
@@ -71,7 +55,6 @@ type Config struct {
 	Database             DatabaseConfig // Database connection configuration
 	Redis                RedisConfig    // Redis connection configuration
 	R2                   R2Config       // Cloudflare R2 storage configuration
-	Monnify              MonnifyConfig  // Monnify payment gateway configuration
 	GeminiAPIKey         string
 	JWTSecret            string
 	JWTAccessExpiration  time.Duration
@@ -171,7 +154,7 @@ func LoadConfig() (*Config, error) {
 	db_url := utils.FormatPostgresDSN(db_user, db_pass, db_host, db_port, db_name, db_sslmode)
 
 	// jwt secret and expirations
-	jwtSecret := GetEnv("JWT_SECRET", "free9ja_jwt_secret_key_for_dev_only")
+	jwtSecret := GetEnv("JWT_SECRET", "odiup_jwt_secret_key_for_dev_only")
 	jwtAccessExpStr := GetEnv("JWT_ACCESS_EXPIRATION", "15m")
 	jwtRefreshExpStr := GetEnv("JWT_REFRESH_EXPIRATION", "720h") // 30 days in hours
 
@@ -204,12 +187,6 @@ func LoadConfig() (*Config, error) {
 			PublicURL:       GetEnv("R2_PUBLIC_URL", ""),
 			ZoneID:          GetEnv("CLOUDFLARE_ZONE_ID", ""),
 			APIToken:        GetEnv("CLOUDFLARE_API_TOKEN", ""),
-		},
-		Monnify: MonnifyConfig{
-			BaseURL:      GetEnv("MONNIFY_BASE_URL", "https://sandbox.monnify.com"),
-			APIKey:       GetEnv("MONNIFY_API_KEY", ""),
-			SecretKey:    GetEnv("MONNIFY_SECRET_KEY", ""),
-			ContractCode: GetEnv("MONNIFY_CONTRACT_CODE", ""),
 		},
 		GeminiAPIKey:         GetEnv("GEMINI_API_KEY", ""),
 		JWTSecret:            jwtSecret,
@@ -257,8 +234,8 @@ func GetEnvPath() (envPath string, envLocalPath string) {
 			envPath = "apps/api/.env"
 			envLocalPath = "apps/api/.env.local"
 		} else {
-			envPath = "D:/Sz-projects/50-main-projects/3-free9ja/apps/api/.env"
-			envLocalPath = "D:/Sz-projects/50-main-projects/3-free9ja/apps/api/.env.local"
+			envPath = "D:/Sz-projects/50-main-projects/4-odiup/apps/api/.env"
+			envLocalPath = "D:/Sz-projects/50-main-projects/4-odiup/apps/api/.env.local"
 		}
 	}
 
