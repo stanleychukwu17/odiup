@@ -1,5 +1,47 @@
 {
-    "cSpell.words": [
-        "odiup"
-    ]
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "[sql]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true
+  },
+  "cSpell.words": [
+    "apikey",
+    "apimiddleware",
+    "asynq",
+    "auditservice",
+    "authhandler",
+    "bodiesservice",
+    "chukwu",
+    "danielchukwu",
+    "dbname",
+    "errgroup",
+    "fileshandler",
+    "godoc",
+    "godotenv",
+    "hibiken",
+    "jackc",
+    "joho",
+    "MGET",
+    "narg",
+    "nyaruka",
+    "odiup",
+    "permissionsservice",
+    "pgconn",
+    "pgtype",
+    "pgxpool",
+    "phonecode",
+    "phonenumbers",
+    "promhttp",
+    "robfig",
+    "rollup",
+    "setval",
+    "sqlc",
+    "sslmode",
+    "stanleychukwu",
+    "superadmin",
+    "swaggo",
+    "usershandler",
+    "usersservice"
+  ]
 }
