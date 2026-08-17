@@ -47,11 +47,11 @@ export function ProfileDropdown({
 
       <div className="flex items-center justify-between px-3 py-2 mt-2 gap-4">
         <span className="text-[15px] font-medium text-foreground">Theme</span>
-        <div className="flex items-center gap-1 bg-muted dark:bg-white/10 p-1 rounded-[12px] w-full max-w-[140px]">
+        <div className="flex items-center gap-1 bg-muted dark:bg-white/10 p-1 rounded-[12px] w-full max-w-35">
           <button
             onClick={() => setTheme("light")}
             className={cn(
-              "flex-1 flex justify-center items-center size-10 rounded-[10px] transition-all cursor-pointer",
+              "flex-1 flex justify-center items-center size-10 rounded-10 transition-all cursor-pointer",
               theme === "light"
                 ? "bg-card text-foreground shadow-sm"
                 : "text-muted-foreground hover:text-foreground",
@@ -63,7 +63,7 @@ export function ProfileDropdown({
           <button
             onClick={() => setTheme("dark")}
             className={cn(
-              "flex-1 flex justify-center items-center size-10 rounded-[10px] transition-all cursor-pointer",
+              "flex-1 flex justify-center items-center size-10 rounded-10 transition-all cursor-pointer",
               theme === "dark"
                 ? "bg-card text-foreground shadow-sm"
                 : "text-muted-foreground hover:text-foreground",
@@ -75,7 +75,7 @@ export function ProfileDropdown({
           <button
             onClick={() => setTheme("auto")}
             className={cn(
-              "flex-1 flex justify-center items-center size-10 rounded-[10px] transition-all cursor-pointer",
+              "flex-1 flex justify-center items-center size-10 rounded-10 transition-all cursor-pointer",
               theme === "auto"
                 ? "bg-card text-foreground shadow-sm"
                 : "text-muted-foreground hover:text-foreground",

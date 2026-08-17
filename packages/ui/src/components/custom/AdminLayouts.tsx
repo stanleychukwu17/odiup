@@ -173,7 +173,7 @@ export function AddButton({
                 onAddElection();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               Add Election
             </button>
@@ -184,7 +184,7 @@ export function AddButton({
                 onAddNationwideElection();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New Nationwide Election
             </button>
@@ -195,7 +195,7 @@ export function AddButton({
                 onAddStateElection();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New State Election
             </button>
@@ -206,7 +206,7 @@ export function AddButton({
                 onAddSenatorialElection();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New Senatorial District Election
             </button>
@@ -217,7 +217,7 @@ export function AddButton({
                 onAddFederalConstituencyElection();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New Federal Constituency Election
             </button>
@@ -228,7 +228,7 @@ export function AddButton({
                 onAddStateConstituencyElection();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New State Constituency Election
             </button>
@@ -239,7 +239,7 @@ export function AddButton({
                 onAddLgaElection();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New LGA Election
             </button>
@@ -250,7 +250,7 @@ export function AddButton({
                 onAddWardElection();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New Ward Election
             </button>
@@ -261,7 +261,7 @@ export function AddButton({
                 onAddElectionType();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               Add Election Type
             </button>
@@ -272,7 +272,7 @@ export function AddButton({
                 onAddState();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New State
             </button>
@@ -283,7 +283,7 @@ export function AddButton({
                 onAddDistrict();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New District
             </button>
@@ -294,7 +294,7 @@ export function AddButton({
                 onAddLga();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New LGA
             </button>
@@ -305,7 +305,7 @@ export function AddButton({
                 onAddFederalConstituency();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New Federal Constituency
             </button>
@@ -316,7 +316,7 @@ export function AddButton({
                 onAddStateConstituency();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New State Constituency
             </button>
@@ -327,7 +327,7 @@ export function AddButton({
                 onAddWard();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New Ward
             </button>
@@ -338,7 +338,7 @@ export function AddButton({
                 onAddPollingUnit();
                 setOpen(false);
               }}
-              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-[10px] text-[#1a1a1a] transition cursor-pointer"
+              className="w-full text-left px-4 py-3 text-[15px] font-medium hover:bg-[#fafafa] rounded-10 text-[#1a1a1a] transition cursor-pointer"
             >
               New Polling Unit
             </button>

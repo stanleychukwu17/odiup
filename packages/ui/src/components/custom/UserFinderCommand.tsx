@@ -19,9 +19,6 @@ export interface User {
   first_name: string;
   last_name: string;
   avatar?: string;
-  party_id?: number;
-  party_short_name?: string;
-  party_logo?: string;
   role?: string;
 }
 
@@ -32,7 +29,6 @@ interface UserFinderCommandProps {
   alreadySelectedIds: number[];
   fetchUsers: (params: { cursor?: string | number, search?: string }) => Promise<{ users: User[], nextCursor?: string | number | null }>;
   filterRole?: string;
-  filterPartyId?: number;
   title?: string;
   placeholder?: string;
   selectMode?: "single" | "multiple";
@@ -45,7 +41,6 @@ export function UserFinderCommand({
   alreadySelectedIds,
   fetchUsers,
   filterRole,
-  filterPartyId,
   title = "Search users",
   placeholder = "Search",
   selectMode = "single",
@@ -71,7 +66,7 @@ export function UserFinderCommand({
     hasNextPage,
     fetchNextPage,
   } = useInfiniteQuery<{ users: User[]; nextCursor?: string | number | null }>({
-    queryKey: ["users-select-existing", filterRole, filterPartyId, debouncedSearchQuery],
+    queryKey: ["users-select-existing", filterRole, debouncedSearchQuery],
     queryFn: async ({ pageParam }) => {
       return fetchUsers({ cursor: pageParam as string | number | undefined, search: debouncedSearchQuery });
     },
@@ -111,7 +106,7 @@ export function UserFinderCommand({
   );
 
   // Filter users by already added check. 
-  // (Search, role, and party filtering is now handled natively by the backend via fetchUsers).
+  // (Search and role filtering is now handled natively by the backend via fetchUsers).
   const filteredUsers = users.filter((u) => {
     return !alreadySelectedIds.includes(u.id);
   });
@@ -160,7 +155,7 @@ export function UserFinderCommand({
                   <div
                     key={u.id}
                     onClick={() => handleRemoveSelectedTag(u.id)}
-                    className="h-10 flex items-center gap-2 px-3 py-2 bg-c-10 hover:bg-red/20 hover:[&_svg]:text-red text-sm text-c-80 rounded-[10px] transition cursor-pointer"
+                    className="h-10 flex items-center gap-2 px-3 py-2 bg-c-10 hover:bg-red/20 hover:[&_svg]:text-red text-sm text-c-80 rounded-10 transition cursor-pointer"
                   >
                     <span>{`${u.first_name} ${u.last_name}`}</span>
                     <X className="size-4 text-[#6b7280]" />

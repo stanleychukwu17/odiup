@@ -55,7 +55,7 @@ const buttonVariants = cva(
           "h-[56px] md:h-12 px-3 md:px-2.5 text-lg md:text-base rounded-2xl md:rounded-xl",
         bullet: "h-10 px-3",
         xs: "h-8 text-[15px] px-4 rounded-lg",
-        sm: "h-9 px-7 rounded-[10px]",
+        sm: "h-9 px-7 rounded-10",
         lg: "h-10 px-7",
         xl: "h-11 px-8",
         "2xl": "h-12 md:h-14 px-6",
@@ -88,8 +88,8 @@ export type ButtonVariants = VariantProps<typeof buttonVariants>;
 
 export interface ButtonProps
   extends
-    React.ButtonHTMLAttributes<HTMLButtonElement>,
-    VariantProps<typeof buttonVariants> {
+  React.ButtonHTMLAttributes<HTMLButtonElement>,
+  VariantProps<typeof buttonVariants> {
   asChild?: boolean;
   loading?: boolean;
   icon?: React.ReactNode;

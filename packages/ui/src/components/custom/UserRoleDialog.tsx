@@ -6,7 +6,6 @@ import { Dialog, DialogContent, DialogFooter, DialogHeader, DialogPadding } from
 import { useForm } from "@tanstack/react-form";
 import { Loader2 } from "lucide-react";
 import { TinyError } from "./TinyError";
-import { SelectParty } from "../selects/party-select";
 import { SelectRole } from "../selects/role-select";
 
 export interface UserRoleDialogProps {
@@ -15,7 +14,6 @@ export interface UserRoleDialogProps {
   onSuccess?: () => void;
   user: any;
   updateUserRole?: (args: { data: any }) => Promise<any>;
-  fetchParties?: () => Promise<any>;
 }
 export function UserRoleDialog({
   open,
@@ -23,14 +21,12 @@ export function UserRoleDialog({
   onSuccess,
   user,
   updateUserRole,
-  fetchParties,
 }: UserRoleDialogProps) {
   // get the query client to update the cache
   const queryClient = useQueryClient();
 
-  // Local state for managing form submission errors and selected party ID (if applicable)
+  // Local state for managing form submission errors
   const [error, setError] = React.useState<string | null>(null);
-  const [partyId, setPartyId] = React.useState<number | undefined>(undefined);
 
   // Initialize the form with a default role of "user"
   const form = useForm({
@@ -38,8 +34,8 @@ export function UserRoleDialog({
       roles: ["user"] as string[],
     },
     onSubmit: async ({ value }) => {
-      // Trigger the mutation to save the roles and associated party ID
-      saveMutation.mutate({ ...value, party_id: partyId });
+      // Trigger the mutation to save the roles
+      saveMutation.mutate(value);
     },
   });
 
@@ -51,11 +47,6 @@ export function UserRoleDialog({
       // update the fields
       form.setFieldValue("roles", initialRoles);
       setError(null);
-    }
-
-    // updates the user partyId
-    if (user?.party_id) {
-      setPartyId(user.party_id);
     }
   }, [open, user]);
 
@@ -75,12 +66,6 @@ export function UserRoleDialog({
         data: {
           user_fid: user.fake_id,
           roles: selectedRoles,
-          // Only send party_id if the selected roles require it (party admin roles)
-          party_id:
-            selectedRoles.includes("party_admin") ||
-              selectedRoles.includes("super_party_admin")
-              ? values.party_id
-              : undefined,
         },
       });
 
@@ -170,25 +155,9 @@ export function UserRoleDialog({
                               }}
                             />
                           </div>
-                          {/* Conditionally render Party selector for admin roles */}
-                          {(role === "party_admin" || role === "super_party_admin") && (
-                            <SelectParty
-                              selectedId={partyId ? String(partyId) : undefined}
-                              update={(party) => setPartyId(party?.id)}
-                              className="max-w-[160px]"
-                              fetchParties={
-                                fetchParties ||
-                                (async () => ({
-                                  success: true,
-                                  data: { parties: [] },
-                                }))
-                              }
-                            />
-                          )}
-                          {/* Button to remove a role row, disabled if only one role is left */}
+                          {/* Button to remove a role row */}
                           <button
                             type="button"
-                            // disabled={field.state.value.length === 1}
                             onClick={() => {
                               const newRoles = [...field.state.value];
                               newRoles.splice(index, 1);
@@ -224,7 +193,6 @@ export function UserRoleDialog({
               variant="secondary"
               size="2xl"
               disabled={saveMutation.isPending}
-              // className="h-11 px-6 bg-[#00cf79] hover:bg-[#00b568] text-[16px] font-bold text-white rounded-xl cursor-pointer flex items-center gap-2"
               className="text-white"
             >
               {saveMutation.isPending && (

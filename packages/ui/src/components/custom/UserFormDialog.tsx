@@ -24,7 +24,6 @@ import { SelectDate } from "../selects/date-select";
 import { SelectCountry } from "../selects/country-select";
 import { SelectState } from "../selects/state-select";
 import { SelectCity } from "../selects/city-select";
-import { SelectParty } from "../selects/party-select";
 import { convertToWebP } from "../../lib/image";
 import NoProfileImageIcon from "../../icons/no-profile-image-icon";
 import { cn } from "../../lib/utils";
@@ -35,9 +34,6 @@ export interface UserResult {
   fake_id: number;
   first_name: string;
   last_name: string;
-  party_short_name: string;
-  party_logo: string;
-  party_id?: number;
   avatar_url?: string;
 }
 
@@ -52,16 +48,12 @@ export interface UserFormDialogProps {
   onSuccess?: (user: UserResult) => void;
   mode?: "create" | "update";
   user?: any;
-  // Optional party restriction:
-  partyId?: number;
-  partyShortName?: string;
   // Injected server functions/APIs:
   getAllCountries: () => Promise<any>;
   getStates: (args: { data: { countryId: number } }) => Promise<any>;
   getCities: (args: {
     data: { stateId: number; limit?: number; cursor?: string | number };
   }) => Promise<any>;
-  getParties: () => Promise<any>;
   getPresignedUploadURL: (args: {
     data: {
       original_name: string;
@@ -98,12 +90,9 @@ export function UserFormDialog({
   onSuccess,
   mode = "create",
   user,
-  partyId,
-  partyShortName,
   getAllCountries,
   getStates,
   getCities,
-  getParties,
   getPresignedUploadURL,
   confirmFileUpload,
   registerCandidate,
@@ -242,7 +231,6 @@ export function UserFormDialog({
               ? Number(values.residenceCityId)
               : undefined,
             state_of_origin: Number(values.originStateId),
-            party_id: values.partyId ? Number(values.partyId) : undefined,
           },
         });
       } else {
@@ -262,7 +250,6 @@ export function UserFormDialog({
               ? Number(values.residenceCityId)
               : undefined,
             state_of_origin: Number(values.originStateId),
-            party_id: values.partyId ? Number(values.partyId) : undefined,
             avatar: finalAvatarUrl,
             avatar_file_id: finalFileId,
           },
@@ -357,7 +344,6 @@ export function UserFormDialog({
       residenceCityId: undefined as number | undefined,
       originCountryId: 161 as number | undefined,
       originStateId: undefined as number | undefined,
-      partyId: undefined as number | undefined,
       email: "",
       password: "",
     },
@@ -365,30 +351,6 @@ export function UserFormDialog({
       saveMutation.mutate(value);
     },
   });
-
-  // load political parties
-  const { data: partiesData } = useQuery({
-    queryKey: ["parties"],
-    queryFn: async () => {
-      const res = await getParties();
-      if (res && res.success && res.data) return res.data.parties;
-      return [];
-    },
-    staleTime: Infinity,
-    enabled: open && partyId === undefined && !!partyShortName,
-  });
-
-  // Effect to automatically resolve the party ID if only a party short name was provided
-  React.useEffect(() => {
-    if (open && partyId === undefined && partyShortName && partiesData) {
-      const partyObj = partiesData.find((p: any) => {
-        return p.short_name?.toLowerCase() === partyShortName.toLowerCase();
-      });
-
-      // if party found, auto select the user party
-      if (partyObj) form.setFieldValue("partyId", partyObj.id);
-    }
-  }, [open, partyId, partyShortName, partiesData, form]);
 
   // Effect to initialize the form fields whenever the dialog opens.
   // It populates data for 'update' mode and resets fields for 'create' mode.
@@ -398,8 +360,6 @@ export function UserFormDialog({
         setCreatedUser(null);
         setActiveTab("basic");
       }
-      const isPartyLocked =
-        partyId !== undefined || partyShortName !== undefined;
 
       if (mode === "update" && activeUser) {
         form.setFieldValue("firstName", activeUser.first_name || "");
@@ -422,12 +382,6 @@ export function UserFormDialog({
           "originStateId",
           activeUser.state_of_origin || undefined,
         );
-        form.setFieldValue(
-          "partyId",
-          isPartyLocked
-            ? (partyId ?? activeUser.party_id)
-            : activeUser.party_id || undefined,
-        );
         // form.setFieldValue("email", activeUser.email || ""); // we replaced the userEmail from the backend with ---
         form.setFieldValue("email", "");
         form.setFieldValue("password", "");
@@ -446,7 +400,6 @@ export function UserFormDialog({
         form.setFieldValue("residenceCityId", undefined);
         form.setFieldValue("originCountryId", 161);
         form.setFieldValue("originStateId", undefined);
-        form.setFieldValue("partyId", partyId);
         form.setFieldValue("email", "");
         form.setFieldValue("password", "");
         setAvatarUrl("");
@@ -455,7 +408,7 @@ export function UserFormDialog({
       }
       setError(null);
     }
-  }, [open, mode, activeUser, partyId, partyShortName]);
+  }, [open, mode, activeUser]);
 
   // Trigger the file input click:
   const handleUploadClick = () => {
@@ -611,7 +564,7 @@ export function UserFormDialog({
                       <button
                         type="button"
                         onClick={handleUploadClick}
-                        className="flex h-10 items-center gap-1.5 rounded-[10px] bg-[#1a1a1a] hover:bg-[#000] px-4 text-[14px] text-white transition cursor-pointer"
+                        className="flex h-10 items-center gap-1.5 rounded-10 bg-[#1a1a1a] hover:bg-[#000] px-4 text-[14px] text-white transition cursor-pointer"
                       >
                         <Plus className="size-4" />
                         <span>Upload image</span>
@@ -620,7 +573,7 @@ export function UserFormDialog({
                         <button
                           type="button"
                           onClick={() => handleRemoveImage("removing_avatar")}
-                          className="h-10 px-4 text-[14px] text-red hover:bg-red-50 rounded-[10px] border border-[#dfdfdf] transition cursor-pointer"
+                          className="h-10 px-4 text-[14px] text-red hover:bg-red-50 rounded-10 border border-[#dfdfdf] transition cursor-pointer"
                         >
                           Remove image
                         </button>
@@ -854,28 +807,6 @@ export function UserFormDialog({
                     />
                   </div>
                 </div>
-
-                {/* Party (Only show if party is not locked/passed as prop) */}
-                {!isPartyLocked && (
-                  <div className="flex flex-col gap-1.5">
-                    <label className="text-[14px] text-c-50">Party</label>
-                    <form.Field
-                      name="partyId"
-                      children={(field: any) => (
-                        <SelectParty
-                          selectedId={
-                            field.state.value !== undefined
-                              ? String(field.state.value)
-                              : undefined
-                          }
-                          update={(item) => field.handleChange(item.id)}
-                          fetchParties={getParties}
-                          errorMsg={field.state.meta.errors?.join(", ")}
-                        />
-                      )}
-                    />
-                  </div>
-                )}
 
                 {/* Email and Password (Only on Create) */}
                 {mode === "create" && (
@@ -1144,7 +1075,7 @@ function MoreInfoTab({
           <select
             value={field.state.value}
             onChange={(e) => field.handleChange(e.target.value)}
-            className="flex h-11 w-full rounded-[10px] border border-[#dfdfdf] bg-[#fdfdfd] px-4 text-[14px] text-black outline-none transition focus:border-black appearance-none"
+            className="flex h-11 w-full rounded-10 border border-[#dfdfdf] bg-[#fdfdfd] px-4 text-[14px] text-black outline-none transition focus:border-black appearance-none"
           >
             <option value="">Select {label}</option>
             {options.map((o) => (
@@ -1180,7 +1111,7 @@ function MoreInfoTab({
                   <select
                     value={field.state.value}
                     onChange={(e) => field.handleChange(e.target.value)}
-                    className="flex h-11 w-full rounded-[10px] border border-[#dfdfdf] bg-[#fdfdfd] px-4 text-[14px] text-black outline-none transition focus:border-black appearance-none"
+                    className="flex h-11 w-full rounded-10 border border-[#dfdfdf] bg-[#fdfdfd] px-4 text-[14px] text-black outline-none transition focus:border-black appearance-none"
                   >
                     <option value="">Select Occupation</option>
                     {groupedOccupations.map((group: any) => (
@@ -1551,10 +1482,10 @@ function PhoneNumbersTab({
                           <label className="text-[14px] text-c-50 flex-1">
                             Phone Number
                           </label>
-                          <label className="text-[14px] text-c-50 w-[140px]">
+                          <label className="text-[14px] text-c-50 w-35">
                             WhatsApp?
                           </label>
-                          <label className="text-[14px] text-c-50 w-[60px] text-center">
+                          <label className="text-[14px] text-c-50 w-15 text-center">
                             Default?
                           </label>
                           <div className="w-11"></div>{" "}
@@ -1565,7 +1496,7 @@ function PhoneNumbersTab({
                       {/* inputs */}
                       <div className="flex items-center gap-3 w-full">
                         {/* Prefix + Input container */}
-                        <div className="flex items-center h-11 flex-1 rounded-[10px] border border-[#dfdfdf] bg-[#fdfdfd] focus-within:border-black transition overflow-hidden">
+                        <div className="flex items-center h-11 flex-1 rounded-10 border border-[#dfdfdf] bg-[#fdfdfd] focus-within:border-black transition overflow-hidden">
                           <span
                             className="px-3 text-[14px] text-gray-500 bg-gray-50 border-r border-[#dfdfdf] h-full flex items-center shrink-0"
                             style={{
@@ -1600,7 +1531,7 @@ function PhoneNumbersTab({
                         </div>
 
                         {/* WhatsApp Select */}
-                        <div className="flex items-center h-11 w-[140px] rounded-[10px] border border-[#dfdfdf] bg-[#fdfdfd] shrink-0">
+                        <div className="flex items-center h-11 w-35 rounded-10 border border-[#dfdfdf] bg-[#fdfdfd] shrink-0">
                           <select
                             value={phoneObj.on_whatsapp}
                             onChange={(e) => {
@@ -1639,7 +1570,7 @@ function PhoneNumbersTab({
                           onClick={() =>
                             handleRemovePhoneNumber(index, phoneObj, field)
                           }
-                          className="h-11 w-11 text-red-500 hover:bg-red-50 rounded-[10px] transition flex items-center justify-center shrink-0 border border-transparent hover:border-red-100"
+                          className="h-11 w-11 text-red-500 hover:bg-red-50 rounded-10 transition flex items-center justify-center shrink-0 border border-transparent hover:border-red-100"
                           title="Remove"
                         >
                           <Trash2 className="size-5" />

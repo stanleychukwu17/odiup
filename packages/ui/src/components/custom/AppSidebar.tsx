@@ -324,7 +324,7 @@ function LogoComponent({
           {logoIcon ?? <LogoIcon className="size-8 shrink-0" />}
           {sideBarState === "expanded" && (
             <div className="text-[20px] font-semibold tracking-[-0.04em]">
-              {logoText ?? "Free9ja"}
+              {logoText ?? "OdiUp"}
             </div>
           )}
         </div>
