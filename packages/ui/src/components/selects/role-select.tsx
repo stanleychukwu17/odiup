@@ -9,8 +9,6 @@ import ArrowDownIcon from "../../icons/arrow-down-icon";
 const ROLE_OPTIONS = [
   { label: "Super Admin", value: "super_admin" },
   { label: "Admin", value: "admin" },
-  { label: "Party Admin", value: "party_admin" },
-  { label: "Super Party Admin", value: "super_party_admin" },
 ];
 
 export const SelectRole = ({
