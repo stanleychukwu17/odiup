@@ -1,5 +1,5 @@
 {
-  "name": "free9ja",
+  "name": "odiup",
   "private": true,
   "scripts": {
     "build": "turbo run build",
@@ -17,11 +17,5 @@
   "packageManager": "pnpm@11.15.0",
   "engines": {
     "node": ">=18"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild",
-      "lightningcss"
-    ]
   }
 }
