@@ -40,11 +40,3 @@ ORDER BY name ASC;
 -- name: GetSubregionByID :one
 SELECT * FROM c_subregions
 WHERE id = $1 LIMIT 1;
-
--- name: ListNigeriaZones :many
-SELECT * FROM c_zones_nigeria
-ORDER BY name ASC;
-
--- name: GetNigeriaZoneByID :one
-SELECT * FROM c_zones_nigeria
-WHERE id = $1 LIMIT 1;
