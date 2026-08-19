@@ -1,5 +1,5 @@
 -- +goose Up
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (1, 'Andorra la Vella', 488, 6, 42.50779000, 1.52109000),
 (2, 'Arinsal', 493, 6, 42.57205000, 1.48453000),
 (3, 'Canillo', 489, 6, 42.56760000, 1.59756000),
@@ -501,7 +501,7 @@ INSERT INTO c_cities VALUES
 (509, 'Sardarapat', 2026, 12, 40.13206000, 44.00969000),
 (510, 'Sarigyugh', 2032, 12, 41.03531000, 45.14486000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (511, 'Sarukhan', 2028, 12, 40.29169000, 45.13068000),
 (512, 'Sasunik', 2023, 12, 40.25012000, 44.34448000),
 (513, 'Sayat’-Nova', 2024, 12, 40.07507000, 44.40008000),
@@ -1003,7 +1003,7 @@ INSERT INTO c_cities VALUES
 (1014, 'Departamento de Sauce', 3638, 11, -30.00000000, -58.66667000),
 (1015, 'Departamento de Simoca', 3637, 11, -27.26360000, -65.35612000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (1016, 'Departamento de Sobremonte', 3642, 11, -29.66667000, -64.08333000),
 (1017, 'Departamento de Tapenagá', 3640, 11, -27.50000000, -59.75000000),
 (1018, 'Departamento de Tehuelches', 3651, 11, -44.22132000, -70.25260000),
@@ -1505,7 +1505,7 @@ INSERT INTO c_cities VALUES
 (1515, 'Tres Isletas', 3640, 11, -26.34067000, -60.43207000),
 (1516, 'Trevelin', 3651, 11, -43.08580000, -71.46386000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (1517, 'Tío Pujio', 3642, 11, -32.28790000, -63.35598000),
 (1518, 'Ubajay', 3654, 11, -31.79358000, -58.31350000),
 (1519, 'Ucacha', 3642, 11, -33.03203000, -63.50666000),
@@ -2007,7 +2007,7 @@ INSERT INTO c_cities VALUES
 (2018, 'Freiland bei Deutschlandsberg', 2059, 15, 46.83333000, 15.13333000),
 (2019, 'Freindorf', 2058, 15, 48.22570000, 14.29510000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (2020, 'Freistadt', 2058, 15, 48.51103000, 14.50453000),
 (2021, 'Fresach', 2057, 15, 46.71556000, 13.69083000),
 (2022, 'Fresen', 2057, 15, 46.70516000, 14.04513000),
@@ -2509,7 +2509,7 @@ INSERT INTO c_cities VALUES
 (2519, 'Laab im Walde', 2065, 15, 48.15486000, 16.17359000),
 (2520, 'Laahen', 2058, 15, 48.17192000, 14.00637000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (2521, 'Laakirchen', 2058, 15, 47.98188000, 13.82166000),
 (2522, 'Labuch', 2059, 15, 47.06667000, 15.66667000),
 (2523, 'Lackenbach', 2062, 15, 47.59042000, 16.46533000),
@@ -3011,7 +3011,7 @@ INSERT INTO c_cities VALUES
 (3019, 'Politischer Bezirk Kufstein', 2064, 15, 47.50000000, 12.03333000),
 (3020, 'Politischer Bezirk Landeck', 2064, 15, 47.12575000, 10.56679000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (3021, 'Politischer Bezirk Leibnitz', 2059, 15, 46.79565000, 15.51849000),
 (3022, 'Politischer Bezirk Leoben', 2059, 15, 47.41667000, 14.91667000),
 (3023, 'Politischer Bezirk Lienz', 2064, 15, 46.90000000, 12.50000000),
@@ -3513,7 +3513,7 @@ INSERT INTO c_cities VALUES
 (3519, 'Steinfeld', 2057, 15, 46.75812000, 13.24934000),
 (3520, 'Steinfeld', 2058, 15, 47.71254000, 13.63260000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (3521, 'Steinhaus', 2058, 15, 48.11614000, 14.01890000),
 (3522, 'Stenzengreith', 2059, 15, 47.20000000, 15.51667000),
 (3523, 'Stephanshart', 2065, 15, 48.15000000, 14.81667000),
@@ -4015,7 +4015,7 @@ INSERT INTO c_cities VALUES
 (4020, 'Ashcroft', 3909, 14, -33.91598000, 150.89985000),
 (4021, 'Ashfield', 3906, 14, -31.91721000, 115.93796000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (4022, 'Ashfield', 3909, 14, -33.88834000, 151.12274000),
 (4023, 'Ashford', 3904, 14, -34.94859000, 138.57457000),
 (4024, 'Ashgrove', 3905, 14, -27.44552000, 152.99200000),
@@ -4517,7 +4517,7 @@ INSERT INTO c_cities VALUES
 (4520, 'Cabramatta', 3909, 14, -33.89743000, 150.93446000),
 (4521, 'Cabramatta West', 3909, 14, -33.89303000, 150.91190000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (4522, 'Caddens', 3909, 14, -33.77415000, 150.74126000),
 (4523, 'Cairnlea', 3903, 14, -37.75931000, 144.78781000),
 (4524, 'Cairns', 3905, 14, -16.90268000, 145.75287000),
@@ -5019,7 +5019,7 @@ INSERT INTO c_cities VALUES
 (5023, 'Dowerin', 3906, 14, -31.11328000, 117.10566000),
 (5024, 'Downer', 3907, 14, -35.24457000, 149.14468000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (5025, 'Drayton', 3905, 14, -27.60011000, 151.90109000),
 (5026, 'Drewvale', 3905, 14, -27.64768000, 153.05458000),
 (5027, 'Driver', 3910, 14, -12.48602000, 130.97539000),
@@ -5521,7 +5521,7 @@ INSERT INTO c_cities VALUES
 (5523, 'Hannans', 3906, 14, -30.71909000, 121.45480000),
 (5524, 'Hanwood', 3909, 14, -34.33095000, 146.04137000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (5525, 'Happy Valley', 3904, 14, -35.08333000, 138.53333000),
 (5526, 'Harlaxton', 3905, 14, -27.53333000, 151.96667000),
 (5527, 'Harrington', 3909, 14, -31.88306000, 152.65924000),
@@ -6023,7 +6023,7 @@ INSERT INTO c_cities VALUES
 (6022, 'Lightning Ridge', 3909, 14, -29.42743000, 147.97865000),
 (6023, 'Lilli Pilli', 3909, 14, -34.06830000, 151.11574000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (6024, 'Lilydale', 3903, 14, -37.75000000, 145.35000000),
 (6025, 'Lilyfield', 3909, 14, -33.87499000, 151.16530000),
 (6026, 'Linden Park', 3904, 14, -34.94347000, 138.64728000),
@@ -6525,7 +6525,7 @@ INSERT INTO c_cities VALUES
 (6525, 'Narara', 3909, 14, -33.39593000, 151.33527000),
 (6526, 'Narellan', 3909, 14, -34.04338000, 150.73236000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (6527, 'Narellan Vale', 3909, 14, -34.04974000, 150.74392000),
 (6528, 'Narembeen', 3906, 14, -32.02206000, 118.68990000),
 (6529, 'Naremburn', 3909, 14, -33.81698000, 151.20079000),
@@ -7027,7 +7027,7 @@ INSERT INTO c_cities VALUES
 (7025, 'Riverstone', 3909, 14, -33.68333000, 150.86667000),
 (7026, 'Riverton', 3906, 14, -32.03468000, 115.89856000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (7027, 'Rivervale', 3906, 14, -31.95546000, 115.91306000),
 (7028, 'Riverview', 3905, 14, -27.60000000, 152.85000000),
 (7029, 'Riverview', 3909, 14, -33.82465000, 151.16243000),
@@ -7529,7 +7529,7 @@ INSERT INTO c_cities VALUES
 (7525, 'Tolland', 3909, 14, -35.14521000, 147.35162000),
 (7526, 'Tom Price', 3906, 14, -22.69390000, 117.79310000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (7527, 'Tomakin', 3909, 14, -35.82335000, 150.18794000),
 (7528, 'Tomerong', 3909, 14, -35.05231000, 150.58650000),
 (7529, 'Tongala', 3903, 14, -36.25466000, 144.95622000),
@@ -8031,7 +8031,7 @@ INSERT INTO c_cities VALUES
 (8025, 'York', 3906, 14, -31.88809000, 116.76780000),
 (8026, 'Yorke Peninsula', 3904, 14, -34.70549000, 137.58179000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (8027, 'Yorkeys Knob', 3905, 14, -16.80278000, 145.72083000),
 (8028, 'Young', 3909, 14, -34.31350000, 148.30107000),
 (8029, 'Youngtown', 3908, 14, -41.48332000, 147.17067000),
@@ -8533,7 +8533,7 @@ INSERT INTO c_cities VALUES
 (8670, 'Blégny', 1380, 22, 50.67255000, 5.72508000),
 (8671, 'Bocholt', 1373, 22, 51.17337000, 5.57994000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (8672, 'Boechout', 1373, 22, 51.15959000, 4.49195000),
 (8673, 'Bonheiden', 1373, 22, 51.02261000, 4.54714000),
 (8674, 'Boom', 1373, 22, 51.09242000, 4.37170000),
@@ -9035,7 +9035,7 @@ INSERT INTO c_cities VALUES
 (9170, 'Djibo', 3114, 35, 14.09940000, -1.62554000),
 (9171, 'Dori', 3114, 35, 14.03540000, -0.03450000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (9172, 'Dédougou', 3138, 35, 12.46338000, -3.46075000),
 (9173, 'Fada N''gourma', 3158, 35, 12.06157000, 0.35843000),
 (9174, 'Garango', 3162, 35, 11.80000000, -0.55056000),
@@ -9537,7 +9537,7 @@ INSERT INTO c_cities VALUES
 (9670, 'Razlog', 4699, 34, 41.88630000, 23.46714000),
 (9671, 'Rila', 4703, 34, 42.13333000, 23.13333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (9672, 'Roman', 4711, 34, 43.14637670, 23.92549080),
 (9673, 'Rudozem', 4694, 34, 41.48751000, 24.84945000),
 (9674, 'Ruen', 4715, 34, 42.80000000, 27.28333000),
@@ -10039,7 +10039,7 @@ INSERT INTO c_cities VALUES
 (10171, 'Alto Horizonte', 2000, 31, -14.20236000, -49.43500000),
 (10172, 'Alto Jequitibá', 1998, 31, -20.43703000, -41.95113000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (10173, 'Alto Longá', 2008, 31, -5.40788000, -42.06612000),
 (10174, 'Alto Paraguai', 2011, 31, -14.76851000, -56.72113000),
 (10175, 'Alto Paraná', 2022, 31, -23.06783000, -52.31196000),
@@ -10541,7 +10541,7 @@ INSERT INTO c_cities VALUES
 (10672, 'Boa Vista do Gurupi', 2015, 31, -1.73082000, -46.19635000),
 (10673, 'Boa Vista do Incra', 2001, 31, -28.84193000, -53.45649000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (10674, 'Boa Vista do Ramos', 2004, 31, -3.15779000, -57.90517000),
 (10675, 'Boa Vista do Sul', 2001, 31, -29.34197000, -51.68079000),
 (10676, 'Boa Vista do Tupim', 2002, 31, -12.87313000, -40.62823000),
@@ -11043,7 +11043,7 @@ INSERT INTO c_cities VALUES
 (11174, 'Casca', 2001, 31, -28.57590000, -51.91980000),
 (11175, 'Cascalho Rico', 1998, 31, -18.54617000, -47.85132000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (11176, 'Cascavel', 2022, 31, -24.95583000, -53.45528000),
 (11177, 'Cascavel', 2016, 31, -4.27004000, -38.27377000),
 (11178, 'Caseara', 2020, 31, -9.45982000, -49.83604000),
@@ -11545,7 +11545,7 @@ INSERT INTO c_cities VALUES
 (11675, 'Edéia', 2000, 31, -17.33833000, -49.93139000),
 (11676, 'Eirunepé', 2004, 31, -6.66028000, -69.87361000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (11677, 'Eldorado', 2010, 31, -23.78694000, -54.28361000),
 (11678, 'Eldorado', 2021, 31, -24.50057000, -48.25601000),
 (11679, 'Eldorado do Carajás', 2009, 31, -6.10586000, -49.30329000),
@@ -12047,7 +12047,7 @@ INSERT INTO c_cities VALUES
 (12177, 'Igaci', 2007, 31, -9.53694000, -36.63361000),
 (12178, 'Igaporã', 2002, 31, -13.89064000, -42.76046000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (12179, 'Igaracy', 2005, 31, -7.13856000, -38.13526000),
 (12180, 'Igarapava', 2021, 31, -20.03833000, -47.74694000),
 (12181, 'Igarapé', 1998, 31, -20.05423000, -44.31636000),
@@ -12549,7 +12549,7 @@ INSERT INTO c_cities VALUES
 (12683, 'Junco do Seridó', 2005, 31, -6.97843000, -36.72769000),
 (12684, 'Jundiaí', 2021, 31, -23.18639000, -46.88417000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (12685, 'Jundiaí do Sul', 2022, 31, -23.47919000, -50.18065000),
 (12686, 'Jundiá', 2007, 31, -8.93472000, -35.57361000),
 (12687, 'Jundiá', 2019, 31, -6.25532000, -35.34358000),
@@ -13051,7 +13051,7 @@ INSERT INTO c_cities VALUES
 (13187, 'Monte Alegre', 2009, 31, -2.00082000, -54.08102000),
 (13188, 'Monte Alegre de Goiás', 2000, 31, -13.26150000, -46.84266000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (13189, 'Monte Alegre de Minas', 1998, 31, -18.81882000, -48.91823000),
 (13190, 'Monte Alegre de Sergipe', 2003, 31, -10.07263000, -37.60470000),
 (13191, 'Monte Alegre do Piauí', 2008, 31, -9.74213000, -44.98266000),
@@ -13553,7 +13553,7 @@ INSERT INTO c_cities VALUES
 (13689, 'Passa-Vinte', 1998, 31, -22.17877000, -44.26002000),
 (13690, 'Passabém', 1998, 31, -19.35651000, -43.18735000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (13691, 'Passagem', 2019, 31, -6.27254000, -35.39534000),
 (13692, 'Passagem', 2005, 31, -7.11889000, -37.03671000),
 (13693, 'Passagem Franca', 2015, 31, -6.10747000, -43.75355000),
@@ -14055,7 +14055,7 @@ INSERT INTO c_cities VALUES
 (14189, 'Regente Feijó', 2021, 31, -22.22139000, -51.30278000),
 (14190, 'Reginópolis', 2021, 31, -21.87493000, -49.19025000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (14191, 'Registro', 2021, 31, -24.48750000, -47.84361000),
 (14192, 'Relvado', 2001, 31, -29.12666000, -52.05393000),
 (14193, 'Remanso', 2002, 31, -9.54115000, -42.36956000),
@@ -14557,7 +14557,7 @@ INSERT INTO c_cities VALUES
 (14689, 'Selbach', 2001, 31, -28.67641000, -52.98236000),
 (14690, 'Selvíria', 2010, 31, -20.24958000, -51.83228000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (14691, 'Sem-Peixe', 1998, 31, -20.07337000, -42.81556000),
 (14692, 'Sena Madureira', 2012, 31, -9.06341000, -68.67245000),
 (15955, 'Krychaw', 2954, 21, 53.71250000, 31.71700000),
@@ -15059,7 +15059,7 @@ INSERT INTO c_cities VALUES
 (15188, 'Tabocas do Brejo Velho', 2002, 31, -12.36943000, -44.08362000),
 (15189, 'Taboleiro Grande', 2019, 31, -5.92608000, -38.05352000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (15190, 'Taboão da Serra', 2021, 31, -23.62611000, -46.79167000),
 (15191, 'Tabuleiro', 1998, 31, -21.35779000, -43.24828000),
 (15192, 'Tabuleiro do Norte', 2016, 31, -5.29109000, -38.07247000),
@@ -15561,7 +15561,7 @@ INSERT INTO c_cities VALUES
 (15690, 'Cockburn Town', 3627, 17, 24.05179000, -74.53138000),
 (15691, 'Colonel Hill', 3621, 17, 22.75450000, -74.20415000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (15692, 'Cooper’s Town', 3616, 17, 26.87137000, -77.51131000),
 (15693, 'Duncan Town', 3615, 17, 22.19083000, -75.72583000),
 (15694, 'Dunmore Town', 3613, 17, 25.50216000, -76.63633000),
@@ -16063,7 +16063,7 @@ INSERT INTO c_cities VALUES
 (16192, 'Barrhead', 872, 39, 54.13345000, -114.40211000),
 (16193, 'Barrie', 866, 39, 44.40011000, -79.66634000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (16194, 'Barrière', 875, 39, 51.18308000, -120.11920000),
 (16195, 'Bas-Saint-Laurent', 873, 39, 48.05030000, -68.02266000),
 (16196, 'Bassano', 872, 39, 50.78342000, -112.46854000),
@@ -16565,7 +16565,7 @@ INSERT INTO c_cities VALUES
 (16692, 'Milton', 866, 39, 43.51681000, -79.88294000),
 (16693, 'Minnedosa', 867, 39, 50.24532000, -99.84364000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (16694, 'Mirabel', 873, 39, 45.65008000, -74.08251000),
 (16695, 'Miramichi', 868, 39, 47.02895000, -65.50186000),
 (16696, 'Mission', 875, 39, 49.13298000, -122.30258000),
@@ -17067,7 +17067,7 @@ INSERT INTO c_cities VALUES
 (17194, 'Westlake', 872, 39, 55.22228000, -118.80415000),
 (17195, 'Westlock', 872, 39, 54.15016000, -113.86876000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (17196, 'Westmount', 873, 39, 45.48341000, -73.59918000),
 (17197, 'Wetaskiwin', 872, 39, 52.96683000, -113.36869000),
 (17198, 'Weyburn', 870, 39, 49.66675000, -103.85109000),
@@ -17566,7 +17566,7 @@ INSERT INTO c_cities VALUES
 (17701, 'Dombresson', 1659, 214, 47.07192000, 6.95920000),
 (17702, 'Domdidier', 1640, 214, 46.86716000, 7.01337000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (17703, 'Dorf', 1656, 214, 47.23900000, 8.73567000),
 (17704, 'Dornach', 1662, 214, 47.48038000, 7.61644000),
 (17705, 'Dottikon', 1639, 214, 47.38437000, 8.23981000),
@@ -18068,7 +18068,7 @@ INSERT INTO c_cities VALUES
 (18201, 'Münchenwiler', 1645, 214, 46.91334000, 7.12556000),
 (18202, 'Münchwilen', 1657, 214, 47.47719000, 8.99677000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (18203, 'Münchwilen District', 1657, 214, 47.47324000, 8.98812000),
 (18204, 'Münsingen', 1645, 214, 46.87298000, 7.56100000),
 (18205, 'Münsterlingen', 1657, 214, 47.63197000, 9.23271000),
@@ -18570,7 +18570,7 @@ INSERT INTO c_cities VALUES
 (18701, 'Wahlkreis Rorschach', 1644, 214, 47.46647000, 9.44246000),
 (18702, 'Wahlkreis Sarganserland', 1644, 214, 47.05000000, 9.43333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (18703, 'Wahlkreis See-Gaster', 1644, 214, 47.22459000, 9.01680000),
 (18704, 'Wahlkreis St. Gallen', 1644, 214, 47.46342000, 9.39052000),
 (18705, 'Wahlkreis Toggenburg', 1644, 214, 47.29453000, 9.17283000),
@@ -19065,7 +19065,7 @@ INSERT INTO c_cities VALUES
 (19256, 'Somié', 2663, 38, 6.45843000, 11.43299000),
 (19257, 'Tcholliré', 2665, 38, 8.40220000, 14.16980000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (19258, 'Tibati', 2663, 38, 6.46504000, 12.62843000),
 (19259, 'Tignère', 2663, 38, 7.36667000, 12.65000000),
 (19260, 'Tiko', 2658, 38, 4.07500000, 9.36005000),
@@ -19567,7 +19567,7 @@ INSERT INTO c_cities VALUES
 (19772, 'Kangding', 2277, 45, 30.00222000, 101.95690000),
 (19773, 'Karamay', 2263, 45, 45.58473000, 84.88724000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (19774, 'Karamay Shi', 2263, 45, 45.49989000, 84.91683000),
 (19775, 'Kashgar', 2263, 45, 39.47066000, 75.98951000),
 (19776, 'Kaxgar Diqu', 2263, 45, 39.47543000, 75.98968000),
@@ -20069,7 +20069,7 @@ INSERT INTO c_cities VALUES
 (20280, 'Xichang', 2277, 45, 27.89642000, 102.26341000),
 (20281, 'Xifeng', 2268, 45, 42.73722000, 124.72222000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (20282, 'Xihe', 2274, 45, 31.68635000, 113.46585000),
 (20283, 'Xiliguantun', 2252, 45, 37.07833000, 115.94139000),
 (20284, 'Xilin Gol Meng', 2269, 45, 44.85493000, 115.72789000),
@@ -20571,7 +20571,7 @@ INSERT INTO c_cities VALUES
 (20810, 'El Guamo', 2893, 48, 10.01753000, -74.93483000),
 (20812, 'El Molino', 2889, 48, 10.65296000, -72.92461000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (20813, 'El Paso', 2899, 48, 9.65724000, -73.74685000),
 (20814, 'El Paujil', 2891, 48, 1.57085000, -75.31403000),
 (20816, 'El Peñol', 2897, 48, 1.45365000, -77.44017000),
@@ -21073,7 +21073,7 @@ INSERT INTO c_cities VALUES
 (21358, 'San Francisco', 2875, 48, 4.96335000, -74.26613000),
 (21359, 'San Gil', 2901, 48, 6.55952000, -73.13637000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (21360, 'San Jacinto', 2893, 48, 9.83906000, -75.11043000),
 (21361, 'San Jacinto del Cauca', 2893, 48, 8.23729000, -74.66782000),
 (21362, 'San Jerónimo', 2890, 48, 6.44139000, -75.70783000),
@@ -21575,7 +21575,7 @@ INSERT INTO c_cities VALUES
 (21872, 'Jaruco', 276, 56, 23.04419000, -82.00919000),
 (21873, 'Jatibonico', 274, 56, 21.94333000, -79.16906000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (21874, 'Jesús Menéndez', 281, 56, 21.16139000, -76.47919000),
 (21875, 'Jiguaní', 275, 56, 20.36785000, -76.42741000),
 (21876, 'Jimaguayú', 286, 56, 21.24224000, -77.82625000),
@@ -22077,7 +22077,7 @@ INSERT INTO c_cities VALUES
 (22372, 'Horažďovice', 4608, 58, 49.32069000, 13.70100000),
 (22373, 'Horka nad Moravou', 4589, 58, 49.64009000, 17.21070000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (22374, 'Horní Benešov', 4600, 58, 49.96682000, 17.60262000),
 (22375, 'Horní Bečva', 4563, 58, 49.43216000, 18.28859000),
 (22376, 'Horní Bludovice', 4600, 58, 49.74965000, 18.43677000),
@@ -22579,7 +22579,7 @@ INSERT INTO c_cities VALUES
 (22872, 'Okres Zlín', 4563, 58, 49.21667000, 17.78333000),
 (22873, 'Okres Znojmo', 4602, 58, 48.86200000, 16.06270000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (22874, 'Okres Ústí nad Labem', 4576, 58, 50.66667000, 14.05000000),
 (22875, 'Okres Ústí nad Orlicí', 4588, 58, 50.00000000, 16.53333000),
 (22876, 'Okres Česká Lípa', 4601, 58, 50.66667000, 14.66667000),
@@ -23081,7 +23081,7 @@ INSERT INTO c_cities VALUES
 (23370, 'Černilov', 4614, 58, 50.26265000, 15.92254000),
 (23371, 'Černovice', 4575, 58, 49.37265000, 14.96089000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (23372, 'Černošice', 4554, 58, 49.96008000, 14.31979000),
 (23373, 'Černošín', 4608, 58, 49.81613000, 12.88381000),
 (23374, 'Černožice', 4614, 58, 50.31863000, 15.87403000),
@@ -23583,7 +23583,7 @@ INSERT INTO c_cities VALUES
 (23870, 'Bad Staffelstein', 3009, 82, 50.10199000, 11.00128000),
 (23871, 'Bad Steben', 3009, 82, 50.36648000, 11.64438000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (23872, 'Bad Suderode', 3011, 82, 51.73333000, 11.11667000),
 (23873, 'Bad Sulza', 3015, 82, 51.08929000, 11.62474000),
 (23874, 'Bad Säckingen', 3006, 82, 47.55371000, 7.94612000),
@@ -24085,7 +24085,7 @@ INSERT INTO c_cities VALUES
 (24370, 'Brüggen', 3008, 82, 52.04250000, 9.77450000),
 (24371, 'Brühl', 3006, 82, 49.39722000, 8.53361000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (24372, 'Brühl', 3017, 82, 50.82928000, 6.90499000),
 (24373, 'Brüsewitz', 3007, 82, 53.67588000, 11.24379000),
 (24374, 'Brüssow', 3013, 82, 53.39971000, 14.12533000),
@@ -24587,7 +24587,7 @@ INSERT INTO c_cities VALUES
 (24870, 'Egg an der Günz', 3009, 82, 48.08714000, 10.28495000),
 (24871, 'Eggebek', 3005, 82, 54.61667000, 9.36667000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (24872, 'Eggenfelden', 3009, 82, 48.40509000, 12.75752000),
 (24873, 'Eggenstein-Leopoldshafen', 3006, 82, 49.09006000, 8.39879000),
 (24874, 'Eggenthal', 3009, 82, 47.91667000, 10.51667000),
@@ -25089,7 +25089,7 @@ INSERT INTO c_cities VALUES
 (25371, 'Gartenstadt', 3019, 82, 49.45937000, 8.40377000),
 (25372, 'Gartow', 3008, 82, 53.02470000, 11.46200000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (25373, 'Gartz', 3013, 82, 53.20829000, 14.39226000),
 (25374, 'Garz', 3007, 82, 54.31843000, 13.35125000),
 (25375, 'Gatersleben', 3011, 82, 51.82215000, 11.28661000),
@@ -25591,7 +25591,7 @@ INSERT INTO c_cities VALUES
 (25870, 'Hambühren', 3008, 82, 52.63333000, 9.98333000),
 (25871, 'Hamdorf', 3005, 82, 54.22522000, 9.51866000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (25872, 'Hameln', 3008, 82, 52.10397000, 9.35623000),
 (25873, 'Hamm', 3017, 82, 51.68033000, 7.82089000),
 (25874, 'Hamm', 3019, 82, 50.76531000, 7.67761000),
@@ -26093,7 +26093,7 @@ INSERT INTO c_cities VALUES
 (26370, 'Illmensee', 3006, 82, 47.86229000, 9.37235000),
 (26371, 'Illschwang', 3009, 82, 49.45000000, 11.68333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (26372, 'Ilmenau', 3015, 82, 50.68322000, 10.91858000),
 (26373, 'Ilmmünster', 3009, 82, 48.48333000, 11.50000000),
 (26374, 'Ilsede', 3008, 82, 52.26340000, 10.19922000),
@@ -26595,7 +26595,7 @@ INSERT INTO c_cities VALUES
 (26870, 'Ladbergen', 3017, 82, 52.13333000, 7.75000000),
 (26871, 'Ladelund', 3005, 82, 54.84084000, 9.02135000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (26872, 'Ladenburg', 3006, 82, 49.47307000, 8.60896000),
 (26873, 'Laer', 3017, 82, 52.05555000, 7.35775000),
 (26874, 'Lage', 3017, 82, 51.99223000, 8.79301000),
@@ -27097,7 +27097,7 @@ INSERT INTO c_cities VALUES
 (27370, 'Mehlbach', 3019, 82, 49.51667000, 7.71667000),
 (27371, 'Mehlingen', 3019, 82, 49.49136000, 7.85467000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (27372, 'Mehlmeisel', 3009, 82, 49.97421000, 11.86200000),
 (27373, 'Mehltheuer', 3021, 82, 50.54530000, 12.03700000),
 (27374, 'Mehren', 3019, 82, 50.18333000, 6.88333000),
@@ -27599,7 +27599,7 @@ INSERT INTO c_cities VALUES
 (27871, 'Niederschöna', 3021, 82, 50.96671000, 13.41910000),
 (27872, 'Niederschönenfeld', 3009, 82, 48.71667000, 10.93333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (27873, 'Niederschöneweide', 3010, 82, 52.45564000, 13.51554000),
 (27874, 'Niederschönhausen', 3010, 82, 52.58483000, 13.40272000),
 (27875, 'Niederstetten', 3006, 82, 49.40000000, 9.91944000),
@@ -28101,7 +28101,7 @@ INSERT INTO c_cities VALUES
 (28370, 'Prebitz', 3009, 82, 49.83333000, 11.68333000),
 (28371, 'Preetz', 3005, 82, 54.23540000, 10.27795000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (28372, 'Preetz', 3007, 82, 54.35017000, 12.98936000),
 (28373, 'Premnitz', 3013, 82, 52.53184000, 12.34845000),
 (28374, 'Prenzlau', 3013, 82, 53.31625000, 13.86261000),
@@ -28603,7 +28603,7 @@ INSERT INTO c_cities VALUES
 (28871, 'Sankt Julian', 3019, 82, 49.61667000, 7.51667000),
 (28872, 'Sankt Katharinen', 3019, 82, 50.58333000, 7.38333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (28873, 'Sankt Kilian', 3015, 82, 50.52749000, 10.76301000),
 (28874, 'Sankt Leon-Rot', 3006, 82, 49.26593000, 8.61803000),
 (28875, 'Sankt Leonhard am Wonneberg', 3009, 82, 47.91533000, 12.71926000),
@@ -29105,7 +29105,7 @@ INSERT INTO c_cities VALUES
 (29371, 'Steinfeld', 3009, 82, 49.95278000, 9.66944000),
 (29372, 'Steinfeld', 3019, 82, 49.04833000, 8.03694000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (29373, 'Steinfeld', 3008, 82, 52.58596000, 8.21417000),
 (29374, 'Steinfurt', 3017, 82, 52.15045000, 7.33664000),
 (29375, 'Steingaden', 3009, 82, 47.70000000, 10.86667000),
@@ -29607,7 +29607,7 @@ INSERT INTO c_cities VALUES
 (29872, 'Volkach', 3009, 82, 49.86352000, 10.22813000),
 (29873, 'Volkenschwand', 3009, 82, 48.60000000, 11.88333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (29874, 'Volkertshausen', 3006, 82, 47.81667000, 8.86667000),
 (29875, 'Volkmarsen', 3018, 82, 51.40895000, 9.11814000),
 (29876, 'Volkstedt', 3011, 82, 51.56267000, 11.55658000),
@@ -30109,7 +30109,7 @@ INSERT INTO c_cities VALUES
 (30370, 'Wohldorf-Ohlstedt', 3016, 82, 53.69282000, 10.13117000),
 (30371, 'Wohltorf', 3005, 82, 53.51667000, 10.28333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (30372, 'Wohnbach', 3018, 82, 50.42864000, 8.82923000),
 (30373, 'Woldegk', 3007, 82, 53.46058000, 13.58356000),
 (30374, 'Wolfach', 3006, 82, 48.29319000, 8.21580000),
@@ -30611,7 +30611,7 @@ INSERT INTO c_cities VALUES
 (30868, 'Silkeborg Kommune', 1531, 59, 56.17495000, 9.54666000),
 (30869, 'Sindal', 1532, 59, 57.47117000, 10.20312000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (30870, 'Skaerbaek', 1529, 59, 55.15735000, 8.76901000),
 (30871, 'Skagen', 1532, 59, 57.72093000, 10.58394000),
 (30872, 'Skanderborg', 1531, 59, 56.03434000, 9.93177000),
@@ -31113,7 +31113,7 @@ INSERT INTO c_cities VALUES
 (31370, 'Lardjem', 1133, 4, 35.74922000, 1.54778000),
 (31371, 'L’Arbaa Naït Irathen', 1131, 4, 36.63112000, 4.19864000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (31372, 'Makouda', 1125, 4, 36.78567000, 4.06273000),
 (31373, 'Mansourah', 1116, 4, 36.08725000, 4.45192000),
 (31374, 'Mansoûra', 1107, 4, 34.86158000, -1.33935000),
@@ -31611,7 +31611,7 @@ INSERT INTO c_cities VALUES
 (31871, 'Talā', 3228, 65, 30.67980000, 30.94364000),
 (31872, 'Tanda', 3234, 65, 30.78847000, 31.00192000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (31873, 'Toukh', 3232, 65, 30.35487000, 31.20105000),
 (31874, 'Zefta', 3234, 65, 30.71420000, 31.24425000),
 (31875, 'Ţahţā', 3226, 65, 26.76930000, 31.50214000),
@@ -32113,7 +32113,7 @@ INSERT INTO c_cities VALUES
 (32392, 'Antequera', 5101, 207, 37.01938000, -4.56123000),
 (32393, 'Antigua', 1185, 207, 28.42307000, -14.01379000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (32394, 'Antigüedad', 1157, 207, 41.94681000, -4.12058000),
 (32395, 'Antillón', 1177, 207, 42.03639000, -0.16239000),
 (32396, 'Antzuola', 1191, 207, 43.09725000, -2.37998000),
@@ -32615,7 +32615,7 @@ INSERT INTO c_cities VALUES
 (32912, 'Blesa', 5111, 207, 41.05150000, -0.88500000),
 (32913, 'Bliecos', 1208, 207, 41.52790000, -2.27135000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (32914, 'Boada', 1147, 207, 40.81569000, -6.30611000),
 (32915, 'Boada de Campos', 1157, 207, 41.98957000, -4.87730000),
 (32916, 'Boadilla del Camino', 1157, 207, 42.25934000, -4.34525000),
@@ -33117,7 +33117,7 @@ INSERT INTO c_cities VALUES
 (33429, 'Castellnou de Seana', 5104, 207, 41.64802000, 0.97093000),
 (33430, 'Castellnovo', 5110, 207, 39.86667000, -0.45000000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (33431, 'Castellolí', 5102, 207, 41.59829000, 1.70057000),
 (33432, 'Castellonet de la Conquesta', 1175, 207, 38.91667000, -0.26667000),
 (33433, 'Castellote', 5111, 207, 40.80000000, -0.31975000),
@@ -33619,7 +33619,7 @@ INSERT INTO c_cities VALUES
 (33951, 'Dosbarrios', 1205, 207, 39.88199000, -3.48419000),
 (33952, 'Dosrius', 5102, 207, 41.58333000, 2.41667000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (33953, 'Dozón', 1167, 207, 42.58333000, -8.01667000),
 (33954, 'Doña Mencía', 5097, 207, 37.55346000, -4.35602000),
 (33955, 'Doñinos de Ledesma', 1147, 207, 41.01251000, -6.03412000),
@@ -34121,7 +34121,7 @@ INSERT INTO c_cities VALUES
 (34504, 'Granucillo', 1161, 207, 42.05209000, -5.92777000),
 (34505, 'Grao de Murviedro', 1175, 207, 39.64167000, -0.23889000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (34506, 'Graus', 1177, 207, 42.18885000, 0.33749000),
 (34507, 'Grazalema', 5096, 207, 36.76018000, -5.36839000),
 (34508, 'Grañén', 1177, 207, 41.94104000, -0.36941000),
@@ -34623,7 +34623,7 @@ INSERT INTO c_cities VALUES
 (35097, 'Lobón', 5092, 207, 38.84876000, -6.62365000),
 (35098, 'Lodosa', 1204, 207, 42.42269000, -2.07741000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (35099, 'Loeches', 1158, 207, 40.38343000, -3.41460000),
 (35100, 'Logrosán', 1190, 207, 39.33641000, -5.49281000),
 (35101, 'Logroño', 1171, 207, 42.46667000, -2.45000000),
@@ -35125,7 +35125,7 @@ INSERT INTO c_cities VALUES
 (35620, 'Moratinos', 1157, 207, 42.36191000, -4.92831000),
 (35621, 'Moraña', 1167, 207, 42.55000000, -8.58333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (35622, 'Morcillo', 1190, 207, 40.01884000, -6.39746000),
 (35624, 'Morella', 5110, 207, 40.61966000, -0.09892000),
 (35625, 'Morenilla', 5107, 207, 40.78687000, -1.70717000),
@@ -35627,7 +35627,7 @@ INSERT INTO c_cities VALUES
 (36138, 'Perales', 1157, 207, 42.19398000, -4.58105000),
 (36139, 'Perales de Tajuña', 1158, 207, 40.23130000, -3.35021000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (36140, 'Perales del Alfambra', 5111, 207, 40.63383000, -1.00181000),
 (36141, 'Perales del Puerto', 1190, 207, 40.15596000, -6.68192000),
 (36142, 'Peralta', 1204, 207, 42.33834000, -1.80035000),
@@ -36129,7 +36129,7 @@ INSERT INTO c_cities VALUES
 (36678, 'Rosell', 1175, 207, 40.61792000, 0.22133000),
 (36679, 'Roses', 5103, 207, 42.26199000, 3.17689000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (36680, 'Rota', 5096, 207, 36.62545000, -6.36220000),
 (36681, 'Rotglá y Corbera', 1175, 207, 39.00465000, -0.56482000),
 (36682, 'Roturas', 1183, 207, 41.66791000, -4.11901000),
@@ -36631,7 +36631,7 @@ INSERT INTO c_cities VALUES
 (37209, 'Sencelles', 1174, 207, 39.64598000, 2.89769000),
 (37210, 'Senija', 5108, 207, 38.72804000, 0.04176000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (37211, 'Seno', 5111, 207, 40.81225000, -0.33816000),
 (37212, 'Sentmenat', 5102, 207, 41.60862000, 2.13532000),
 (37213, 'Senyera', 1175, 207, 39.06667000, -0.50000000),
@@ -37133,7 +37133,7 @@ INSERT INTO c_cities VALUES
 (37722, 'Valbona', 5111, 207, 40.22877000, -0.81079000),
 (37723, 'Valbuena de Duero', 1183, 207, 41.64323000, -4.29271000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (37724, 'Valbuena de Pisuerga', 1157, 207, 42.14584000, -4.24010000),
 (37725, 'Valcabado', 1161, 207, 41.54863000, -5.74916000),
 (37726, 'Valdaracete', 1158, 207, 40.20770000, -3.19101000),
@@ -37635,7 +37635,7 @@ INSERT INTO c_cities VALUES
 (38243, 'Villar de Plasencia', 1190, 207, 40.13773000, -6.02790000),
 (38244, 'Villar de Rena', 5092, 207, 39.07651000, -5.81074000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (38245, 'Villar de Samaniego', 1147, 207, 41.11667000, -6.43333000),
 (38246, 'Villar de Torre', 1171, 207, 42.37133000, -2.86411000),
 (38247, 'Villar de la Encina', 5106, 207, 39.63725000, -2.52155000),
@@ -38137,7 +38137,7 @@ INSERT INTO c_cities VALUES
 (38809, 'Jämsä', 1511, 74, 61.86420000, 25.19002000),
 (38810, 'Jämsänkoski', 1511, 74, 61.91900000, 25.17011000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (38811, 'Jäppilä', 1495, 74, 62.37899000, 27.43372000),
 (38812, 'Järvenpää', 1510, 74, 60.47369000, 25.08992000),
 (38813, 'Kaarela', 1510, 74, 60.25174000, 24.88111000),
@@ -38639,7 +38639,7 @@ INSERT INTO c_cities VALUES
 (39334, 'Alpes-Maritimes', 4812, 75, 43.91307000, 7.20436000),
 (39335, 'Alpes-de-Haute-Provence', 4812, 75, 44.09829000, 6.26537000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (39336, 'Alsting', 4820, 75, 49.18175000, 6.99255000),
 (39337, 'Althen-des-Paluds', 4812, 75, 44.00405000, 4.95861000),
 (39338, 'Altkirch', 4820, 75, 47.62417000, 7.23954000),
@@ -39141,7 +39141,7 @@ INSERT INTO c_cities VALUES
 (39834, 'Bazouges-la-Pérouse', 4807, 75, 48.42606000, -1.57431000),
 (39835, 'Bazouges-sur-le-Loir', 4802, 75, 47.68928000, -0.16883000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (39836, 'Beaucaire', 4799, 75, 43.80806000, 4.64417000),
 (39837, 'Beaucamps-le-Vieux', 4828, 75, 49.84642000, 1.78272000),
 (39838, 'Beauchamp', 4796, 75, 49.01667000, 2.20000000),
@@ -39643,7 +39643,7 @@ INSERT INTO c_cities VALUES
 (40334, 'Brou', 4818, 75, 48.21719000, 1.16539000),
 (40335, 'Brou-sur-Chantereine', 4796, 75, 48.88333000, 2.63333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (40336, 'Brouckerque', 4828, 75, 50.95476000, 2.29378000),
 (40337, 'Broût-Vernet', 4798, 75, 46.18756000, 3.27324000),
 (40338, 'Bruay-la-Buissière', 4828, 75, 50.48333000, 2.55000000),
@@ -40145,7 +40145,7 @@ INSERT INTO c_cities VALUES
 (40834, 'Chauché', 4802, 75, 46.82963000, -1.27178000),
 (40835, 'Chauconin-Neufmontiers', 4796, 75, 48.96667000, 2.85000000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (40836, 'Chaudes-Aigues', 4798, 75, 44.85455000, 3.00406000),
 (40837, 'Chaudon', 4818, 75, 48.66276000, 1.49670000),
 (40838, 'Chaudron-en-Mauges', 4802, 75, 47.28809000, -0.98547000),
@@ -40647,7 +40647,7 @@ INSERT INTO c_cities VALUES
 (41334, 'Crozon', 4807, 75, 48.24643000, -4.48993000),
 (41335, 'Cruas', 4798, 75, 44.65706000, 4.76293000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (41336, 'Cruet', 4798, 75, 45.52890000, 6.09220000),
 (41337, 'Cruseilles', 4798, 75, 46.02980000, 6.10831000),
 (41338, 'Crusnes', 4820, 75, 49.43406000, 5.91557000),
@@ -41149,7 +41149,7 @@ INSERT INTO c_cities VALUES
 (41836, 'Flers', 4804, 75, 48.73722000, -0.57466000),
 (41837, 'Flers-en-Escrebieux', 4828, 75, 50.39790000, 3.06038000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (41838, 'Flesselles', 4828, 75, 50.00202000, 2.26119000),
 (41839, 'Fleurance', 4799, 75, 43.84824000, 0.66302000),
 (41840, 'Fleurbaix', 4828, 75, 50.65061000, 2.83305000),
@@ -41651,7 +41651,7 @@ INSERT INTO c_cities VALUES
 (42336, 'Haubourdin', 4828, 75, 50.60826000, 2.99143000),
 (42337, 'Haucourt', 4820, 75, 49.48982000, 5.80361000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (42338, 'Haulchin', 4828, 75, 50.31720000, 3.43599000),
 (42339, 'Haussy', 4828, 75, 50.21830000, 3.47683000),
 (42340, 'Haut-Rhin', 4820, 75, 47.87603000, 7.27190000),
@@ -42153,7 +42153,7 @@ INSERT INTO c_cities VALUES
 (42836, 'La Pommeraye', 4802, 75, 47.35562000, -0.85892000),
 (42837, 'La Possonnière', 4802, 75, 47.37485000, -0.68539000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (42838, 'La Pouëze', 4802, 75, 47.55357000, -0.80928000),
 (42839, 'La Queue-en-Brie', 4796, 75, 48.78520000, 2.58112000),
 (42840, 'La Queue-les-Yvelines', 4796, 75, 48.80000000, 1.76667000),
@@ -42655,7 +42655,7 @@ INSERT INTO c_cities VALUES
 (43336, 'Le Vivier-sur-Mer', 4807, 75, 48.60169000, -1.77303000),
 (43337, 'Le Vésinet', 4796, 75, 48.89281000, 2.13308000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (43338, 'Lecelles', 4828, 75, 50.46779000, 3.40096000),
 (43339, 'Lectoure', 4799, 75, 43.93464000, 0.62107000),
 (43340, 'Ledeuix', 4795, 75, 43.21667000, -0.61667000),
@@ -43157,7 +43157,7 @@ INSERT INTO c_cities VALUES
 (43836, 'Margon', 4818, 75, 48.33568000, 0.83454000),
 (43837, 'Marguerittes', 4799, 75, 43.85960000, 4.44517000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (43838, 'Marignane', 4812, 75, 43.41727000, 5.21462000),
 (43839, 'Marignier', 4798, 75, 46.09014000, 6.50004000),
 (43840, 'Marigny', 4804, 75, 49.09952000, -1.24179000),
@@ -43659,7 +43659,7 @@ INSERT INTO c_cities VALUES
 (44336, 'Monéteau', 4825, 75, 47.84923000, 3.58178000),
 (44337, 'Moosch', 4820, 75, 47.86035000, 7.04870000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (44338, 'Morainvilliers', 4796, 75, 48.92902000, 1.93621000),
 (44339, 'Morancez', 4818, 75, 48.40051000, 1.49388000),
 (44340, 'Morancé', 4798, 75, 45.89815000, 4.70051000),
@@ -44161,7 +44161,7 @@ INSERT INTO c_cities VALUES
 (44836, 'Palavas-les-Flots', 4799, 75, 43.52805000, 3.92705000),
 (44837, 'Palinges', 4825, 75, 46.55357000, 4.21964000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (44838, 'Pamiers', 4799, 75, 43.11650000, 1.61079000),
 (44839, 'Pamproux', 4795, 75, 46.39578000, -0.05327000),
 (44840, 'Panazol', 4795, 75, 45.83465000, 1.32759000),
@@ -44663,7 +44663,7 @@ INSERT INTO c_cities VALUES
 (45336, 'Puy-l’Évêque', 4799, 75, 44.50483000, 1.14015000),
 (45337, 'Puygouzon', 4799, 75, 43.90000000, 2.16667000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (45338, 'Puylaurens', 4799, 75, 43.57202000, 2.01227000),
 (45339, 'Puyloubier', 4812, 75, 43.52522000, 5.67650000),
 (45340, 'Puymoyen', 4795, 75, 45.61667000, 0.18333000),
@@ -45165,7 +45165,7 @@ INSERT INTO c_cities VALUES
 (45837, 'Saint-Cannat', 4812, 75, 43.62132000, 5.29810000),
 (45838, 'Saint-Caprais-de-Bordeaux', 4795, 75, 44.74786000, -0.43192000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (45839, 'Saint-Caradec', 4807, 75, 48.19429000, -2.84386000),
 (45840, 'Saint-Carreuc', 4807, 75, 48.39889000, -2.73056000),
 (45841, 'Saint-Cassien', 4798, 75, 45.35710000, 5.54793000),
@@ -45667,7 +45667,7 @@ INSERT INTO c_cities VALUES
 (46337, 'Saint-Michel-de-Maurienne', 4798, 75, 45.22011000, 6.46868000),
 (46338, 'Saint-Michel-le-Cloucq', 4802, 75, 46.48500000, -0.75262000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (46339, 'Saint-Michel-l’Observatoire', 4812, 75, 43.90977000, 5.71584000),
 (46340, 'Saint-Michel-sur-Meurthe', 4820, 75, 48.32219000, 6.89024000),
 (46341, 'Saint-Michel-sur-Orge', 4796, 75, 48.63479000, 2.30831000),
@@ -46169,7 +46169,7 @@ INSERT INTO c_cities VALUES
 (46837, 'Saujon', 4795, 75, 45.67309000, -0.92620000),
 (46838, 'Saulce-sur-Rhône', 4798, 75, 44.70430000, 4.80061000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (46839, 'Saulcy-sur-Meurthe', 4820, 75, 48.23758000, 6.96443000),
 (46840, 'Saulgé', 4795, 75, 46.37758000, 0.87577000),
 (46841, 'Saulieu', 4825, 75, 47.28023000, 4.22857000),
@@ -46671,7 +46671,7 @@ INSERT INTO c_cities VALUES
 (47337, 'Tourville-sur-Arques', 4804, 75, 49.85926000, 1.10238000),
 (47338, 'Tourville-sur-Odon', 4804, 75, 49.14154000, -0.50128000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (47339, 'Toury', 4818, 75, 48.19397000, 1.93484000),
 (47340, 'Toussieu', 4798, 75, 45.65443000, 4.98495000),
 (47341, 'Toutainville', 4804, 75, 49.36474000, 0.46538000),
@@ -47173,7 +47173,7 @@ INSERT INTO c_cities VALUES
 (47837, 'Villé', 4820, 75, 48.34270000, 7.30260000),
 (47838, 'Vimines', 4798, 75, 45.54640000, 5.86523000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (47839, 'Vimory', 4818, 75, 47.94786000, 2.68701000),
 (47840, 'Vimoutiers', 4804, 75, 48.92772000, 0.19835000),
 (47841, 'Vimy', 4828, 75, 50.37243000, 2.81034000),
@@ -47675,7 +47675,7 @@ INSERT INTO c_cities VALUES
 (48338, 'Baildon', 2336, 232, 53.84711000, -1.78785000),
 (48339, 'Bakewell', 2336, 232, 53.21338000, -1.67481000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (48340, 'Bala', 2338, 232, 52.91111000, -3.59722000),
 (48341, 'Balcombe', 2336, 232, 51.05726000, -0.13450000),
 (48342, 'Baldock', 2336, 232, 51.98781000, -0.18835000),
@@ -48177,7 +48177,7 @@ INSERT INTO c_cities VALUES
 (48838, 'Cameley', 2336, 232, 51.31616000, -2.56079000),
 (48839, 'Camelford', 2336, 232, 50.62185000, -4.67963000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (48840, 'Campbeltown', 2335, 232, 55.42583000, -5.60764000),
 (48841, 'Campsall', 2336, 232, 53.61917000, -1.18002000),
 (48842, 'Canary Wharf', 2336, 232, 51.50519000, -0.02085000),
@@ -48679,7 +48679,7 @@ INSERT INTO c_cities VALUES
 (49338, 'Dukinfield', 2336, 232, 53.47497000, -2.08809000),
 (49339, 'Dulverton', 2336, 232, 51.04007000, -3.55035000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (49340, 'Dumbarton', 2335, 232, 55.94433000, -4.57061000),
 (49341, 'Dumfries', 2335, 232, 55.06959000, -3.61139000),
 (49342, 'Dumfries and Galloway', 2335, 232, 55.08333000, -3.83333000),
@@ -49181,7 +49181,7 @@ INSERT INTO c_cities VALUES
 (49840, 'Hatherleigh', 2336, 232, 50.82144000, -4.07228000),
 (49841, 'Hathern', 2336, 232, 52.79548000, -1.25644000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (49842, 'Hathersage', 2336, 232, 53.33030000, -1.65398000),
 (49843, 'Hatton', 2336, 232, 52.30007000, -1.63260000),
 (49844, 'Haughley', 2336, 232, 52.21907000, 0.96800000),
@@ -49683,7 +49683,7 @@ INSERT INTO c_cities VALUES
 (50341, 'Llanbedr', 2338, 232, 52.81667000, -4.10000000),
 (50342, 'Llanberis', 2338, 232, 53.11809000, -4.12923000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (50343, 'Llanbradach', 2338, 232, 51.60639000, -3.23028000),
 (50344, 'Llandeilo', 2338, 232, 51.88459000, -3.99154000),
 (50345, 'Llandovery', 2338, 232, 51.99415000, -3.79637000),
@@ -50185,7 +50185,7 @@ INSERT INTO c_cities VALUES
 (50842, 'Oxted', 2336, 232, 51.25687000, -0.00601000),
 (50843, 'Paddock Wood', 2336, 232, 51.18187000, 0.38229000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (50844, 'Padiham', 2336, 232, 53.80187000, -2.31511000),
 (50845, 'Padstow', 2336, 232, 50.53885000, -4.93664000),
 (50846, 'Paignton', 2336, 232, 50.43565000, -3.56789000),
@@ -50687,7 +50687,7 @@ INSERT INTO c_cities VALUES
 (51342, 'Somerton', 2336, 232, 51.95421000, -1.27613000),
 (51343, 'Sonning Common', 2336, 232, 51.51873000, -0.97753000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (51344, 'South Ayrshire', 2335, 232, 55.25000000, -4.66667000),
 (51345, 'South Benfleet', 2336, 232, 51.55295000, 0.55962000),
 (51346, 'South Brent', 2336, 232, 50.42654000, -3.83426000),
@@ -51189,7 +51189,7 @@ INSERT INTO c_cities VALUES
 (51843, 'Westhill', 2335, 232, 57.15263000, -2.27966000),
 (51844, 'Westhoughton', 2336, 232, 53.54899000, -2.52464000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (51845, 'Weston', 2336, 232, 53.06667000, -2.40000000),
 (51846, 'Weston Turville', 2336, 232, 51.79168000, -0.75767000),
 (51847, 'Weston-super-Mare', 2336, 232, 51.34603000, -2.97665000),
@@ -51691,7 +51691,7 @@ INSERT INTO c_cities VALUES
 (52353, 'Mali Prefecture', 2677, 92, 12.08333000, -12.08333000),
 (52354, 'Mamou', 2698, 92, 10.37546000, -12.09148000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (52355, 'Mamou Prefecture', 2698, 92, 10.45900000, -11.81500000),
 (52356, 'Mandiana', 2697, 92, 10.62577000, -8.69413000),
 (52357, 'Mandiana Prefecture', 2697, 92, 10.65800000, -8.61500000),
@@ -52193,7 +52193,7 @@ INSERT INTO c_cities VALUES
 (52856, 'Limín Mesoyaías', 2122, 85, 37.89108000, 24.00307000),
 (52857, 'Lithakiá', 2131, 85, 37.71935000, 20.83013000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (52858, 'Lití', 2125, 85, 40.74533000, 22.97982000),
 (52859, 'Litóchoro', 2125, 85, 40.10056000, 22.49778000),
 (52860, 'Livadeiá', 2128, 85, 38.43616000, 22.87665000),
@@ -52695,7 +52695,7 @@ INSERT INTO c_cities VALUES
 (53356, 'Zacháro', 2096, 85, 37.48333000, 21.65000000),
 (53357, 'Zagorá', 2104, 85, 39.45000000, 23.10000000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (53358, 'Zakynthos', 2131, 85, 37.78022000, 20.89555000),
 (53359, 'Zarós', 2109, 85, 35.13030000, 24.90412000),
 (53360, 'Zefyri', 2122, 85, 38.06647000, 23.71701000),
@@ -53197,7 +53197,7 @@ INSERT INTO c_cities VALUES
 (53856, 'Arimís', 4050, 97, 14.78333000, -86.00000000),
 (53857, 'Arizona', 4047, 97, 15.63333000, -87.31667000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (53858, 'Armenia', 4057, 97, 15.46667000, -86.36667000),
 (53859, 'Armenta', 4046, 97, 15.50000000, -88.05000000),
 (53860, 'Atenas de San Cristóbal', 4047, 97, 15.68333000, -87.31667000),
@@ -53699,7 +53699,7 @@ INSERT INTO c_cities VALUES
 (54356, 'Vallecillo', 4052, 97, 14.51313000, -87.40242000),
 (54357, 'Veracruz', 4049, 97, 14.88343000, -88.78570000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (54358, 'Victoria', 4057, 97, 15.10012000, -87.53020000),
 (54359, 'Villa Nueva', 4052, 97, 14.03333000, -87.13333000),
 (54360, 'Villa de San Antonio', 4042, 97, 14.31667000, -87.61667000),
@@ -54201,7 +54201,7 @@ INSERT INTO c_cities VALUES
 (54856, 'Ražanac', 727, 55, 44.28194000, 15.34806000),
 (54857, 'Reka', 742, 55, 46.13028000, 16.76694000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (54858, 'Remetinec', 739, 55, 46.18528000, 16.32778000),
 (54859, 'Repušnica', 733, 55, 45.49278000, 16.73083000),
 (54860, 'Retkovci', 741, 55, 45.23333000, 18.65306000),
@@ -54693,7 +54693,7 @@ INSERT INTO c_cities VALUES
 (55357, 'Derecske', 1063, 99, 47.35000000, 21.56667000),
 (55358, 'Derecskei Járás', 1063, 99, 47.38194000, 21.74836000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (55359, 'Deszk', 1031, 99, 46.21802000, 20.24322000),
 (55360, 'Devecser', 1054, 99, 47.10316000, 17.43802000),
 (55361, 'Devecseri Járás', 1054, 99, 47.16836000, 17.32271000),
@@ -55195,7 +55195,7 @@ INSERT INTO c_cities VALUES
 (55857, 'Pétervásárai Járás', 1040, 99, 48.00589000, 20.09466000),
 (55858, 'Pétfürdő', 1054, 99, 47.16667000, 18.11667000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (55859, 'Püspökladány', 1063, 99, 47.31667000, 21.11667000),
 (55860, 'Püspökladányi Járás', 1063, 99, 47.31279000, 21.21177000),
 (55861, 'Rajka', 1042, 99, 47.99643000, 17.19821000),
@@ -55697,7 +55697,7 @@ INSERT INTO c_cities VALUES
 (56364, 'Kabupaten Blora', 1802, 102, -7.06667000, 111.38333000),
 (56365, 'Kabupaten Boalemo', 1812, 102, 0.62689000, 122.35680000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (56366, 'Kabupaten Bogor', 1825, 102, -6.58333000, 106.71667000),
 (56367, 'Kabupaten Bojonegoro', 1827, 102, -7.25000000, 111.80000000),
 (56368, 'Kabupaten Bolaang Mongondow', 1808, 102, 0.75000000, 124.08333000),
@@ -56199,7 +56199,7 @@ INSERT INTO c_cities VALUES
 (56966, 'Senggigi', 1814, 102, -8.49190000, 116.04240000),
 (56967, 'Sengkang', 1795, 102, -4.12790000, 120.02970000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (56968, 'Sepatan', 1825, 102, -6.11889000, 106.57500000),
 (56969, 'Kota Serang', 1810, 102, -6.11528000, 106.15417000),
 (56970, 'Seririt', 1826, 102, -8.19280000, 114.93880000),
@@ -56701,7 +56701,7 @@ INSERT INTO c_cities VALUES
 (57471, 'Giv''at Shmuel', 1371, 106, 32.07817000, 34.84858000),
 (57472, 'Givatayim', 1371, 106, 32.07225000, 34.81253000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (57473, 'Hadera', 1369, 106, 32.44192000, 34.90390000),
 (57474, 'Haifa', 1369, 106, 32.81841000, 34.98850000),
 (57475, 'Har Adar', 1370, 106, 31.82754000, 35.13093000),
@@ -57203,7 +57203,7 @@ INSERT INTO c_cities VALUES
 (57990, 'Bhogpur', 4015, 101, 31.55442000, 75.64271000),
 (57991, 'Bhojpur', 4037, 101, 25.30886000, 84.44504000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (57992, 'Bhojudih', 4025, 101, 23.63962000, 86.44105000),
 (57993, 'Bhongaon', 4022, 101, 27.25515000, 79.18118000),
 (57994, 'Bhongir', 4012, 101, 17.51544000, 78.88563000),
@@ -57705,7 +57705,7 @@ INSERT INTO c_cities VALUES
 (58505, 'Piagge', 1670, 107, 43.73381000, 12.96851000),
 (58506, 'Piaggine', 1669, 107, 40.34498000, 15.37777000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (58507, 'Piamborno', 1705, 107, 45.91969000, 10.22526000),
 (58508, 'Pian Camuno', 1705, 107, 45.84186000, 10.14181000),
 (58509, 'Pian di Mugnone', 1664, 107, 43.81810000, 11.29585000),
@@ -58207,7 +58207,7 @@ INSERT INTO c_cities VALUES
 (59005, 'Pramaggiore Blessaglia', 1753, 107, 45.80528000, 12.72500000),
 (59006, 'Pramollo', 1702, 107, 44.90814000, 7.19071000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (59007, 'Prarolo', 1702, 107, 45.28149000, 8.47784000),
 (59008, 'Prarostino', 1702, 107, 44.86634000, 7.26762000),
 (59009, 'Prasco', 1702, 107, 44.63938000, 8.55167000),
@@ -58709,7 +58709,7 @@ INSERT INTO c_cities VALUES
 (59505, 'Roccalbegna', 1664, 107, 42.78630000, 11.50788000),
 (59506, 'Roccalumera', 1709, 107, 37.97554000, 15.39439000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (59507, 'Roccamandolfi', 1695, 107, 41.49583000, 14.35217000),
 (59508, 'Roccamena', 1709, 107, 37.83824000, 13.15513000),
 (59509, 'Roccamonfina', 1669, 107, 41.28683000, 13.97905000),
@@ -59211,7 +59211,7 @@ INSERT INTO c_cities VALUES
 (60005, 'San Giuliano Terme', 1664, 107, 43.76372000, 10.43856000),
 (60006, 'San Giuliano Vecchio', 1702, 107, 44.88902000, 8.76057000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (60007, 'San Giuliano del Sannio', 1695, 107, 41.45752000, 14.64169000),
 (60008, 'San Giuliano di Puglia', 1695, 107, 41.68796000, 14.96231000),
 (60009, 'San Giuseppe', 1773, 107, 44.72202000, 12.21712000),
@@ -59713,7 +59713,7 @@ INSERT INTO c_cities VALUES
 (60505, 'Santena', 1702, 107, 44.94624000, 7.77303000),
 (60506, 'Santeramo in Colle', 1688, 107, 40.79236000, 16.75873000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (60507, 'Santerno', 1773, 107, 44.43697000, 12.05533000),
 (60508, 'Santhià', 1702, 107, 45.36795000, 8.17012000),
 (60509, 'Santi Cosma e Damiano', 1678, 107, 41.30091000, 13.81565000),
@@ -60215,7 +60215,7 @@ INSERT INTO c_cities VALUES
 (61005, 'Spiazzo', 1725, 107, 46.10360000, 10.73937000),
 (61006, 'Spicchio-Sovigliana', 1664, 107, 43.73016000, 10.93921000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (61007, 'Spigno Monferrato', 1702, 107, 44.54314000, 8.33395000),
 (61008, 'Spigno Saturnia Inferiore', 1678, 107, 41.31146000, 13.73685000),
 (61009, 'Spigno Saturnia Superiore', 1678, 107, 41.31425000, 13.70888000),
@@ -60717,7 +60717,7 @@ INSERT INTO c_cities VALUES
 (61505, 'Trevignano', 1753, 107, 45.73670000, 12.06719000),
 (61506, 'Trevignano Romano', 1678, 107, 42.16020000, 12.23775000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (61507, 'Treville', 1702, 107, 45.09685000, 8.35954000),
 (61508, 'Treviolo', 1705, 107, 45.67368000, 9.61195000),
 (61509, 'Treviso', 1753, 107, 45.66673000, 12.24160000),
@@ -61219,7 +61219,7 @@ INSERT INTO c_cities VALUES
 (62005, 'Villa Minozzo', 1773, 107, 44.36480000, 10.46545000),
 (62006, 'Villa Musone', 1670, 107, 43.44624000, 13.60312000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (62007, 'Villa Opicina', 1756, 107, 45.68780000, 13.78861000),
 (62008, 'Villa Pedergnano', 1705, 107, 45.58528000, 9.99381000),
 (62009, 'Villa Pigna', 1670, 107, 42.83324000, 13.63446000),
@@ -61721,7 +61721,7 @@ INSERT INTO c_cities VALUES
 (62506, 'Delacree Park/ Union Gardens', 3751, 108, 17.99210000, -76.82240000),
 (62507, 'Delacree Pen', 3751, 108, 17.99579000, -76.81709000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (62508, 'Delveland', 3742, 108, 18.29709000, -78.23962000),
 (62509, 'Denham Town', 3748, 108, 17.97812000, -76.79984000),
 (62510, 'Devon', 3754, 108, 18.16595000, -77.52507000),
@@ -62223,7 +62223,7 @@ INSERT INTO c_cities VALUES
 (63007, 'Spanish Town', 3746, 108, 17.99107000, -76.95742000),
 (63008, 'Spanish Town Central', 3746, 108, 17.98014000, -76.92294000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (63009, 'Spicy Hill', 3755, 108, 18.45763000, -77.54751000),
 (63010, 'Spot Valley', 3745, 108, 18.47869000, -77.79106000),
 (63011, 'Spring Bank', 3750, 108, 17.95995000, -76.32596000),
@@ -62719,7 +62719,7 @@ INSERT INTO c_cities VALUES
 (63509, 'Hitachiōmiya-shi', 851, 109, 36.61371000, 140.33990000),
 (63510, 'Hitachiōta-shi', 851, 109, 36.64836000, 140.50536000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (63511, 'Hitoyoshi', 846, 109, 32.21667000, 130.75000000),
 (63512, 'Hitoyoshi Shi', 846, 109, 32.17298000, 130.74013000),
 (63513, 'Hobaramachi', 847, 109, 37.81667000, 140.55000000),
@@ -63221,7 +63221,7 @@ INSERT INTO c_cities VALUES
 (64012, 'Miyazu-shi', 834, 109, 35.55596000, 135.17662000),
 (64013, 'Miyoshi', 828, 109, 34.80000000, 132.85000000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (64014, 'Miyoshi Shi', 828, 109, 34.79201000, 132.86435000),
 (64015, 'Miyoshi Shi', 836, 109, 33.93349000, 133.85184000),
 (64016, 'Miyoshi-gun', 836, 109, 34.03647000, 133.91818000),
@@ -63723,7 +63723,7 @@ INSERT INTO c_cities VALUES
 (64521, 'Toyama Shi', 838, 109, 36.55146000, 137.29872000),
 (64522, 'Toyoake', 827, 109, 35.03800000, 136.99931000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (64523, 'Toyoake-shi', 827, 109, 35.06248000, 137.00887000),
 (64524, 'Toyohama', 827, 109, 34.70933000, 136.93425000),
 (64525, 'Toyohashi', 827, 109, 34.76667000, 137.38333000),
@@ -64221,7 +64221,7 @@ INSERT INTO c_cities VALUES
 (65023, 'Srŏk Sâmraông', 3987, 37, 14.25039000, 103.62739000),
 (65024, 'Srŏk Ta Vêng', 3990, 37, 14.29192000, 107.24031000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (65025, 'Srŏk Tbêng Méanchey', 3973, 37, 13.78622000, 105.01586000),
 (65026, 'Srŏk Trâpeăng Prasat', 3987, 37, 14.25809000, 104.30835000),
 (65027, 'Srŏk Véal Vêng', 3977, 37, 12.24230000, 103.13444000),
@@ -64723,7 +64723,7 @@ INSERT INTO c_cities VALUES
 (65525, 'Ulju-gun', 3852, 116, 35.56233000, 129.12690000),
 (65526, 'Ulleung-gun', 3855, 116, 37.50442000, 130.86084000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (65527, 'Ulsan', 3852, 116, 35.53722000, 129.31667000),
 (65528, 'Ungsang', 3857, 116, 35.40611000, 129.16861000),
 (65529, 'Wabu', 3847, 116, 37.58972000, 127.22028000),
@@ -65225,7 +65225,7 @@ INSERT INTO c_cities VALUES
 (66026, 'Bongalo', 3759, 186, 13.76666000, -61.02991000),
 (66027, 'Bonneterre', 3766, 186, 14.06994000, -60.94146000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (66028, 'Bonneterre Gardens', 3766, 186, 14.06737000, -60.93393000),
 (66029, 'Bordelais', 3756, 186, 13.89552000, -60.90092000),
 (66030, 'Bosquet D''Or', 3756, 186, 13.92886000, -60.91127000),
@@ -65727,7 +65727,7 @@ INSERT INTO c_cities VALUES
 (66528, 'Ratnapura District', 2803, 208, 6.58310000, 80.58330000),
 (66529, 'Sigiriya', 2798, 208, 7.94946000, 80.75037000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (66530, 'Sri Jayewardenepura Kotte', 2802, 208, 6.88297000, 79.90708000),
 (66531, 'Talawakele', 2798, 208, 6.93710000, 80.65810000),
 (66532, 'Talpe', 2801, 208, 5.99990000, 80.27870000),
@@ -66227,7 +66227,7 @@ INSERT INTO c_cities VALUES
 (67048, 'Agadir-Ida-ou-Tnan', 3297, 149, 30.58333000, -9.50000000),
 (67049, 'Agdz', 3290, 149, 30.69356000, -6.44628000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (67050, 'Aguelmous', 3317, 149, 33.16139000, -5.84626000),
 (67052, 'Akhfennir', 3298, 149, 28.09455000, -12.05157000),
 (67053, 'Aknoul', 3313, 149, 34.65371000, -3.86754000),
@@ -66709,7 +66709,7 @@ INSERT INTO c_cities VALUES
 (67553, 'Veljusa', 710, 129, 41.47611000, 22.56750000),
 (67554, 'Vevčani', 662, 129, 41.24056000, 20.59333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (67555, 'Vinica', 672, 129, 41.88278000, 22.50917000),
 (67556, 'Vladimirovo', 716, 129, 41.71000000, 22.79278000),
 (67557, 'Vraneštica', 688, 129, 41.44496000, 21.02683000),
@@ -67206,7 +67206,7 @@ INSERT INTO c_cities VALUES
 (68055, 'Acaxochitlán', 3470, 142, 20.16674000, -98.18971000),
 (68056, 'Acaxtlahuacán de Albino Zertuche', 3476, 142, 18.01714000, -98.54018000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (68057, 'Acayuca', 3470, 142, 20.02567000, -98.84110000),
 (68058, 'Acayucan', 3464, 142, 17.94979000, -94.91386000),
 (68059, 'Acazónica', 3464, 142, 19.21284000, -96.58978000),
@@ -67708,7 +67708,7 @@ INSERT INTO c_cities VALUES
 (68556, 'Barrio el Boncho', 3450, 142, 19.42611000, -100.10639000),
 (68557, 'Barrio el Vivero', 3450, 142, 19.45306000, -100.03528000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (68558, 'Barrio la Joya', 3450, 142, 19.42000000, -100.09972000),
 (68559, 'Barrio la Tenería', 3450, 142, 19.69361000, -99.79194000),
 (68560, 'Barrio los Tules', 3450, 142, 19.42917000, -100.07472000),
@@ -68210,7 +68210,7 @@ INSERT INTO c_cities VALUES
 (69063, 'Chilapa', 3464, 142, 18.98861000, -97.15417000),
 (69064, 'Chilapa', 3477, 142, 22.03138000, -105.23057000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (69065, 'Chilapa de Álvarez', 3459, 142, 17.59917000, -99.17389000),
 (69066, 'Chilchota', 3450, 142, 19.84654000, -102.11716000),
 (69067, 'Chilchota', 3474, 142, 19.84190000, -102.08477000),
@@ -68712,7 +68712,7 @@ INSERT INTO c_cities VALUES
 (69564, 'Cuaracurío', 3474, 142, 20.06102000, -101.14774000),
 (69565, 'Cuarta Brigada', 3469, 142, 20.62194000, -101.28001000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (69566, 'Cuartel la Mesa (El Asoleadero)', 3474, 142, 19.56972000, -100.28694000),
 (69567, 'Cuatolol', 3470, 142, 21.11967000, -98.82563000),
 (69568, 'Cuatro Caminos', 3474, 142, 18.98826000, -102.10360000),
@@ -69214,7 +69214,7 @@ INSERT INTO c_cities VALUES
 (70068, 'El Obraje', 3462, 142, 22.18059000, -101.59057000),
 (70069, 'El Obraje', 3450, 142, 19.72269000, -99.96259000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (70070, 'El Ocotal', 3450, 142, 19.67983000, -99.47008000),
 (70071, 'El Ocotito', 3459, 142, 17.24603000, -99.51525000),
 (70072, 'El Olvera', 3470, 142, 20.27000000, -99.02556000),
@@ -69716,7 +69716,7 @@ INSERT INTO c_cities VALUES
 (70569, 'Guadalcázar', 3461, 142, 22.61804000, -100.39936000),
 (70570, 'Guadalupe', 3464, 142, 18.81560000, -96.92444000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (70571, 'Guadalupe', 3451, 142, 14.98033000, -92.33938000),
 (70572, 'Guadalupe', 3462, 142, 22.74753000, -102.51874000),
 (70573, 'Guadalupe', 3452, 142, 25.67678000, -100.25646000),
@@ -70218,7 +70218,7 @@ INSERT INTO c_cities VALUES
 (71076, 'Jomanichim', 3451, 142, 16.90056000, -92.47222000),
 (71077, 'Jomulco', 3477, 142, 21.10394000, -104.42378000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (71078, 'Jonacapa', 3470, 142, 20.43358000, -99.53306000),
 (71079, 'Jonacatepec', 3465, 142, 18.68081000, -98.80336000),
 (71080, 'Jonotla', 3476, 142, 20.03032000, -97.57530000),
@@ -70720,7 +70720,7 @@ INSERT INTO c_cities VALUES
 (71578, 'Las Bocas', 3468, 142, 26.58821000, -109.33622000),
 (71579, 'Las Brisas', 3451, 142, 15.51681000, -93.11763000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (71580, 'Las Brisas', 3449, 142, 25.49022000, -108.24587000),
 (71581, 'Las Brisas', 3457, 142, 30.96056000, -116.16444000),
 (71582, 'Las Catarinas', 3462, 142, 23.09115000, -102.61597000),
@@ -71222,7 +71222,7 @@ INSERT INTO c_cities VALUES
 (72080, 'Mesa de Guadalupe', 3464, 142, 19.56403000, -96.69948000),
 (72081, 'Mesa del Huracán', 3447, 142, 29.67045000, -108.25182000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (72082, 'Mesa del Nayar', 3477, 142, 22.21770000, -104.65352000),
 (72083, 'Mesillas', 3449, 142, 23.24652000, -106.04783000),
 (72084, 'Mesillas', 3455, 142, 20.13653000, -100.00157000),
@@ -71724,7 +71724,7 @@ INSERT INTO c_cities VALUES
 (72584, 'Palizada', 3475, 142, 18.25261000, -92.07779000),
 (72585, 'Palma Grande', 3477, 142, 21.99333000, -105.38944000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (72586, 'Palma Pegada', 3461, 142, 22.71046000, -101.79187000),
 (72587, 'Palma Sola', 3464, 142, 19.77132000, -96.43225000),
 (72588, 'Palmar Chico', 3450, 142, 18.69593000, -100.36852000),
@@ -72226,7 +72226,7 @@ INSERT INTO c_cities VALUES
 (73085, 'Rayones', 3452, 142, 25.01799000, -100.07362000),
 (73086, 'Rayón', 3461, 142, 21.84329000, -99.64258000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (73087, 'Rayón', 3451, 142, 17.20137000, -93.01110000),
 (73088, 'Rayón', 3468, 142, 29.71195000, -110.56749000),
 (73089, 'Real Hacienda (Metrópolis)', 3474, 142, 19.75056000, -101.19694000),
@@ -72728,7 +72728,7 @@ INSERT INTO c_cities VALUES
 (73587, 'San Francisco Peribán', 3474, 142, 19.55601000, -102.39844000),
 (73588, 'San Francisco Pujiltic', 3451, 142, 16.27922000, -92.45319000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (73589, 'San Francisco Putla', 3450, 142, 19.12778000, -99.63556000),
 (73590, 'San Francisco Sola', 3448, 142, 16.51584000, -96.97488000),
 (73591, 'San Francisco Solis', 3450, 142, 19.92969000, -100.04506000),
@@ -73230,7 +73230,7 @@ INSERT INTO c_cities VALUES
 (74089, 'San Martín Azcatepec', 3450, 142, 19.68667000, -98.97278000),
 (74090, 'San Martín Cachihuapan', 3450, 142, 19.70789000, -99.43124000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (74091, 'San Martín Caltenco', 3476, 142, 18.88487000, -97.81887000),
 (74092, 'San Martín Chalchicuautla', 3461, 142, 21.37033000, -98.65697000),
 (74093, 'San Martín Coapaxtongo', 3450, 142, 18.99417000, -99.57000000),
@@ -73732,7 +73732,7 @@ INSERT INTO c_cities VALUES
 (74592, 'Santa Catarina Yecahuizotl', 3473, 142, 19.31205000, -98.96461000),
 (74593, 'Santa Catarina de Tepehuanes', 3453, 142, 25.33961000, -105.72445000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (74594, 'Santa Catarina del Monte', 3450, 142, 19.48404000, -98.77239000),
 (74595, 'Santa Cecilia Jalieza', 3448, 142, 16.88383000, -96.61558000),
 (74596, 'Santa Cecilia Tepetitlán', 3476, 142, 19.19254000, -97.43395000),
@@ -74234,7 +74234,7 @@ INSERT INTO c_cities VALUES
 (75094, 'Sinapan', 3464, 142, 18.53480000, -95.29287000),
 (75095, 'Singuilucan', 3470, 142, 19.98964000, -98.51923000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (75096, 'Siqueros', 3449, 142, 23.34177000, -106.24124000),
 (75097, 'Sisal', 3466, 142, 21.16700000, -90.02532000),
 (75098, 'Sisoguichi', 3447, 142, 27.78304000, -107.49517000),
@@ -74736,7 +74736,7 @@ INSERT INTO c_cities VALUES
 (75600, 'Tlachichilco', 3464, 142, 20.62123000, -98.19900000),
 (75601, 'Tlachichilco', 3448, 142, 17.62220000, -98.34312000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (75602, 'Tlachichuca', 3476, 142, 19.11485000, -97.41915000),
 (75603, 'Tlacoachistlahuaca', 3459, 142, 16.92618000, -98.25896000),
 (75604, 'Tlacoapa', 3459, 142, 17.24642000, -98.76947000),
@@ -75238,7 +75238,7 @@ INSERT INTO c_cities VALUES
 (76104, 'Víctor Rosales', 3462, 142, 22.94889000, -102.70222000),
 (76105, 'X Cabil', 3467, 142, 20.16542000, -88.46398000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (76106, 'X-Cán', 3466, 142, 20.85715000, -87.66915000),
 (76107, 'X-Hazil Sur', 3467, 142, 19.39167000, -88.07417000),
 (76108, 'X-pichil', 3467, 142, 19.69529000, -88.37681000),
@@ -75740,7 +75740,7 @@ INSERT INTO c_cities VALUES
 (76610, 'Matola', 3332, 150, -25.96222000, 32.45889000),
 (76611, 'Matutiune District', 3332, 150, -26.43418000, 32.58820000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (76612, 'Maxixe', 3330, 150, -23.85972000, 35.34722000),
 (76613, 'Moamba District', 3332, 150, -25.60934000, 32.24321000),
 (76614, 'Mocímboa', 3327, 150, -11.31667000, 40.35000000),
@@ -75874,7 +75874,7 @@ INSERT INTO c_cities VALUES
 (76742, 'Téra', 67, 160, 14.00776000, 0.75306000),
 (76743, 'Zinder', 69, 160, 13.80716000, 8.98810000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (77154, 'Achuapa', 944, 159, 13.05370000, -86.59004000),
 (77155, 'Acoyapa', 940, 159, 11.97028000, -85.17113000),
 (77156, 'Altagracia', 942, 159, 11.56615000, -85.57840000),
@@ -76334,7 +76334,7 @@ INSERT INTO c_cities VALUES
 (77611, 'Dronryp', 2622, 156, 53.20000000, 5.65000000),
 (77612, 'Dronten', 2619, 156, 52.52500000, 5.71806000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (77613, 'Drumpt', 2611, 156, 51.89700000, 5.41043000),
 (77614, 'Druten', 2611, 156, 51.88833000, 5.60556000),
 (77615, 'Duindorp', 2614, 156, 52.09078000, 4.26038000),
@@ -76836,7 +76836,7 @@ INSERT INTO c_cities VALUES
 (78428, 'Niekerk', 2617, 156, 53.22500000, 6.35278000),
 (78429, 'Nieuw- en Sint Joosland', 2620, 156, 51.48333000, 3.65694000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (78430, 'Nieuw-Beijerland', 2614, 156, 51.81250000, 4.34306000),
 (78431, 'Nieuw-Buinen', 2613, 156, 52.96250000, 6.95000000),
 (78432, 'Nieuw-Dordrecht', 2613, 156, 52.74833000, 6.96806000),
@@ -77338,7 +77338,7 @@ INSERT INTO c_cities VALUES
 (78928, 'West Betuwe', 2611, 156, 51.86158000, 5.20935000),
 (78929, 'West-Souburg', 2620, 156, 51.46417000, 3.59167000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (78930, 'West-Terschelling', 2622, 156, 53.35911000, 5.21482000),
 (78931, 'Westdorpe', 2620, 156, 51.23250000, 3.82639000),
 (78932, 'Westeinde', 2622, 156, 53.20853000, 5.76812000),
@@ -77840,7 +77840,7 @@ INSERT INTO c_cities VALUES
 (79430, 'Porsgrunn', 1024, 165, 59.14190000, 9.65680000),
 (79431, 'Prestestranda', 1024, 165, 59.09773000, 9.05866000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (79432, 'Prestfoss', 5449, 165, 60.04343000, 9.63520000),
 (79433, 'Raarvihke - Røyrvik', 1006, 165, 64.88380000, 13.56310000),
 (79434, 'Radøy', 1018, 165, 60.64187000, 5.04110000),
@@ -78338,7 +78338,7 @@ INSERT INTO c_cities VALUES
 (79942, 'Nizwá', 3058, 166, 22.93333000, 57.53333000),
 (79943, 'Oman Smart Future City', 3050, 166, 23.65270000, 57.59926000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (79944, 'Rustaq', 3050, 166, 23.39083000, 57.42444000),
 (79945, 'Seeb', 3055, 166, 23.67027000, 58.18911000),
 (79946, 'Shināş', 3048, 166, 24.74260000, 56.46698000),
@@ -78840,7 +78840,7 @@ INSERT INTO c_cities VALUES
 (80442, 'Púcuro', 1385, 170, 7.97876000, -77.48758000),
 (80443, 'Quebrada Bonita Adentro', 1386, 170, 9.29662000, -79.70606000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (80444, 'Quebrada Canoa', 1391, 170, 8.43333000, -81.78333000),
 (80445, 'Quebrada Tula', 1391, 170, 8.84037000, -81.99645000),
 (80446, 'Quebrada de Oro', 1392, 170, 8.03548000, -81.38692000),
@@ -79342,7 +79342,7 @@ INSERT INTO c_cities VALUES
 (80945, 'San Isidro', 3695, 173, -12.11667000, -77.05000000),
 (80946, 'San Jerónimo', 3699, 173, -13.65138000, -73.36388000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (80947, 'San Jerónimo', 3693, 173, -11.95591000, -75.28411000),
 (80948, 'San José', 3702, 173, -6.73813000, -79.82750000),
 (80949, 'San Juan Bautista', 3700, 173, -14.01083000, -75.73583000),
@@ -79844,7 +79844,7 @@ INSERT INTO c_cities VALUES
 (81488, 'Baliwagan', 1363, 174, 8.71861000, 124.79056000),
 (81489, 'Ballesteros', 1342, 174, 18.41260000, 121.51520000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (81490, 'Baloc', 1345, 174, 15.64350000, 120.88520000),
 (81491, 'Balocawehay', 1352, 174, 10.72210000, 124.96780000),
 (81492, 'Balogo', 1344, 174, 10.11480000, 123.17060000),
@@ -80346,7 +80346,7 @@ INSERT INTO c_cities VALUES
 (82072, 'Calumpang', 1345, 174, 15.17400000, 121.02490000),
 (82073, 'Calumpit', 1345, 174, 14.91639000, 120.76583000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (82074, 'Caluya', 1336, 174, 11.93100000, 121.54770000),
 (82075, 'Cama Juan', 1345, 174, 15.39223000, 120.76848000),
 (82076, 'Camachile', 1345, 174, 14.64361000, 120.58083000),
@@ -80848,7 +80848,7 @@ INSERT INTO c_cities VALUES
 (82646, 'Guiset East', 1355, 174, 16.06667000, 120.68333000),
 (82647, 'Guisguis', 1345, 174, 15.79280000, 119.97660000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (82648, 'Guisguis', 1356, 174, 13.87380000, 121.51890000),
 (82649, 'Guisijan', 1336, 174, 11.09320000, 122.04610000),
 (82650, 'Guiuan', 1290, 174, 10.87878670, 125.62915880),
@@ -81350,7 +81350,7 @@ INSERT INTO c_cities VALUES
 (83197, 'Lucapon', 1345, 174, 15.69980000, 119.93200000),
 (83198, 'Lucban', 1275, 174, 14.11965940, 121.48818570);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (83201, 'Lucena', 1275, 174, 13.93905170, 121.54677340),
 (83202, 'Lucero', 1355, 174, 16.40510000, 119.91240000),
 (83203, 'Lucero', 1336, 174, 11.45420000, 122.46431000),
@@ -81852,7 +81852,7 @@ INSERT INTO c_cities VALUES
 (83769, 'Nancalobasaan', 1355, 174, 15.93420000, 120.84260000),
 (83770, 'Nancamarinan', 1345, 174, 15.67520000, 120.53640000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (83771, 'Nangalisan', 1335, 174, 16.43440000, 120.47780000),
 (83772, 'Nangan', 1340, 174, 6.47264000, 126.12438000),
 (83773, 'Nangka', 1344, 174, 9.40230000, 122.82440000),
@@ -82354,7 +82354,7 @@ INSERT INTO c_cities VALUES
 (84354, 'Ronda', 1306, 174, 9.99770540, 123.37371430),
 (84357, 'Rosario', 1307, 174, 14.41589770, 120.84110200);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (84360, 'Rotonda', 1310, 174, 6.51911110, 124.88950430),
 (84362, 'Roxas', 1354, 174, 10.32150000, 119.34510000),
 (84363, 'Roxas City', 1292, 174, 11.56447990, 122.67955860),
@@ -82856,7 +82856,7 @@ INSERT INTO c_cities VALUES
 (85071, 'Tayaman', 1354, 174, 13.22950000, 120.57260000),
 (85072, 'Tayasan', 1350, 174, 9.95619580, 123.00683100);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (85073, 'Taypano', 1363, 174, 8.37083000, 124.55944000),
 (85074, 'Taysan', 1359, 174, 13.75887780, 121.14322940),
 (85077, 'Taytay', 1361, 174, 10.86069400, 119.15181280),
@@ -83358,7 +83358,7 @@ INSERT INTO c_cities VALUES
 (85610, 'Mingora', 3171, 167, 34.77950000, 72.36265000),
 (85611, 'Miran Shah', 3173, 167, 33.00059000, 70.07117000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (85612, 'Miro Khan', 3175, 167, 27.75985000, 68.09195000),
 (85613, 'Mirpur Bhtoro', 3175, 167, 24.72852000, 68.26010000),
 (85614, 'Mirpur District', 3172, 167, 33.21556000, 73.75144000),
@@ -83860,7 +83860,7 @@ INSERT INTO c_cities VALUES
 (86113, 'Czarnocin', 1630, 176, 50.34080000, 20.51620000),
 (86114, 'Czarnocin', 1636, 176, 51.59142000, 19.68158000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (86115, 'Czarnowąsy', 1622, 176, 50.72858000, 17.89819000),
 (86116, 'Czarnożyły', 1636, 176, 51.28533000, 18.56106000),
 (86117, 'Czarny Bór', 1629, 176, 50.77083000, 16.13050000),
@@ -84362,7 +84362,7 @@ INSERT INTO c_cities VALUES
 (86614, 'Karniewo', 1637, 176, 52.83700000, 20.98886000),
 (86615, 'Karpacz', 1629, 176, 50.77669000, 15.75594000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (86616, 'Karsin', 1624, 176, 53.90768000, 17.92093000),
 (86617, 'Kartuzy', 1624, 176, 54.33424000, 18.19735000),
 (86618, 'Karłowice', 1629, 176, 51.14132000, 17.05212000),
@@ -84864,7 +84864,7 @@ INSERT INTO c_cities VALUES
 (87114, 'Murów', 1622, 176, 50.86307000, 17.94557000),
 (87115, 'Muszyna', 1635, 176, 49.35661000, 20.89718000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (87116, 'Mykanów', 1623, 176, 50.92360000, 19.20050000),
 (87117, 'Mysiadło', 1637, 176, 52.10216000, 21.01856000),
 (87118, 'Myszków', 1623, 176, 50.57520000, 19.32461000),
@@ -85366,7 +85366,7 @@ INSERT INTO c_cities VALUES
 (87614, 'Powiat olsztyński', 1628, 176, 53.72922000, 20.56641000),
 (87615, 'Powiat opatowski', 1630, 176, 50.79639000, 21.44531000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (87616, 'Powiat opoczyński', 1636, 176, 51.39265000, 20.19430000),
 (87617, 'Powiat opolski', 1638, 176, 51.12904000, 22.00944000),
 (87618, 'Powiat opolski', 1622, 176, 50.73689000, 17.98462000),
@@ -85868,7 +85868,7 @@ INSERT INTO c_cities VALUES
 (88114, 'Skołyszyn', 1626, 176, 49.74955000, 21.33665000),
 (88115, 'Skrwilno', 1625, 176, 53.01607000, 19.62364000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (88116, 'Skrzydlna', 1635, 176, 49.75343000, 20.18618000),
 (88117, 'Skrzyszów', 1635, 176, 49.99373000, 21.06139000),
 (88118, 'Skrzyszów', 1623, 176, 49.94873000, 18.48879000),
@@ -86370,7 +86370,7 @@ INSERT INTO c_cities VALUES
 (88615, 'Wysoka', 1626, 176, 50.04474000, 22.26002000),
 (88616, 'Wysoka', 1635, 176, 49.90713000, 19.60356000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (88617, 'Wysoka', 1634, 176, 53.18091000, 17.08353000),
 (88618, 'Wysoka', 1623, 176, 50.42989000, 19.35368000),
 (88619, 'Wysoka Głogowska', 1626, 176, 50.16019000, 22.02124000),
@@ -86872,7 +86872,7 @@ INSERT INTO c_cities VALUES
 (89118, 'Charneca de Caparica', 2242, 177, 38.62032000, -9.19426000),
 (89119, 'Chaves', 2234, 177, 41.73961000, -7.45030000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (89120, 'Chavão', 2244, 177, 41.45235000, -8.60194000),
 (89121, 'Cinfães', 2237, 177, 41.03986000, -8.11218000),
 (89122, 'Coimbra', 2246, 177, 40.20564000, -8.41955000),
@@ -87374,7 +87374,7 @@ INSERT INTO c_cities VALUES
 (89622, 'Valado de Frades', 2240, 177, 39.58432000, -9.02290000),
 (89623, 'Valbom', 2243, 177, 41.12921000, -8.56199000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (89624, 'Vale da Amoreira', 2232, 177, 39.06969000, -7.69849000),
 (89625, 'Vale de Cambra', 2235, 177, 40.84500000, -8.36022000),
 (89626, 'Vale de Figueira', 2238, 177, 39.30569000, -8.62876000),
@@ -87876,7 +87876,7 @@ INSERT INTO c_cities VALUES
 (90126, 'Bicaz', 4731, 181, 46.91667000, 26.06667000),
 (90127, 'Bicaz-Chei', 4731, 181, 46.81667000, 25.88333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (90128, 'Bicazu Ardelean', 4731, 181, 46.85000000, 25.93333000),
 (90129, 'Bichigiu', 4733, 181, 47.42522000, 24.33893000),
 (90130, 'Biertan', 4755, 181, 46.13333000, 24.51667000),
@@ -88378,7 +88378,7 @@ INSERT INTO c_cities VALUES
 (90628, 'Cerna', 4727, 181, 45.08333000, 28.31667000),
 (90629, 'Cernat', 4754, 181, 45.95000000, 26.03333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (90630, 'Cernavodă', 4737, 181, 44.33957000, 28.03273000),
 (90631, 'Cernele', 4742, 181, 44.33363000, 23.74140000),
 (90632, 'Cernetu', 4728, 181, 43.90727000, 25.45688000),
@@ -88880,7 +88880,7 @@ INSERT INTO c_cities VALUES
 (91136, 'Comuna Bucovăţ', 4742, 181, 44.29453000, 23.69512000),
 (91137, 'Comuna Bucoşniţa', 4753, 181, 45.30652000, 22.26856000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (91138, 'Comuna Bucu', 4743, 181, 44.60663000, 27.49432000),
 (91139, 'Comuna Bucureşci', 4721, 181, 46.12392000, 22.93047000),
 (91140, 'Comuna Bucşani', 4745, 181, 44.85270000, 25.64561000),
@@ -89382,7 +89382,7 @@ INSERT INTO c_cities VALUES
 (91661, 'Comuna Dorna Cândrenilor', 4720, 181, 47.34594000, 25.23735000),
 (91662, 'Comuna Dorna-Arini', 4720, 181, 47.35928000, 25.44383000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (91663, 'Comuna Dorneşti', 4720, 181, 47.88982000, 25.99415000),
 (91664, 'Comuna Dorobanţu', 4727, 181, 44.94874000, 28.30073000),
 (91665, 'Comuna Dorobanţu', 4732, 181, 44.22324000, 26.95219000),
@@ -89884,7 +89884,7 @@ INSERT INTO c_cities VALUES
 (92186, 'Comuna Lozna', 4741, 181, 47.31510000, 23.48507000),
 (92187, 'Comuna Lozna', 4740, 181, 47.94410000, 26.28694000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (92188, 'Comuna Lucieni', 4745, 181, 44.84766000, 25.41990000),
 (92189, 'Comuna Luciu', 4756, 181, 44.97510000, 27.05781000),
 (92190, 'Comuna Ludeşti', 4745, 181, 44.90396000, 25.22557000),
@@ -90386,7 +90386,7 @@ INSERT INTO c_cities VALUES
 (92708, 'Comuna Pârâu', 4759, 181, 45.85139000, 25.21584000),
 (92709, 'Comuna Pârşcoveni', 4738, 181, 44.29678000, 24.21836000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (92710, 'Comuna Pãlatca', 4734, 181, 46.87358000, 23.98288000),
 (92711, 'Comuna Pãltiniş', 4753, 181, 45.40607000, 22.11233000),
 (92712, 'Comuna Pãuleni-Ciuc', 4749, 181, 46.40073000, 25.84076000),
@@ -90888,7 +90888,7 @@ INSERT INTO c_cities VALUES
 (93232, 'Comuna Tãlpaş', 4742, 181, 44.68256000, 23.74391000),
 (93233, 'Comuna Tãmãdãu Mare', 4732, 181, 44.45951000, 26.57622000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (93234, 'Comuna Tãmãşeu', 4723, 181, 47.22096000, 21.90399000),
 (93235, 'Comuna Tãtãranu', 4758, 181, 45.51621000, 27.30930000),
 (93236, 'Comuna Tăcuta', 4752, 181, 46.93630000, 27.66505000),
@@ -91390,7 +91390,7 @@ INSERT INTO c_cities VALUES
 (93749, 'Crângurile de Sus', 4745, 181, 44.76667000, 25.23333000),
 (93750, 'Crăciunei', 4738, 181, 44.14575000, 24.66309000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (93751, 'Crăciunelu de Jos', 4724, 181, 46.18333000, 23.83333000),
 (93752, 'Crăciunești', 4760, 181, 47.95551000, 23.98267000),
 (93753, 'Crăcăoani', 4731, 181, 47.09836000, 26.31111000),
@@ -91892,7 +91892,7 @@ INSERT INTO c_cities VALUES
 (94251, 'Făget', 4748, 181, 45.85000000, 22.18333000),
 (94252, 'Făget', 4744, 181, 46.58891000, 26.05349000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (94253, 'Făgetu', 4729, 181, 45.13668000, 26.02018000),
 (94254, 'Făgetu', 4722, 181, 44.90616000, 24.91159000),
 (94255, 'Făgeţelu', 4738, 181, 44.78333000, 24.53333000),
@@ -92394,7 +92394,7 @@ INSERT INTO c_cities VALUES
 (94752, 'Jugureni', 4729, 181, 45.10000000, 26.45000000),
 (94753, 'Jupâneşti', 4750, 181, 44.90000000, 23.53333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (94754, 'Jupânești', 4722, 181, 45.06667000, 24.85000000),
 (94755, 'Jurilovca', 4727, 181, 44.76667000, 28.86667000),
 (94756, 'Lacu Sărat', 4736, 181, 45.21867000, 27.88764000),
@@ -92896,7 +92896,7 @@ INSERT INTO c_cities VALUES
 (95255, 'Măluşteni', 4752, 181, 46.18333000, 27.91667000),
 (95256, 'Mălâncrav', 4755, 181, 46.11003000, 24.64810000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (95257, 'Măneciu-Ungureni', 4729, 181, 45.31667000, 25.98333000),
 (95258, 'Măneşti', 4729, 181, 44.86667000, 25.85000000),
 (95259, 'Măneşti', 4745, 181, 44.96667000, 25.28333000),
@@ -93398,7 +93398,7 @@ INSERT INTO c_cities VALUES
 (95765, 'Peștișu Mare', 4721, 181, 45.80192000, 22.92704000),
 (95766, 'Pianu de Jos', 4724, 181, 45.93528000, 23.48912000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (95767, 'Pianu de Sus', 4724, 181, 45.90000000, 23.48333000),
 (95768, 'Piatra', 4738, 181, 44.36054000, 24.29557000),
 (95769, 'Piatra', 4737, 181, 44.40492000, 28.56143000),
@@ -93900,7 +93900,7 @@ INSERT INTO c_cities VALUES
 (96267, 'Scheiu de Sus', 4745, 181, 44.95602000, 25.19317000),
 (96268, 'Schela', 4747, 181, 45.50000000, 27.81667000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (96269, 'Schitu', 4738, 181, 44.35000000, 24.56667000),
 (96270, 'Schitu', 4726, 181, 44.14083000, 25.83667000),
 (96271, 'Schitu', 4737, 181, 43.94279000, 28.62829000),
@@ -94402,7 +94402,7 @@ INSERT INTO c_cities VALUES
 (96775, 'Vasilaţi', 4732, 181, 44.28778000, 26.44750000),
 (96776, 'Vaslui', 4752, 181, 46.63333000, 27.73333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (96777, 'Vatra Dornei', 4720, 181, 47.35000000, 25.36667000),
 (96778, 'Vatra Moldoviţei', 4720, 181, 47.65000000, 25.56667000),
 (96779, 'Vaşcău', 4723, 181, 46.46667000, 22.46667000),
@@ -94904,7 +94904,7 @@ INSERT INTO c_cities VALUES
 (97285, 'Majur', 3719, 196, 44.77105000, 19.65512000),
 (97286, 'Mala Moštanica', 3728, 196, 44.63834000, 20.30600000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (97287, 'Mali Zvornik', 3719, 196, 44.37344000, 19.10651000),
 (97288, 'Margita', 3713, 196, 45.21598000, 21.17527000),
 (97289, 'Mačva', 3719, 196, 44.61472000, 19.47222000),
@@ -95406,7 +95406,7 @@ INSERT INTO c_cities VALUES
 (97797, 'Barsovo', 1838, 182, 61.16667000, 73.16667000),
 (97798, 'Barsuki', 1895, 182, 54.26548000, 37.48746000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (97799, 'Barsukovskaya', 1868, 182, 44.76320000, 41.81910000),
 (97800, 'Barvikha', 1882, 182, 55.74212000, 37.27926000),
 (97801, 'Baryatino', 1844, 182, 54.31206000, 34.52096000),
@@ -95908,7 +95908,7 @@ INSERT INTO c_cities VALUES
 (98300, 'Dolgoprudnyy', 1882, 182, 55.94958000, 37.50183000),
 (98301, 'Dolgorukovo', 1889, 182, 52.31945000, 38.34527000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (98302, 'Dolgorukovskiy Rayon', 1889, 182, 52.33333000, 38.33333000),
 (98303, 'Dolinsk', 1875, 182, 47.32946000, 142.79291000),
 (98304, 'Dolzhanskaya', 1891, 182, 46.63369000, 37.80246000),
@@ -96410,7 +96410,7 @@ INSERT INTO c_cities VALUES
 (98800, 'Kaltasy', 1854, 182, 55.96926000, 54.80321000),
 (98801, 'Kaltay', 1872, 182, 56.27917000, 84.87861000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (98802, 'Kaluga', 1844, 182, 54.52930000, 36.27542000),
 (98803, 'Kalyazin', 1860, 182, 57.24028000, 37.84333000),
 (98804, 'Kalyazinskiy Rayon', 1860, 182, 57.25000000, 37.83333000),
@@ -96912,7 +96912,7 @@ INSERT INTO c_cities VALUES
 (99301, 'Krasnofarfornyy', 1834, 182, 59.13640000, 31.85023000),
 (99302, 'Krasnogorodsk', 1863, 182, 56.83568000, 28.28224000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (99303, 'Krasnogorsk', 1882, 182, 55.82036000, 37.33017000),
 (99304, 'Krasnogorsk', 1875, 182, 48.41728000, 142.08686000),
 (99305, 'Krasnogorskiy', 1870, 182, 56.15250000, 48.32583000),
@@ -97414,7 +97414,7 @@ INSERT INTO c_cities VALUES
 (99801, 'Marks', 1887, 182, 51.71111000, 46.74861000),
 (99802, 'Marksovskiy Rayon', 1887, 182, 51.66667000, 46.83333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (99803, 'Maromitsa', 1890, 182, 59.86828000, 48.01227000),
 (99804, 'Martan-Chu', 1893, 182, 43.06366000, 45.56217000),
 (99805, 'Martynovo', 1911, 182, 53.26667000, 85.88333000),
@@ -97916,7 +97916,7 @@ INSERT INTO c_cities VALUES
 (100301, 'Novosheshminskiy Rayon', 1861, 182, 55.08333000, 51.25000000),
 (100302, 'Novosibirsk', 1888, 182, 55.04150000, 82.93460000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (100303, 'Novosibirskiy Rayon', 1888, 182, 55.00000000, 83.00000000),
 (100304, 'Novosilikatnyy', 1911, 182, 53.30972000, 83.62389000),
 (100305, 'Novosil’', 1908, 182, 52.97387000, 37.04048000),
@@ -98418,7 +98418,7 @@ INSERT INTO c_cities VALUES
 (100801, 'Pravda', 1875, 182, 46.93972000, 142.00426000),
 (100802, 'Pravdinsk', 1902, 182, 54.44289000, 21.01785000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (100803, 'Pravdinskiy', 1882, 182, 56.06034000, 37.86266000),
 (100804, 'Pravoberezhnyy Rayon', 1853, 182, 43.16667000, 44.66667000),
 (100805, 'Pravokubanskiy', 1869, 182, 43.91721000, 41.88413000),
@@ -98920,7 +98920,7 @@ INSERT INTO c_cities VALUES
 (101301, 'Shenkurskiy Rayon', 1849, 182, 62.25000000, 42.41667000),
 (101302, 'Shentala', 1862, 182, 54.45000000, 51.48333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (101303, 'Shepsi', 1891, 182, 44.03550000, 39.14740000),
 (101304, 'Sherbakul’', 1846, 182, 54.63159000, 72.39635000),
 (101305, 'Sheregesh', 1897, 182, 52.92090000, 87.98690000),
@@ -99422,7 +99422,7 @@ INSERT INTO c_cities VALUES
 (101801, 'Tavricheskoye', 1846, 182, 54.58508000, 73.63950000),
 (101802, 'Tayga', 1897, 182, 56.06402000, 85.62238000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (101803, 'Tayginka', 1845, 182, 55.62440000, 60.50760000),
 (101804, 'Taymyrsky Dolgano-Nenetsky District', 1840, 182, 72.00000000, 95.00000000),
 (101805, 'Taytsy', 1896, 182, 59.66444000, 30.11472000),
@@ -99924,7 +99924,7 @@ INSERT INTO c_cities VALUES
 (102301, 'Vichugskiy Rayon', 1864, 182, 57.25000000, 42.00000000),
 (102302, 'Vidnoye', 1882, 182, 55.55239000, 37.70967000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (102303, 'Vidyayevo', 1843, 182, 69.31914000, 32.80488000),
 (102304, 'Vikulovo', 1907, 182, 56.81667000, 70.61069000),
 (102305, 'Vilenka', 1905, 182, 54.26930000, 38.91663000),
@@ -100426,7 +100426,7 @@ INSERT INTO c_cities VALUES
 (102801, 'Musanze', 263, 183, -1.49984000, 29.63497000),
 (102802, 'Nzega', 259, 183, -2.47900000, 29.55640000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (102803, 'Rwamagana', 261, 183, -1.94870000, 30.43470000),
 (102805, 'Abqaiq', 2856, 194, 25.93402000, 49.66880000),
 (102806, 'Abū ‘Arīsh', 2858, 194, 16.96887000, 42.83251000),
@@ -100924,7 +100924,7 @@ INSERT INTO c_cities VALUES
 (103403, 'Knivsta', 1545, 213, 59.72564000, 17.78753000),
 (103405, 'Knäred', 1548, 213, 56.51861000, 13.32423000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (103406, 'Kode', 1547, 213, 57.94263000, 11.85051000),
 (103407, 'Kolbäck', 1549, 213, 59.56516000, 16.23037000),
 (103408, 'Kolsva', 1549, 213, 59.60000000, 15.83333000),
@@ -101426,7 +101426,7 @@ INSERT INTO c_cities VALUES
 (104081, 'Cerknica', 4162, 201, 45.79306000, 14.36250000),
 (104082, 'Cerkno', 4178, 201, 46.12556000, 13.98167000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (104083, 'Cerkvenjak', 4176, 201, 46.57056000, 15.94361000),
 (104084, 'Cirkulane', 4183, 201, 46.34408000, 15.99472000),
 (104085, 'Dekani', 4319, 201, 45.54972000, 13.81361000),
@@ -101928,7 +101928,7 @@ INSERT INTO c_cities VALUES
 (104581, 'Vrútky', 4359, 200, 49.11328000, 18.91714000),
 (104582, 'Vysoké Tatry', 4354, 200, 49.13637000, 20.24386000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (104583, 'Vyšné Ružbachy', 4354, 200, 49.30387000, 20.56558000),
 (104584, 'Zlaté Moravce', 4357, 200, 48.38553000, 18.40063000),
 (104585, 'Zvolen', 4352, 200, 48.57442000, 19.15324000),
@@ -102430,7 +102430,7 @@ INSERT INTO c_cities VALUES
 (105081, '‘Irbīn', 2935, 215, 33.53719000, 36.36635000),
 (105082, 'Bhunya', 968, 212, -26.55000000, 31.01667000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (105083, 'Big Bend', 970, 212, -26.81667000, 31.93333000),
 (105084, 'Bulembu', 969, 212, -25.96667000, 31.13333000),
 (105085, 'Dvokodvweni Inkhundla', 970, 212, -26.45398000, 31.76456000),
@@ -102932,7 +102932,7 @@ INSERT INTO c_cities VALUES
 (105581, 'Amphoe Mueang Roi Et', 3510, 219, 16.01497000, 103.61584000),
 (105582, 'Amphoe Mueang Sa Kaeo', 3529, 219, 13.92969000, 102.10626000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (105583, 'Amphoe Mueang Sakon Nakhon', 3501, 219, 17.16163000, 104.10519000),
 (105584, 'Amphoe Mueang Samut Prakan', 3481, 219, 13.56855000, 100.65148000),
 (105585, 'Amphoe Mueang Samut Sakhon', 3504, 219, 13.53163000, 100.25326000),
@@ -103433,7 +103433,7 @@ INSERT INTO c_cities VALUES
 (106083, 'Terebeşti', 4746, 181, 47.68333000, 22.71667000),
 (106084, 'Teregova', 4753, 181, 45.15000000, 22.28333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (106085, 'Teremia Mare', 4748, 181, 45.93528000, 20.52500000),
 (106086, 'Terpeziţa', 4742, 181, 44.29191000, 23.50559000),
 (106087, 'Teslui', 4738, 181, 44.51667000, 24.36667000),
@@ -103935,7 +103935,7 @@ INSERT INTO c_cities VALUES
 (106583, 'Nakhon Ratchasima', 3497, 219, 14.97066000, 102.10196000),
 (106584, 'Nakhon Sawan', 3492, 219, 15.70472000, 100.13717000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (106585, 'Nakhon Si Thammarat', 3520, 219, 8.43333000, 99.96667000),
 (106586, 'Nakhon Thai', 3506, 219, 17.10056000, 100.83739000),
 (106587, 'Nam Som', 3527, 219, 17.77036000, 102.18947000),
@@ -104437,7 +104437,7 @@ INSERT INTO c_cities VALUES
 (107117, 'Alaca', 2173, 225, 40.16833000, 34.84250000),
 (107120, 'Aladağ', 2212, 225, 37.55854000, 35.40196000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (107122, 'Alanya', 2169, 225, 36.54375000, 31.99982000),
 (107124, 'Alaplı', 2213, 225, 41.18140000, 31.38514000),
 (107126, 'Alaçam', 2220, 225, 41.61563000, 35.60632000),
@@ -104939,7 +104939,7 @@ INSERT INTO c_cities VALUES
 (108142, 'Malazgirt', 2162, 225, 39.14650000, 42.53536000),
 (108144, 'Malkara', 2167, 225, 40.89000000, 26.90111000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (108146, 'Maltepe', 2170, 225, 40.95890000, 29.17866000),
 (108147, 'Mamak', 2217, 225, 39.94587000, 32.90811000),
 (108148, 'Manavgat', 2169, 225, 36.78667000, 31.44306000),
@@ -105441,7 +105441,7 @@ INSERT INTO c_cities VALUES
 (109050, 'Bugene', 1465, 218, -1.59111000, 31.14028000),
 (109051, 'Bukene', 1469, 218, -4.23333000, 32.88333000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (109052, 'Bukoba', 1465, 218, -1.33167000, 31.81222000),
 (109053, 'Bukonyo', 1468, 218, -1.95000000, 32.93333000),
 (109054, 'Bungu', 1485, 218, -7.63369000, 39.05818000),
@@ -105925,7 +105925,7 @@ INSERT INTO c_cities VALUES
 (109556, 'Dobropillia Raion', 4691, 230, 48.41667000, 37.16667000),
 (109557, 'Dobropillya', 4691, 230, 48.46147000, 37.08524000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (109558, 'Dobrovelychkivka', 4677, 230, 48.38778000, 31.18028000),
 (109560, 'Dobroye', 4689, 230, 44.86632000, 34.22661000),
 (109561, 'Dobrushino', 4689, 230, 45.37441000, 33.36547000),
@@ -106401,7 +106401,7 @@ INSERT INTO c_cities VALUES
 (110056, 'Mostys''ka', 4672, 230, 49.79467000, 23.15077000),
 (110057, 'Motovylivka', 4671, 230, 50.15821000, 30.07421000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (110058, 'Mukacheve', 4670, 230, 48.43919000, 22.71779000),
 (110059, 'Mukachevo Raion', 4670, 230, 48.41667000, 22.66667000),
 (110060, 'Murafa', 4669, 230, 48.76763000, 28.21569000),
@@ -106882,7 +106882,7 @@ INSERT INTO c_cities VALUES
 (110556, 'Strogonovka', 4689, 230, 44.94970000, 34.17924000),
 (110557, 'Stryi', 4672, 230, 49.26223000, 23.85609000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (110558, 'Studenok', 4686, 230, 49.09107000, 37.48697000),
 (110559, 'Subottsi', 4677, 230, 48.65545000, 32.52093000),
 (110560, 'Sudak', 4689, 230, 44.84924000, 34.97471000),
@@ -107374,7 +107374,7 @@ INSERT INTO c_cities VALUES
 (111056, 'Agoura', 1416, 233, 34.14306000, -118.73787000),
 (111057, 'Agoura Hills', 1416, 233, 34.13639000, -118.77453000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (111058, 'Agua Dulce', 1416, 233, 34.49638000, -118.32563000),
 (111059, 'Agua Dulce', 1407, 233, 31.65511000, -106.13887000),
 (111060, 'Agua Fria', 1423, 233, 35.65448000, -106.02224000),
@@ -107876,7 +107876,7 @@ INSERT INTO c_cities VALUES
 (111556, 'Assonet', 1433, 233, 41.79594000, -71.06782000),
 (111557, 'Assumption', 1425, 233, 39.52032000, -89.04897000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (111558, 'Assumption Parish', 1457, 233, 29.90077000, -91.06259000),
 (111559, 'Astatula', 1436, 233, 28.70972000, -81.73285000),
 (111560, 'Astor', 1436, 233, 29.16248000, -81.52535000),
@@ -108378,7 +108378,7 @@ INSERT INTO c_cities VALUES
 (112056, 'Belfast', 1453, 233, 44.42591000, -69.00642000),
 (112057, 'Belfast', 1422, 233, 40.78065000, -75.27796000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (112058, 'Belfield', 1418, 233, 46.88529000, -103.19962000),
 (112059, 'Belford', 1417, 233, 40.42594000, -74.08681000),
 (112060, 'Belgium', 1441, 233, 43.49972000, -87.85037000),
@@ -108880,7 +108880,7 @@ INSERT INTO c_cities VALUES
 (112556, 'Boone County', 1451, 233, 38.99062000, -92.30968000),
 (112557, 'Boone County', 1429, 233, 38.02300000, -81.71121000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (112558, 'Boone County', 1459, 233, 42.03655000, -93.93167000),
 (112559, 'Boone County', 1425, 233, 42.32308000, -88.82336000),
 (112560, 'Boone County', 1440, 233, 40.05080000, -86.46870000),
@@ -109382,7 +109382,7 @@ INSERT INTO c_cities VALUES
 (113056, 'Burke County', 1455, 233, 33.06115000, -82.00078000),
 (113057, 'Burke County', 1447, 233, 35.74952000, -81.70470000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (113058, 'Burke County', 1418, 233, 48.79100000, -102.51826000),
 (113059, 'Burkesville', 1419, 233, 36.79034000, -85.37052000),
 (113060, 'Burleigh County', 1418, 233, 46.97739000, -100.46873000),
@@ -109884,7 +109884,7 @@ INSERT INTO c_cities VALUES
 (113557, 'Castro Valley', 1416, 233, 37.69410000, -122.08635000),
 (113558, 'Castroville', 1407, 233, 29.35579000, -98.87864000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (113559, 'Castroville', 1416, 233, 36.76579000, -121.75800000),
 (113560, 'Caswell County', 1447, 233, 36.39335000, -79.33359000),
 (113561, 'Catahoula', 1457, 233, 30.21464000, -91.70900000),
@@ -110386,7 +110386,7 @@ INSERT INTO c_cities VALUES
 (114066, 'City of Lexington', 1427, 233, 37.77309000, -79.45244000),
 (114068, 'City of Manassas', 1427, 233, 38.76156390, -77.62171210);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (114071, 'City of Milford (balance)', 1435, 233, 41.22374000, -73.06164000),
 (114072, 'City of Newport News', 1427, 233, 37.06265000, -76.50801000),
 (114073, 'City of Norfolk', 1427, 233, 36.89126000, -76.26188000),
@@ -110888,7 +110888,7 @@ INSERT INTO c_cities VALUES
 (114578, 'Converse', 1407, 233, 29.51801000, -98.31612000),
 (114579, 'Converse', 1440, 233, 40.57754000, -85.87332000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (114580, 'Converse County', 1442, 233, 42.97233000, -105.50706000),
 (114581, 'Conway', 1444, 233, 35.08870000, -92.44210000),
 (114582, 'Conway', 1436, 233, 28.50278000, -81.33062000),
@@ -111390,7 +111390,7 @@ INSERT INTO c_cities VALUES
 (115079, 'Davison County', 1445, 233, 43.67474000, -98.14600000),
 (115080, 'Dawes County', 1408, 233, 42.71972000, -103.13544000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (115081, 'Dawson', 1455, 233, 31.77382000, -84.44800000),
 (115082, 'Dawson', 1420, 233, 44.93274000, -96.05448000),
 (115083, 'Dawson County', 1455, 233, 34.44430000, -84.17064000),
@@ -111892,7 +111892,7 @@ INSERT INTO c_cities VALUES
 (115580, 'Duval County', 1436, 233, 30.33544000, -81.64801000),
 (115581, 'Duval County', 1407, 233, 27.68133000, -98.50891000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (115582, 'Duvall', 1462, 233, 47.74232000, -121.98568000),
 (115583, 'Duxbury', 1433, 233, 42.04177000, -70.67226000),
 (115584, 'Dwight', 1425, 233, 41.09448000, -88.42506000),
@@ -112394,7 +112394,7 @@ INSERT INTO c_cities VALUES
 (116080, 'Elwood', 1425, 233, 41.40392000, -88.11172000),
 (116081, 'Elwood', 1408, 233, 40.59028000, -99.86095000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (116082, 'Elwood', 1452, 233, 40.84538000, -73.33512000),
 (116083, 'Elwood', 1414, 233, 41.69048000, -112.14106000),
 (116084, 'Ely', 1459, 233, 41.87362000, -91.58518000),
@@ -112896,7 +112896,7 @@ INSERT INTO c_cities VALUES
 (116583, 'Florence', 1434, 233, 33.03145000, -111.38734000),
 (116584, 'Florence', 1441, 233, 45.92218000, -88.25180000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (116585, 'Florence', 1450, 233, 38.39028000, -105.11860000),
 (116586, 'Florence', 1415, 233, 43.98262000, -124.09984000),
 (116587, 'Florence County', 1443, 233, 34.02439000, -79.70282000),
@@ -113398,7 +113398,7 @@ INSERT INTO c_cities VALUES
 (117083, 'Garfield County', 1408, 233, 41.91436000, -98.99139000),
 (117084, 'Garfield County', 1450, 233, 39.59931000, -107.90395000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (117085, 'Garfield County', 1414, 233, 37.85492000, -111.44313000),
 (117086, 'Garfield County', 1446, 233, 47.27770000, -106.99283000),
 (117087, 'Garfield County', 1462, 233, 46.43156000, -117.54519000),
@@ -113900,7 +113900,7 @@ INSERT INTO c_cities VALUES
 (117586, 'Greeley', 1450, 233, 40.42331000, -104.70913000),
 (117587, 'Greeley County', 1408, 233, 41.56744000, -98.52124000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (117588, 'Greeley County', 1406, 233, 38.48054000, -101.80597000),
 (117589, 'Green', 1415, 233, 43.16039000, -123.36785000),
 (117590, 'Green Acres', 1416, 233, 33.73808000, -117.07642000),
@@ -114402,7 +114402,7 @@ INSERT INTO c_cities VALUES
 (118087, 'Hartford', 1435, 233, 41.76371000, -72.68509000),
 (118088, 'Hartford', 1426, 233, 42.20671000, -86.16669000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (118089, 'Hartford', 1453, 233, 44.37284000, -70.34673000),
 (118090, 'Hartford', 1452, 233, 43.36368000, -73.39372000),
 (118091, 'Hartford', 1441, 233, 43.31778000, -88.37899000),
@@ -114904,7 +114904,7 @@ INSERT INTO c_cities VALUES
 (118588, 'Homeacre-Lyndora', 1422, 233, 40.87206000, -79.92060000),
 (118589, 'Homedale', 1460, 233, 43.61766000, -116.93376000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (118590, 'Homeland', 1416, 233, 33.74308000, -117.10920000),
 (118591, 'Homeland Park', 1443, 233, 34.47066000, -82.67069000),
 (118592, 'Homer', 1455, 233, 34.33372000, -83.49905000),
@@ -115406,7 +115406,7 @@ INSERT INTO c_cities VALUES
 (119089, 'Jackson County', 1429, 233, 38.83447000, -81.67479000),
 (119090, 'Jackson County', 1459, 233, 42.17174000, -90.57423000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (119091, 'Jackson County', 1426, 233, 42.24849000, -84.42344000),
 (119092, 'Jackson County', 1420, 233, 43.67417000, -95.15411000),
 (119093, 'Jackson County', 1441, 233, 44.31913000, -90.80518000),
@@ -115908,7 +115908,7 @@ INSERT INTO c_cities VALUES
 (119589, 'King and Queen Court House', 1427, 233, 37.66986000, -76.87746000),
 (119590, 'King of Prussia', 1422, 233, 40.08927000, -75.39602000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (119591, 'Kingfield', 1453, 233, 44.95922000, -70.15395000),
 (119592, 'Kingfisher', 1421, 233, 35.86143000, -97.93172000),
 (119593, 'Kingfisher County', 1421, 233, 35.94539000, -97.94211000),
@@ -116410,7 +116410,7 @@ INSERT INTO c_cities VALUES
 (120090, 'Lancaster County', 1443, 233, 34.68670000, -80.70543000),
 (120091, 'Lancaster County', 1427, 233, 37.70171000, -76.42023000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (120092, 'Lancaster County', 1408, 233, 40.78417000, -96.68776000),
 (120093, 'Lancaster County', 1422, 233, 40.04244000, -76.24770000),
 (120094, 'Lancaster Mill', 1443, 233, 34.70931000, -80.79479000),
@@ -116912,7 +116912,7 @@ INSERT INTO c_cities VALUES
 (120592, 'Linwood', 1417, 233, 39.33984000, -74.57516000),
 (120593, 'Linwood', 1422, 233, 39.82650000, -75.42547000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (120594, 'Lionville', 1422, 233, 40.05372000, -75.65993000),
 (120595, 'Lipscomb', 1456, 233, 33.42566000, -86.92666000),
 (120596, 'Lipscomb County', 1407, 233, 36.27771000, -100.27312000),
@@ -117414,7 +117414,7 @@ INSERT INTO c_cities VALUES
 (121092, 'Manchester', 1451, 233, 38.59700000, -90.50929000),
 (121093, 'Manchester', 1454, 233, 35.48174000, -86.08860000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (121094, 'Manchester', 1435, 233, 41.77593000, -72.52148000),
 (121095, 'Manchester', 1459, 233, 42.48415000, -91.45543000),
 (121096, 'Manchester', 1426, 233, 42.15032000, -84.03772000),
@@ -117916,7 +117916,7 @@ INSERT INTO c_cities VALUES
 (121592, 'Medford', 1433, 233, 42.41843000, -71.10616000),
 (121593, 'Medford', 1420, 233, 44.17413000, -93.24632000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (121594, 'Medford', 1452, 233, 40.81760000, -73.00011000),
 (121595, 'Medford', 1441, 233, 45.13858000, -90.34014000),
 (121596, 'Medford', 1415, 233, 42.32652000, -122.87559000),
@@ -118418,7 +118418,7 @@ INSERT INTO c_cities VALUES
 (122092, 'Mont Alto', 1422, 233, 39.84426000, -77.55832000),
 (122093, 'Mont Belvieu', 1407, 233, 29.84772000, -94.89076000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (122094, 'Mont Vernon', 1404, 233, 42.89453000, -71.67424000),
 (122095, 'Montague', 1407, 233, 33.66483000, -97.72059000),
 (122096, 'Montague', 1433, 233, 42.53564000, -72.53509000),
@@ -118920,7 +118920,7 @@ INSERT INTO c_cities VALUES
 (122592, 'National Harbor', 1401, 233, 38.78264000, -77.01506000),
 (122593, 'National Park', 1417, 233, 39.86595000, -75.17879000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (122594, 'Natrona County', 1442, 233, 42.96224000, -106.79849000),
 (122595, 'Naugatuck', 1435, 233, 41.48593000, -73.05066000),
 (122596, 'Nauvoo', 1425, 233, 40.55004000, -91.38487000),
@@ -119422,7 +119422,7 @@ INSERT INTO c_cities VALUES
 (123093, 'North Richland Hills', 1407, 233, 32.83430000, -97.22890000),
 (123094, 'North Richmond', 1416, 233, 37.95881000, -122.36747000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (123095, 'North River Shores', 1436, 233, 27.21755000, -80.26977000),
 (123096, 'North Riverside', 1425, 233, 41.84281000, -87.82311000),
 (123097, 'North Rock Springs', 1442, 233, 41.64358000, -109.26568000),
@@ -119924,7 +119924,7 @@ INSERT INTO c_cities VALUES
 (123593, 'Osawatomie', 1406, 233, 38.49724000, -94.95052000),
 (123594, 'Osborne', 1406, 233, 39.43914000, -98.69624000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (123595, 'Osborne County', 1406, 233, 39.35033000, -98.76799000),
 (123596, 'Osburn', 1460, 233, 47.50604000, -115.99933000),
 (123597, 'Osceola', 1444, 233, 35.70508000, -89.96953000),
@@ -120426,7 +120426,7 @@ INSERT INTO c_cities VALUES
 (124094, 'Perth Amboy', 1417, 233, 40.50677000, -74.26542000),
 (124095, 'Peru', 1425, 233, 41.32753000, -89.12897000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (124096, 'Peru', 1440, 233, 40.75365000, -86.06888000),
 (124097, 'Peru', 1453, 233, 44.50673000, -70.40534000),
 (124098, 'Peru', 1452, 233, 44.57838000, -73.52680000),
@@ -120928,7 +120928,7 @@ INSERT INTO c_cities VALUES
 (124595, 'Potter Lake', 1441, 233, 42.82168000, -88.34898000),
 (124596, 'Potterville', 1426, 233, 42.62920000, -84.73887000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (124597, 'Pottsboro', 1407, 233, 33.75927000, -96.66944000),
 (124598, 'Pottsgrove', 1422, 233, 40.26482000, -75.61185000),
 (124599, 'Pottstown', 1422, 233, 40.24537000, -75.64963000),
@@ -121430,7 +121430,7 @@ INSERT INTO c_cities VALUES
 (125096, 'Richmond', 1416, 233, 37.93576000, -122.34775000),
 (125097, 'Richmond', 1414, 233, 41.92271000, -111.81356000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (125098, 'Richmond County', 1455, 233, 33.35963000, -82.07355000),
 (125099, 'Richmond County', 1447, 233, 35.00594000, -79.74783000),
 (125100, 'Richmond County', 1427, 233, 37.93705000, -76.72968000),
@@ -121932,7 +121932,7 @@ INSERT INTO c_cities VALUES
 (125597, 'Saint Andrews', 1443, 233, 34.04543000, -81.12926000),
 (125598, 'Saint Ann', 1451, 233, 38.72727000, -90.38317000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (125599, 'Saint Anne', 1425, 233, 41.02503000, -87.71392000),
 (125600, 'Saint Ansgar', 1459, 233, 43.37830000, -92.91881000),
 (125601, 'Saint Anthony', 1420, 233, 45.02052000, -93.21800000),
@@ -122434,7 +122434,7 @@ INSERT INTO c_cities VALUES
 (126097, 'Seaside', 1436, 233, 30.32103000, -86.14161000),
 (126098, 'Seaside', 1452, 233, 40.58316000, -73.82819000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (126099, 'Seaside', 1416, 233, 36.61107000, -121.85162000),
 (126100, 'Seaside', 1415, 233, 45.99316000, -123.92264000),
 (126101, 'Seaside Heights', 1417, 233, 39.94429000, -74.07291000),
@@ -122936,7 +122936,7 @@ INSERT INTO c_cities VALUES
 (126598, 'Sonoma', 1416, 233, 38.29186000, -122.45804000),
 (126599, 'Sonoma County', 1416, 233, 38.52529000, -122.92254000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (126600, 'Sonora', 1416, 233, 37.98409000, -120.38214000),
 (126601, 'Sonora', 1407, 233, 30.56685000, -100.64343000),
 (126602, 'Soperton', 1455, 233, 32.37712000, -82.59236000),
@@ -123438,7 +123438,7 @@ INSERT INTO c_cities VALUES
 (127098, 'Stony Point', 1447, 233, 35.86347000, -81.04730000),
 (127099, 'Stony Point', 1426, 233, 41.94143000, -83.26493000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (127100, 'Stony Point', 1452, 233, 41.22954000, -73.98708000),
 (127101, 'Stonybrook', 1422, 233, 39.98704000, -76.64413000),
 (127102, 'Storey County', 1458, 233, 39.44653000, -119.52917000),
@@ -123940,7 +123940,7 @@ INSERT INTO c_cities VALUES
 (127598, 'Thoreau', 1423, 233, 35.40253000, -108.22340000),
 (127599, 'Thorndale', 1422, 233, 39.99288000, -75.74522000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (127600, 'Thorndale', 1407, 233, 30.61381000, -97.20555000),
 (127601, 'Thornton', 1425, 233, 41.56809000, -87.60810000),
 (127602, 'Thornton', 1404, 233, 43.89285000, -71.67591000),
@@ -124442,7 +124442,7 @@ INSERT INTO c_cities VALUES
 (128099, 'Valley Center', 1406, 233, 37.83473000, -97.37338000),
 (128100, 'Valley Center', 1416, 233, 33.21837000, -117.03420000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (128101, 'Valley City', 1418, 233, 46.92331000, -98.00315000),
 (128102, 'Valley Cottage', 1452, 233, 41.11815000, -73.95542000),
 (128103, 'Valley County', 1408, 233, 41.56731000, -98.98190000),
@@ -124944,7 +124944,7 @@ INSERT INTO c_cities VALUES
 (128599, 'Water Mill', 1452, 233, 40.91959000, -72.34274000),
 (128600, 'Water Valley', 1430, 233, 34.15150000, -89.63147000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (128601, 'Waterboro', 1453, 233, 43.53564000, -70.71506000),
 (128602, 'Waterbury', 1435, 233, 41.55815000, -73.05150000),
 (128603, 'Waterbury', 1409, 233, 44.33783000, -72.75623000),
@@ -125446,7 +125446,7 @@ INSERT INTO c_cities VALUES
 (129100, 'Weymouth', 1433, 233, 42.22093000, -70.93977000),
 (129101, 'Wharton', 1422, 233, 39.92678000, -75.15712000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (129102, 'Wharton', 1407, 233, 29.31164000, -96.10274000),
 (129103, 'Wharton', 1417, 233, 40.89315000, -74.58183000),
 (129104, 'Wharton County', 1407, 233, 29.27786000, -96.22210000),
@@ -125948,7 +125948,7 @@ INSERT INTO c_cities VALUES
 (129601, 'Wrangell', 1400, 233, 56.47083000, -132.37667000),
 (129602, 'Wray', 1450, 233, 40.07582000, -102.22325000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (129603, 'Wrens', 1455, 233, 33.20765000, -82.39179000),
 (129604, 'Wrentham', 1433, 233, 42.06677000, -71.32811000),
 (129605, 'Wright', 1436, 233, 30.45575000, -86.63829000),
@@ -126450,7 +126450,7 @@ INSERT INTO c_cities VALUES
 (130101, 'Machiques', 2042, 239, 10.06077000, -72.55212000),
 (130102, 'Maiquetía', 2055, 239, 10.59450000, -66.95624000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (130103, 'Maracaibo', 2042, 239, 10.66663000, -71.61245000),
 (130104, 'Maracay', 2047, 239, 10.23535000, -67.59113000),
 (130105, 'Mariara', 2040, 239, 10.29532000, -67.71770000),
@@ -126952,7 +126952,7 @@ INSERT INTO c_cities VALUES
 (130604, 'Thành Phố Vũng Tàu', 3811, 240, 10.40239000, 107.14239000),
 (130605, 'Thái Bình', 3768, 240, 20.45000000, 106.34002000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (130606, 'Thái Nguyên', 3807, 240, 21.59422000, 105.84817000),
 (130607, 'Thị Trấn Tân Thành', 3769, 240, 10.25616000, 105.59280000),
 (130608, 'Thị Xã Bắc Kạn', 3807, 240, 22.14130000, 105.83867000),
@@ -127353,7 +127353,7 @@ INSERT INTO c_cities VALUES
 (131117, 'Giyani', 933, 204, -23.30246000, 30.71868000),
 (131118, 'Glencoe', 935, 204, -28.17827000, 30.14702000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (131119, 'Graaff-Reinet', 938, 204, -32.25215000, 24.53075000),
 (131120, 'Grabouw', 939, 204, -34.15152000, 19.01509000),
 (131121, 'Grahamstown', 938, 204, -33.30422000, 26.53276000),
@@ -127855,7 +127855,7 @@ INSERT INTO c_cities VALUES
 (131620, 'Colgong', 4037, 101, 25.26328000, 87.23264000),
 (131621, 'Colonelganj', 4022, 101, 27.13432000, 81.69868000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (131622, 'Colovale', 4009, 101, 15.63522000, 73.82426000),
 (131623, 'Colva', 4009, 101, 15.27976000, 73.92285000),
 (131624, 'Coondapoor', 4026, 101, 13.63126000, 74.69020000),
@@ -128357,7 +128357,7 @@ INSERT INTO c_cities VALUES
 (132151, 'Ichchapuram', 4017, 101, 19.11393000, 84.68721000),
 (132152, 'Ichhawar', 4039, 101, 23.02816000, 77.01729000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (132153, 'Idappadi', 4035, 101, 11.58624000, 77.83891000),
 (132154, 'Idukki', 4028, 101, 10.00000000, 77.00000000),
 (132155, 'Igatpuri', 4008, 101, 19.69522000, 73.56260000),
@@ -128859,7 +128859,7 @@ INSERT INTO c_cities VALUES
 (132677, 'Kagal', 4008, 101, 16.57702000, 74.31544000),
 (132678, 'Kakinada', 4017, 101, 16.96036000, 82.23809000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (132679, 'Kakori', 4022, 101, 26.86800000, 80.78570000),
 (132680, 'Kalikapur', 4025, 101, 22.61662000, 86.28810000),
 (132681, 'Kalka', 4020, 101, 30.83982000, 76.94065000),
@@ -129361,7 +129361,7 @@ INSERT INTO c_cities VALUES
 (133197, 'Naigarhi', 4039, 101, 24.78686000, 81.77868000),
 (133198, 'Nedumangad', 4028, 101, 8.60267000, 77.00139000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (133199, 'Needamangalam', 4035, 101, 10.77378000, 79.41875000),
 (133200, 'Neelankarai', 4035, 101, 12.94950000, 80.25920000),
 (133201, 'Neem ka Thana', 4014, 101, 27.73976000, 75.78652000),
@@ -129863,7 +129863,7 @@ INSERT INTO c_cities VALUES
 (133719, 'Ranibennur', 4026, 101, 14.62239000, 75.62951000),
 (133720, 'Ranipur', 4022, 101, 25.25034000, 79.06204000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (133721, 'Ranir Bazar', 4038, 101, 23.83463000, 91.36614000),
 (133722, 'Rapar', 4030, 101, 23.57267000, 70.64718000),
 (133723, 'Rath', 4022, 101, 25.59474000, 79.56660000),
@@ -130365,7 +130365,7 @@ INSERT INTO c_cities VALUES
 (134245, 'Tikri', 4022, 101, 29.22910000, 77.35479000),
 (134246, 'Tira Sujanpur', 4020, 101, 31.83364000, 76.50539000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (134247, 'Tirthahalli', 4026, 101, 13.68835000, 75.24548000),
 (134248, 'Tundla', 4022, 101, 27.21460000, 78.23683000),
 (134249, 'Udaipur', 4038, 101, 23.53333000, 91.48333000),
@@ -130867,7 +130867,7 @@ INSERT INTO c_cities VALUES
 (134778, 'Lar', 3939, 103, 27.68336000, 54.34172000),
 (134779, 'Shahrak-e Emam Hasan', 3945, 103, 35.48846000, 51.34567000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (134781, 'Kian Shahr', 3943, 103, 31.13444000, 56.39806000),
 (134782, 'Andisheh', 3945, 103, 35.68030000, 51.01930000),
 (134783, 'Shahrekord', 3921, 103, 32.31667000, 50.80000000),
@@ -131369,7 +131369,7 @@ INSERT INTO c_cities VALUES
 (135428, 'Alseno', 1773, 107, 44.89759000, 9.96405000),
 (135429, 'Alserio', 1705, 107, 45.77888000, 9.20014000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (135430, 'Altamura', 1688, 107, 40.82664000, 16.54952000),
 (135431, 'Altare', 1768, 107, 44.33566000, 8.33411000),
 (135432, 'Altavilla Irpina', 1669, 107, 41.00619000, 14.78093000),
@@ -131871,7 +131871,7 @@ INSERT INTO c_cities VALUES
 (135928, 'Belforte', 1670, 107, 43.71676000, 12.37575000),
 (135929, 'Belforte', 1705, 107, 45.08097000, 10.56156000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (135930, 'Belforte Monferrato', 1702, 107, 44.62505000, 8.66125000),
 (135931, 'Belforte del Chienti', 1670, 107, 43.16426000, 13.24323000),
 (135932, 'Belgioioso', 1705, 107, 45.15933000, 9.31347000),
@@ -132373,7 +132373,7 @@ INSERT INTO c_cities VALUES
 (136428, 'Bussero', 1705, 107, 45.53407000, 9.37205000),
 (136429, 'Busseto', 1773, 107, 44.97940000, 10.04331000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (136430, 'Bussi sul Tirino', 1679, 107, 42.21321000, 13.82511000),
 (136431, 'Busso', 1695, 107, 41.55413000, 14.56103000),
 (136432, 'Bussolengo', 1753, 107, 45.46903000, 10.85371000),
@@ -132875,7 +132875,7 @@ INSERT INTO c_cities VALUES
 (136928, 'Carro', 1768, 107, 44.27215000, 9.60888000),
 (136929, 'Carrodano', 1768, 107, 44.24155000, 9.65578000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (136930, 'Carrosio', 1702, 107, 44.65776000, 8.83126000),
 (136931, 'Carrozziere', 1709, 107, 37.03760000, 15.27195000),
 (136932, 'Carruba', 1709, 107, 37.69062000, 15.18815000),
@@ -133377,7 +133377,7 @@ INSERT INTO c_cities VALUES
 (137428, 'Cavazzo Carnico', 1756, 107, 46.36793000, 13.04075000),
 (137429, 'Cavazzona', 1773, 107, 44.57326000, 11.11903000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (137430, 'Cave', 1678, 107, 41.81682000, 12.94055000),
 (137431, 'Cavedago', 1725, 107, 46.18486000, 11.03277000),
 (137432, 'Cavedine', 1725, 107, 45.99520000, 10.97358000),
@@ -133879,7 +133879,7 @@ INSERT INTO c_cities VALUES
 (137928, 'Colturano', 1705, 107, 45.38151000, 9.33443000),
 (137929, 'Colubro', 1678, 107, 41.73506000, 12.86726000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (137930, 'Colugna', 1756, 107, 46.09100000, 13.20282000),
 (137931, 'Colzate', 1705, 107, 45.81719000, 9.85615000),
 (137932, 'Colà', 1753, 107, 45.47428000, 10.74257000),
@@ -134381,7 +134381,7 @@ INSERT INTO c_cities VALUES
 (138428, 'Falzè-Signoressa', 1753, 107, 45.75028000, 12.10722000),
 (138429, 'Fanano', 1773, 107, 44.21245000, 10.79660000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (138430, 'Fanano', 1670, 107, 43.94296000, 12.74828000),
 (138431, 'Fane', 1753, 107, 45.57904000, 10.96425000),
 (138432, 'Fanna', 1756, 107, 46.18455000, 12.75161000),
@@ -134883,7 +134883,7 @@ INSERT INTO c_cities VALUES
 (138932, 'Ghiare-Madonna', 1702, 107, 44.80770000, 8.37404000),
 (138933, 'Ghiffa', 1702, 107, 45.95298000, 8.60430000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (138934, 'Ghilarza', 1715, 107, 40.12119000, 8.83612000),
 (138935, 'Ghisalba', 1705, 107, 45.59354000, 9.75765000),
 (138936, 'Ghislarengo', 1702, 107, 45.52856000, 8.38514000),
@@ -135385,7 +135385,7 @@ INSERT INTO c_cities VALUES
 (139432, 'Lecco', 1705, 107, 45.85589000, 9.39704000),
 (139433, 'Leffe', 1705, 107, 45.79793000, 9.88426000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (139434, 'Leggiuno', 1705, 107, 45.87588000, 8.62063000),
 (139435, 'Legnago', 1753, 107, 45.19365000, 11.30227000),
 (139436, 'Legnano', 1705, 107, 45.59788000, 8.91506000),
@@ -135887,7 +135887,7 @@ INSERT INTO c_cities VALUES
 (139932, 'Martignano', 1688, 107, 40.23821000, 18.25602000),
 (139933, 'Martina Franca', 1688, 107, 40.70355000, 17.33814000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (139934, 'Martinengo', 1705, 107, 45.57216000, 9.76750000),
 (139935, 'Martiniana Po', 1702, 107, 44.62723000, 7.36282000),
 (139936, 'Martinsicuro', 1679, 107, 42.88031000, 13.91326000),
@@ -136389,7 +136389,7 @@ INSERT INTO c_cities VALUES
 (140432, 'Montefalcone di Val Fortore', 1669, 107, 41.32430000, 15.00898000),
 (140433, 'Montefalcone nel Sannio', 1695, 107, 41.86663000, 14.63823000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (140434, 'Montefano', 1670, 107, 43.40982000, 13.43690000),
 (140435, 'Montefelcino', 1670, 107, 43.73476000, 12.83396000),
 (140436, 'Monteferrante', 1679, 107, 41.95396000, 14.38856000),
@@ -136891,7 +136891,7 @@ INSERT INTO c_cities VALUES
 (140932, 'Opi', 1679, 107, 41.77838000, 13.82932000),
 (140933, 'Oppeano', 1753, 107, 45.30331000, 11.18005000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (140934, 'Oppido Lucano', 1706, 107, 40.76174000, 15.98818000),
 (140935, 'Oppido Mamertina', 1703, 107, 38.29337000, 15.98390000),
 (140936, 'Ora', 1725, 107, 46.34687000, 11.29747000),
@@ -137393,7 +137393,7 @@ INSERT INTO c_cities VALUES
 (141432, 'Lake County', 4851, 233, 41.71393000, -81.24527000),
 (141433, 'Lake Darby', 4851, 233, 39.95728000, -83.22880000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (141434, 'Lake Lakengren', 4851, 233, 39.68843000, -84.69347000),
 (141435, 'Lake Mohawk', 4851, 233, 40.66673000, -81.19927000),
 (141436, 'Lakemore', 4851, 233, 41.02089000, -81.43595000),
@@ -137895,7 +137895,7 @@ INSERT INTO c_cities VALUES
 (141935, 'Egra', 4853, 101, 21.90000000, 87.53000000),
 (141936, 'Falakata', 4853, 101, 26.53000000, 89.20000000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (141937, 'Farakka', 4853, 101, 24.81667000, 87.90000000),
 (141938, 'Fort Gloster', 4853, 101, 22.50444444, 88.18333333),
 (141939, 'Gaighata community development block', 4853, 101, 22.93000000, 88.73000000),
@@ -138397,7 +138397,7 @@ INSERT INTO c_cities VALUES
 (142445, 'El Pantano', 4857, 142, 20.58000000, -104.75472000),
 (142446, 'El Paso Real', 4857, 142, 19.60457000, -103.95977000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (142447, 'El Pino', 4857, 142, 20.57667000, -103.39389000),
 (142448, 'El Plan', 4857, 142, 20.41836000, -103.60667000),
 (142449, 'El Platanar', 4857, 142, 20.44387000, -103.05006000),
@@ -138899,7 +138899,7 @@ INSERT INTO c_cities VALUES
 (142948, 'Villa Guerrero Municipality', 4857, 142, 21.88133333, -103.59604167),
 (142949, 'Villa Hidalgo', 4857, 142, 21.66670000, -102.60000000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (142950, 'Villa Purificación', 4857, 142, 19.78583333, -104.70777778),
 (142951, 'Villa de los Niños', 4857, 142, 20.40667000, -103.54167000),
 (142952, 'Villa las Flores', 4857, 142, 20.48111000, -103.53083000),
@@ -139401,7 +139401,7 @@ INSERT INTO c_cities VALUES
 (143458, 'Malpartida', 4859, 177, 40.76000000, -6.86666667),
 (143459, 'Malveira', 4859, 177, 38.93059000, -9.26165000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (143460, 'Mangualde da Serra', 4859, 177, 40.46638889, -7.62166667),
 (143461, 'Manigoto', 4859, 177, 40.70833333, -7.07583333),
 (143462, 'Manique do Intendente', 4859, 177, 39.22111111, -8.89361111),
@@ -139903,7 +139903,7 @@ INSERT INTO c_cities VALUES
 (144066, 'President Quirino', 1282, 174, 6.69698670, 124.64899740),
 (144068, 'Puloypuloy', 1270, 174, 6.63527778, 124.09611111);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (144069, 'Punolu', 1270, 174, 7.05000000, 124.58333333),
 (144070, 'Puricay', 1270, 174, 6.68611111, 124.06944444),
 (144071, 'Ragandang', 1270, 174, 6.66388889, 124.12055556),
@@ -140405,7 +140405,7 @@ INSERT INTO c_cities VALUES
 (144872, 'Tublay', 1283, 174, 16.51666667, 120.61666667),
 (144873, 'Tubo', 1283, 174, 17.16667000, 120.71667000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (144874, 'Tuding', 1283, 174, 16.41083333, 120.64222222),
 (144884, 'Baganga', 1289, 174, 7.60140380, 126.24409090),
 (144886, 'Balangonan', 1309, 174, 5.57054290, 125.35436450),
@@ -140907,7 +140907,7 @@ INSERT INTO c_cities VALUES
 (145678, 'San Leonardo', 1360, 174, 15.35633910, 120.91306150),
 (145679, 'San Lorenzo', 1326, 174, 15.48611111, 119.96222222);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (145680, 'San Luis', 1326, 174, 15.04000000, 120.79194444),
 (145685, 'San Mariano', 1326, 174, 15.32083333, 120.87611111),
 (145686, 'San Mateo', 1313, 174, 16.87837330, 121.51787190),
@@ -141409,7 +141409,7 @@ INSERT INTO c_cities VALUES
 (146262, 'Bolintineni', 4915, 181, 46.49245700, 24.71309300),
 (146263, 'Bologaia', 4915, 181, 46.63685600, 24.25876800);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (146264, 'Bord', 4915, 181, 46.39368900, 24.22694000),
 (146265, 'Bordoșiu', 4915, 181, 46.39629600, 24.78414100),
 (146266, 'Borzia', 4915, 181, 46.96974200, 24.93240200),
@@ -141911,7 +141911,7 @@ INSERT INTO c_cities VALUES
 (146763, 'Cătălina', 4760, 181, 47.60383500, 23.54459100),
 (146764, 'Dealu Corbului', 4760, 181, 47.44966500, 23.68523300);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (146765, 'Dealu Mare', 4760, 181, 47.36026500, 23.81520600),
 (146766, 'Dobricu Lăpușului', 4760, 181, 47.49748400, 23.90800600),
 (146767, 'Drăghia', 4760, 181, 47.35166300, 23.77478400),
@@ -142413,7 +142413,7 @@ INSERT INTO c_cities VALUES
 (147266, 'Pir Mishan', 4920, 103, 34.39166667, 48.66611111),
 (147267, 'Pir Savaran', 4920, 103, 34.11805556, 48.77861111);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (147268, 'Pir Yusof', 4920, 103, 34.68888889, 47.89277778),
 (147269, 'Piruz', 4920, 103, 34.13500000, 49.04527778),
 (147270, 'Poshtjin', 4920, 103, 35.31416667, 49.07166667),
@@ -142915,7 +142915,7 @@ INSERT INTO c_cities VALUES
 (147777, 'Kamargaon', 4008, 101, 20.61666667, 77.50000000),
 (147778, 'Kamatgi', 4008, 101, 16.11900000, 75.84820000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (147779, 'Kamptee', 4008, 101, 21.23330000, 79.20000000),
 (147780, 'Kankavli', 4008, 101, 16.28551111, 73.68446111),
 (147781, 'Karajagi', 4008, 101, 17.11666667, 75.58333333),
@@ -143391,7 +143391,7 @@ INSERT INTO c_cities VALUES
 (148428, 'Quillón', 2831, 44, -36.73333333, -72.46666667),
 (148429, 'Ránquil', 2831, 44, -36.65000000, -72.55000000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (148430, 'San Fabián', 2831, 44, -36.55000000, -71.55000000),
 (148431, 'San Ignacio', 2831, 44, -36.79999910, -72.04207620),
 (148432, 'San Nicolás', 2831, 44, -36.50000000, -72.21666667),
@@ -143871,7 +143871,7 @@ INSERT INTO c_cities VALUES
 (149111, 'Nkwanta South', 4961, 83, 8.25931340, 0.50185190),
 (149112, 'Bole', 4962, 83, 9.02996640, -2.50694300);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (149113, 'Central Gonja', 4962, 83, 8.92784320, -1.95369720),
 (149114, 'North Gonja', 4962, 83, 9.54130850, -1.39766920),
 (149115, 'East Gonja', 4962, 83, 8.72568400, -1.07135790),
@@ -144373,7 +144373,7 @@ INSERT INTO c_cities VALUES
 (149625, 'Gyermely', 5085, 99, 47.59186944, 18.64178056),
 (149626, 'Héreg', 5085, 99, 47.64703056, 18.51063889);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (149627, 'Kecskéd', 5085, 99, 47.52311111, 18.30683056),
 (149628, 'Kerékteleki', 5085, 99, 47.51635000, 17.93891944),
 (149629, 'Kesztölc', 5085, 99, 47.71358056, 18.79520000),
@@ -144875,7 +144875,7 @@ INSERT INTO c_cities VALUES
 (150137, 'Benab e Marand', 3944, 103, 38.42810110, 45.90225220),
 (150138, 'Zonouz', 3944, 103, 38.58949510, 45.82614190);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (150139, 'Koshksaray', 3944, 103, 38.45962010, 45.55695530),
 (150140, 'Yamchi', 3944, 103, 38.52447740, 45.63416480),
 (150141, 'Leilan', 3944, 103, 37.01165090, 46.19523520),
@@ -145377,7 +145377,7 @@ INSERT INTO c_cities VALUES
 (150639, 'Jahrom', 3939, 103, 28.53058250, 53.51852170),
 (150640, 'Khavaran', 3939, 103, 28.93684290, 53.31201550);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (150641, 'Douzeh', 3939, 103, 28.70131620, 52.95476670),
 (150642, 'QotbAbad', 3939, 103, 28.64848720, 53.61144090),
 (150643, 'Kharameh', 3939, 103, 29.50038570, 53.30107210),
@@ -145879,7 +145879,7 @@ INSERT INTO c_cities VALUES
 (151140, 'Vilardevós', 5091, 207, 41.90731400, -7.31255920),
 (151141, 'Vilariño de Conso', 5091, 207, 42.16605680, -7.18327240);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (151142, 'Barro', 1167, 207, 42.55414510, -8.62209590),
 (151143, 'Campo Lameiro', 1167, 207, 42.53997850, -8.54400750),
 (151144, 'Cangas', 1167, 207, 42.26458450, -8.78092820),
@@ -146381,7 +146381,7 @@ INSERT INTO c_cities VALUES
 (151640, 'Brunyola', 5103, 207, 41.90452250, 2.68419370),
 (151641, 'Boadella i les Escaules', 5103, 207, 42.33044230, 2.85650870);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (151642, 'Caldes de Malavella', 5103, 207, 41.83601630, 2.80844660),
 (151643, 'Campelles', 5103, 207, 42.29486230, 2.14164840),
 (151644, 'Campllong', 5103, 207, 41.89370080, 2.83192200),
@@ -146883,7 +146883,7 @@ INSERT INTO c_cities VALUES
 (152140, 'San Pablo de los Montes', 1205, 207, 39.54162940, -4.33211140),
 (152141, 'San Román de los Montes', 1205, 207, 40.06744170, -4.73223340);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (152142, 'Toboso El', 1205, 207, 39.51390610, -2.99630890),
 (152143, 'Torre de Esteban Hambrán La', 1205, 207, 40.16636430, -4.21546640),
 (152144, 'Ventas con Peña Aguilera Las', 1205, 207, 39.61121800, -4.23014610),
@@ -147385,7 +147385,7 @@ INSERT INTO c_cities VALUES
 (152640, 'Somiedo', 1160, 207, 43.11872910, -6.28008640),
 (152641, 'Soto del Barco', 1160, 207, 43.53389600, -6.07096710);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (152642, 'Tapia de Casariego', 1160, 207, 43.57023330, -6.94390960),
 (152643, 'Taramundi', 1160, 207, 43.36039360, -7.10834580),
 (152644, 'Teverga', 1160, 207, 43.16196400, -6.09656510),
@@ -147887,7 +147887,7 @@ INSERT INTO c_cities VALUES
 (153140, 'Azanuy-Alins', 1177, 207, 41.97296580, 0.31130980),
 (153141, 'Baldellou', 1177, 207, 41.91741990, 0.54675990);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (153142, 'Benabarre', 1177, 207, 42.10870480, 0.48031970),
 (153143, 'Biescas', 1177, 207, 42.62862870, -0.32247930),
 (153144, 'Blecua y Torres', 1177, 207, 42.08790500, -0.19633640),
@@ -148370,7 +148370,7 @@ INSERT INTO c_cities VALUES
 (153659, 'Caimbambo', 218, 7, -12.61330000, 14.41940000),
 (153660, 'Sumbe', 218, 7, -11.20610000, 13.84480000);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (153689, 'Aires Puros', 3218, 235, -34.85200000, -56.18300000),
 (153690, 'Arroyo Seco', 3218, 235, -34.80400000, -56.27700000),
 (153691, 'Atahualpa', 3218, 235, -34.80900000, -56.23000000),
@@ -148843,7 +148843,7 @@ INSERT INTO c_cities VALUES
 (154202, 'Myki', 2117, 85, 41.24495670, 24.91486140),
 (154203, 'Topeiros', 2117, 85, 41.01017360, 24.47431520);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (154204, 'Karditsa', 5321, 248, 39.29094900, 21.47648600),
 (154205, 'Larissa', 5321, 248, 39.62837480, 22.18011450),
 (154206, 'Magnesia', 5321, 248, 39.28552180, 22.26144930),
@@ -149345,7 +149345,7 @@ INSERT INTO c_cities VALUES
 (154745, 'San Isidro', 1360, 174, 15.26252280, 120.86188210),
 (154746, 'San Jose', 1360, 174, 15.78780170, 120.90703540);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (154747, 'Santa Rosa', 1360, 174, 15.43236870, 120.82890340),
 (154748, 'Santo Domingo', 1360, 174, 15.61614200, 120.84346080),
 (154749, 'Quezon', 1358, 174, 16.46643840, 121.20572230),
@@ -149847,7 +149847,7 @@ INSERT INTO c_cities VALUES
 (155249, 'Castineta', 4997, 75, 42.42547080, 9.19083910),
 (155250, 'Castirla', 4997, 75, 42.36667180, 9.04219410);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (155251, 'Cateri', 4997, 75, 42.56790080, 8.85583990),
 (155255, 'Chiatra', 4997, 75, 42.28548990, 9.40428420),
 (155256, 'Cervione', 4997, 75, 42.31843150, 9.42916470),
@@ -150349,7 +150349,7 @@ INSERT INTO c_cities VALUES
 (155776, 'Haute-Amance', 5020, 75, 47.84922990, 5.44636080),
 (155777, 'Heuilley-le-Grand', 5020, 75, 47.75642110, 5.35520380);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (155778, 'Huilliécourt', 5020, 75, 48.15936370, 5.49064550),
 (155779, 'Humbécourt', 5020, 75, 48.57997770, 4.88058760),
 (155780, 'Humberville', 5020, 75, 48.29451110, 5.35975040),
@@ -150851,7 +150851,7 @@ INSERT INTO c_cities VALUES
 (156796, 'Maxey-sur-Vaise', 5023, 75, 48.53212620, 5.61641680),
 (156797, 'Mécrin', 5023, 75, 48.82882580, 5.52594770);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude) VALUES
 (156798, 'Méligny-le-Grand', 5023, 75, 48.67459780, 5.45287580),
 (156799, 'Méligny-le-Petit', 5023, 75, 48.65740500, 5.44816310),
 (156800, 'Menaucourt', 5023, 75, 48.65449780, 5.34115580),
@@ -151065,7 +151065,7 @@ INSERT INTO c_cities VALUES
 (157020, 'Tongling', 2251, 45, 30.93788970, 117.65806910),
 (157021, 'Xuancheng', 2251, 45, 30.93919000, 118.59654190);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157479, 'Dutse-Jigawa', 17, 161, 11.7592, 9.3389, 1),
 (157480, 'Garki', 17, 161, 12.45, 9.1667, 1),
 (157481, 'Auyo', 17, 161, 12.3553, 9.9861, 1),
@@ -151094,7 +151094,7 @@ INSERT INTO c_cities VALUES
 (157504, 'Yankwashi', 17, 161, 12.7511, 8.5111, 1),
 (157870, 'Somewhere else', 17, 161, 12.7511, 8.5111, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157428, 'Enugu', 14, 161, 6.4414, 7.4989, 1),
 (157429, 'Nkanu West', 14, 161, 6.2667, 7.5167, 1),
 (157430, 'Nsukka', 14, 161, 6.8561, 7.3958, 1),
@@ -151112,7 +151112,7 @@ INSERT INTO c_cities VALUES
 (157442, 'Uzo-Uwani', 14, 161, 6.7511, 7.1122, 1),
 (157835, 'Somewhere else', 14, 161, 6.7511, 7.1122, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157605, 'Birnin Kebbi', 21, 161, 12.45, 4.2, 1),
 (157606, 'Jega', 21, 161, 12.2217, 4.3789, 1),
 (157607, 'Zuru', 21, 161, 11.4392, 5.2417, 1),
@@ -151136,7 +151136,7 @@ INSERT INTO c_cities VALUES
 (157625, 'Yauri', 21, 161, 10.8333, 4.6167, 1),
 (157836, 'Somewhere else', 21, 161, 10.8333, 4.6167, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157302, 'Gboko', 7, 161, 7.3179, 8.9951, 1),
 (157303, 'Katsina-Ala', 7, 161, 7.1694, 9.2847, 1),
 (157304, 'Makurdi', 7, 161, 7.7322, 8.5391, 1),
@@ -151161,7 +151161,7 @@ INSERT INTO c_cities VALUES
 (157323, 'Vandeikya', 7, 161, 6.7583, 9.0556, 1),
 (157837, 'Somewhere else', 7, 161, 6.7583, 9.0556, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157762, 'Illela', 33, 161, 13.7292, 5.3011, 1),
 (157763, 'Sokoto North', 33, 161, 13.0667, 5.2333, 1),
 (157764, 'Sokoto South', 33, 161, 13.0333, 5.25, 1),
@@ -151187,7 +151187,7 @@ INSERT INTO c_cities VALUES
 (157784, 'Yabo', 33, 161, 12.5511, 4.9811, 1),
 (157838, 'Somewhere else', 33, 161, 12.5511, 4.9811, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157022, 'Central Business District', 37, 161, 9.0578, 7.495, 1),
 (157023, 'Gwarinpa', 37, 161, 9.1081, 7.3917, 1),
 (157024, 'Kubwa', 37, 161, 9.1413, 7.3525, 1),
@@ -151245,7 +151245,7 @@ INSERT INTO c_cities VALUES
 (157078, 'Zuba', 37, 161, 9.2272, 7.2158, 1),
 (157833, 'Somewhere else', 37, 161, 9.0069, 7.45899, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157834, 'Chikun', 18, 161, 10.45, 7.1833, 1),
 (157506, 'Igabi', 18, 161, 10.7833, 7.7511, 1),
 (157507, 'Kaduna', 18, 161, 10.5105, 7.4165, 1),
@@ -151269,7 +151269,7 @@ INSERT INTO c_cities VALUES
 (157525, 'Zango-Kataf', 18, 161, 9.7828, 8.2811, 1),
 (157839, 'Somewhere else', 18, 161, 9.7828, 8.2811, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157649, 'Ilorin East', 23, 161, 8.4833, 4.6667, 1),
 (157650, 'Ilorin South', 23, 161, 8.45, 4.5833, 1),
 (157651, 'Ilorin West', 23, 161, 8.5, 4.5167, 1),
@@ -151288,7 +151288,7 @@ INSERT INTO c_cities VALUES
 (157664, 'Pategi', 23, 161, 8.7211, 5.7511, 1),
 (157840, 'Somewhere else', 23, 161, 8.7211, 5.7511, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157141, 'Akinyele', 30, 161, 7.5458, 3.9211, 1),
 (157142, 'Egbeda', 30, 161, 7.3789, 4.0453, 1),
 (157143, 'Ibadan', 30, 161, 7.3775, 3.947, 1),
@@ -151319,7 +151319,7 @@ INSERT INTO c_cities VALUES
 (157168, 'Surulere-Oyo', 30, 161, 8.1411, 4.3917, 1),
 (157841, 'Somewhere else', 30, 161, 8.1411, 4.3917, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157801, 'Damaturu', 35, 161, 11.747, 11.9608, 1),
 (157802, 'Potiskum', 35, 161, 11.7091, 11.0694, 1),
 (157803, 'Bade', 35, 161, 12.8511, 10.7511, 1),
@@ -151339,7 +151339,7 @@ INSERT INTO c_cities VALUES
 (157817, 'Yusufari', 35, 161, 13.1811, 11.1511, 1),
 (157842, 'Somewhere else', 35, 161, 13.1811, 11.1511, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157626, 'Lokoja', 22, 161, 7.7969, 6.7405, 1),
 (157627, 'Okene', 22, 161, 7.55, 6.2333, 1),
 (157628, 'Adavi', 22, 161, 7.6328, 6.2111, 1),
@@ -151365,7 +151365,7 @@ INSERT INTO c_cities VALUES
 (157648, 'Yagba West', 22, 161, 8.2811, 5.5111, 1),
 (157843, 'Somewhere else', 22, 161, 8.2811, 5.5111, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157818, 'Gusau', 36, 161, 12.1628, 6.6614, 1),
 (157819, 'Anka', 36, 161, 12.1122, 5.9211, 1),
 (157820, 'Bakura', 36, 161, 12.7211, 5.8811, 1),
@@ -151382,7 +151382,7 @@ INSERT INTO c_cities VALUES
 (157831, 'Zurmi', 36, 161, 12.7811, 6.7911, 1),
 (157844, 'Somewhere else', 36, 161, 12.7811, 6.7911, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157526, 'Fagge', 19, 161, 12.0167, 8.5333, 1),
 (157527, 'Kano Municipal', 19, 161, 11.9881, 8.5167, 1),
 (157528, 'Nasarawa-Kano', 19, 161, 12, 8.55, 1),
@@ -151430,7 +151430,7 @@ INSERT INTO c_cities VALUES
 (157570, 'Wudil', 19, 161, 11.8111, 8.8411, 1),
 (157845, 'Somewhere else', 19, 161, 11.8111, 8.8411, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157066, 'Mararaba', 25, 161, 9.0267, 7.6072, 1),
 (157067, 'Masaka', 25, 161, 8.9922, 7.6847, 1),
 (157665, 'Karu-Nasarawa', 25, 161, 9.0111, 7.6522, 1),
@@ -151448,7 +151448,7 @@ INSERT INTO c_cities VALUES
 (157677, 'Wamba', 25, 161, 8.9311, 8.6011, 1),
 (157846, 'Somewhere else', 25, 161, 8.9311, 8.6011, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157747, 'Jos', 31, 161, 9.8965, 8.8583, 1),
 (157748, 'Barkin Ladi', 31, 161, 9.5333, 8.9, 1),
 (157749, 'Bassa-Plateau', 31, 161, 9.9311, 8.7322, 1),
@@ -151466,7 +151466,7 @@ INSERT INTO c_cities VALUES
 (157761, 'Wase', 31, 161, 9.1, 9.95, 1),
 (157847, 'Somewhere else', 31, 161, 9.1, 9.95, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157190, 'Aba North', 1, 161, 5.1322, 7.3514, 1),
 (157191, 'Aba South', 1, 161, 5.1011, 7.3658, 1),
 (157192, 'Umuahia', 1, 161, 5.5267, 7.4895, 1),
@@ -151483,7 +151483,7 @@ INSERT INTO c_cities VALUES
 (157203, 'Umu Nneochi', 1, 161, 5.9525, 7.4333, 1),
 (157848, 'Somewhere else', 1, 161, 5.9525, 7.4333, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157226, 'Abak', 3, 161, 4.9833, 7.7833, 1),
 (157227, 'Eket', 3, 161, 4.6433, 7.9258, 1),
 (157228, 'Ikot Ekpene', 3, 161, 5.1833, 7.7167, 1),
@@ -151518,7 +151518,7 @@ INSERT INTO c_cities VALUES
 (157257, 'Urue-Offong/Oruko', 3, 161, 4.7311, 8.1811, 1),
 (157849, 'Somewhere else', 3, 161, 4.7311, 8.1811, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157294, 'Yenagoa', 6, 161, 4.9267, 6.2633, 1),
 (157295, 'Brass', 6, 161, 4.3167, 6.2333, 1),
 (157296, 'Ekeremor', 6, 161, 5.0567, 5.7833, 1),
@@ -151529,7 +151529,7 @@ INSERT INTO c_cities VALUES
 (157301, 'Southern Ijaw', 6, 161, 4.7811, 6.0522, 1),
 (157850, 'Somewhere else', 6, 161, 4.7811, 6.0522, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157079, 'Ajah', 24, 161, 6.4678, 3.5701, 1),
 (157080, 'Alimosho', 24, 161, 6.6014, 3.2492, 1),
 (157081, 'Ikeja', 24, 161, 6.6018, 3.3515, 1),
@@ -151573,7 +151573,7 @@ INSERT INTO c_cities VALUES
 (157120, 'Yaba', 24, 161, 6.5095, 3.3711, 1),
 (157851, 'Somewhere else', 24, 161, 6.5095, 3.3711, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157324, 'Maiduguri', 8, 161, 11.8311, 13.1509, 1),
 (157325, 'Abadam', 8, 161, 13.6111, 13.25, 1),
 (157326, 'Askira/Uba', 8, 161, 10.6514, 13.1167, 1),
@@ -151599,7 +151599,7 @@ INSERT INTO c_cities VALUES
 (157346, 'Mobbar', 8, 161, 13.1311, 12.7917, 1),
 (157852, 'Somewhere else', 8, 161, 13.1311, 12.7917, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157454, 'Ikeduru', 16, 161, 5.5833, 7.1167, 1),
 (157455, 'Mbaitoli', 16, 161, 5.6028, 7.0211, 1),
 (157456, 'Okigwe', 16, 161, 5.8333, 7.35, 1),
@@ -151627,7 +151627,7 @@ INSERT INTO c_cities VALUES
 (157478, 'Oru', 16, 161, 5.7111, 6.9317, 1),
 (157853, 'Somewhere else', 16, 161, 5.7111, 6.9317, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157412, 'Ado Ekiti', 13, 161, 7.6233, 5.2231, 1),
 (157413, 'Ido-Osi', 13, 161, 7.8422, 5.1514, 1),
 (157414, 'Ikere', 13, 161, 7.5, 5.2333, 1),
@@ -151646,7 +151646,7 @@ INSERT INTO c_cities VALUES
 (157427, 'Oye', 13, 161, 7.8111, 5.3333, 1),
 (157854, 'Somewhere else', 13, 161, 7.8111, 5.3333, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157443, 'Gombe', 15, 161, 10.2833, 11.1667, 1),
 (157444, 'Akko', 15, 161, 10.2889, 10.9722, 1),
 (157445, 'Balanga', 15, 161, 9.9167, 11.6833, 1),
@@ -151660,7 +151660,7 @@ INSERT INTO c_cities VALUES
 (157453, 'Yamaltu/Deba', 15, 161, 10.2114, 11.3856, 1),
 (157855, 'Somewhere else', 15, 161, 10.2114, 11.3856, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157385, 'Abakaliki', 11, 161, 6.3236, 8.1131, 1),
 (157386, 'Afikpo North', 11, 161, 5.8911, 7.9333, 1),
 (157387, 'Afikpo South', 11, 161, 5.7811, 7.8522, 1),
@@ -151674,7 +151674,7 @@ INSERT INTO c_cities VALUES
 (157395, 'Ohaukwu', 11, 161, 6.5811, 7.9511, 1),
 (157856, 'Somewhere else', 11, 161, 6.5811, 7.9511, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157275, 'Bauchi LGA', 5, 161, 10.3158, 9.8442, 1),
 (157276, 'Bogoro', 5, 161, 9.6811, 9.6011, 1),
 (157277, 'Alkaleri', 5, 161, 10.2667, 10.3333, 1),
@@ -151696,7 +151696,7 @@ INSERT INTO c_cities VALUES
 (157293, 'Zaki', 5, 161, 12.3333, 10.3333, 1),
 (157857, 'Somewhere else', 5, 161, 12.3333, 10.3333, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157571, 'Danja', 20, 161, 11.4583, 7.5583, 1),
 (157572, 'Daura', 20, 161, 13.0333, 8.3167, 1),
 (157573, 'Katsina', 20, 161, 12.9908, 7.6018, 1),
@@ -151733,7 +151733,7 @@ INSERT INTO c_cities VALUES
 (157604, 'Sandamu', 20, 161, 12.9511, 8.2322, 1),
 (157858, 'Somewhere else', 20, 161, 12.9511, 8.2322, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157347, 'Calabar', 9, 161, 4.9757, 8.3417, 1),
 (157348, 'Ikom', 9, 161, 5.9617, 8.7211, 1),
 (157349, 'Ogoja', 9, 161, 6.6547, 8.7981, 1),
@@ -151753,7 +151753,7 @@ INSERT INTO c_cities VALUES
 (157363, 'Yala', 9, 161, 6.7111, 8.6533, 1),
 (157859, 'Somewhere else', 9, 161, 6.7111, 8.6533, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157258, 'Awka', 4, 161, 6.2105, 7.0722, 1),
 (157259, 'Idemili', 4, 161, 6.1011, 6.8958, 1),
 (157260, 'Nnewi', 4, 161, 6.0167, 6.9167, 1),
@@ -151773,7 +151773,7 @@ INSERT INTO c_cities VALUES
 (157274, 'Oyi', 4, 161, 6.2511, 6.8422, 1),
 (157860, 'Somewhere else', 4, 161, 6.2511, 6.8422, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157364, 'Oshimili South', 10, 161, 6.1989, 6.7297, 1),
 (157365, 'Sapele', 10, 161, 5.8941, 5.6767, 1),
 (157366, 'Ugheli', 10, 161, 5.4958, 6.0025, 1),
@@ -151797,7 +151797,7 @@ INSERT INTO c_cities VALUES
 (157384, 'Ukwuani', 10, 161, 5.8522, 6.4111, 1),
 (157861, 'Somewhere else', 10, 161, 5.8522, 6.4111, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157678, 'Bida', 26, 161, 9.0833, 6.0167, 1),
 (157679, 'Bosso', 26, 161, 9.6511, 6.5111, 1),
 (157680, 'Chanchaga', 26, 161, 9.5611, 6.5811, 1),
@@ -151826,7 +151826,7 @@ INSERT INTO c_cities VALUES
 (157703, 'Wushishi', 26, 161, 9.7311, 6.0511, 1),
 (157862, 'Somewhere else', 26, 161, 9.7311, 6.0511, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157396, 'Benin City', 12, 161, 6.335, 5.603, 1),
 (157397, 'Egor', 12, 161, 6.3725, 5.5811, 1),
 (157398, 'Ekpoma', 12, 161, 6.7428, 6.0792, 1),
@@ -151845,7 +151845,7 @@ INSERT INTO c_cities VALUES
 (157411, 'Uhunmwonde', 12, 161, 6.495, 5.8842, 1),
 (157863, 'Somewhere else', 12, 161, 6.495, 5.8842, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157785, 'Jalingo', 34, 161, 8.8917, 11.3667, 1),
 (157786, 'Takum', 34, 161, 7.2667, 9.9833, 1),
 (157787, 'Wukari', 34, 161, 7.85, 9.7833, 1),
@@ -151864,7 +151864,7 @@ INSERT INTO c_cities VALUES
 (157800, 'Zing', 34, 161, 8.9833, 11.75, 1),
 (157864, 'Somewhere else', 34, 161, 8.9833, 11.75, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157204, 'Yola North', 2, 161, 9.2312, 12.4647, 1),
 (157205, 'Yola South', 2, 161, 9.2033, 12.4853, 1),
 (157206, 'Demsa', 2, 161, 9.4533, 12.1528, 1),
@@ -151888,7 +151888,7 @@ INSERT INTO c_cities VALUES
 (157225, 'Toungo', 2, 161, 8.1189, 12.0428, 1),
 (157865, 'Somewhere else', 2, 161, 8.1189, 12.0428, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157704, 'Akure', 28, 161, 7.25, 5.2, 1),
 (157705, 'Iju/Itaogbolu', 28, 161, 7.4122, 5.2811, 1),
 (157706, 'Okitipupa', 28, 161, 6.5, 4.7833, 1),
@@ -151910,7 +151910,7 @@ INSERT INTO c_cities VALUES
 (157722, 'Ose', 28, 161, 6.9311, 5.7811, 1),
 (157866, 'Somewhere else', 28, 161, 6.9311, 5.7811, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157723, 'Ede', 29, 161, 7.7333, 4.4333, 1),
 (157724, 'Ife', 29, 161, 7.4833, 4.5667, 1),
 (157725, 'Ilesa', 29, 161, 7.6333, 4.7333, 1),
@@ -151937,7 +151937,7 @@ INSERT INTO c_cities VALUES
 (157746, 'Orolu', 29, 161, 7.9211, 4.4522, 1),
 (157867, 'Somewhere else', 29, 161, 7.9211, 4.4522, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157121, 'Abeokuta South', 27, 161, 7.1475, 3.3619, 1),
 (157122, 'Ado-Odo/Ota', 27, 161, 6.6853, 3.2304, 1),
 (157085, 'Agbara-Igbesan', 27, 161, 6.5034, 3.1021, 1),
@@ -151961,7 +151961,7 @@ INSERT INTO c_cities VALUES
 (157140, 'Remo North', 27, 161, 7.0011, 3.7258, 1),
 (157868, 'Somewhere else', 27, 161, 7.0011, 3.7258, 0);
 
-INSERT INTO c_cities VALUES
+INSERT INTO c_cities (id, name, state_id, country_id, latitude, longitude, city_rank) VALUES
 (157169, 'Eleme', 32, 161, 4.7833, 7.1167, 1),
 (157170, 'Ikwerre', 32, 161, 4.9333, 6.9167, 1),
 (157171, 'Obio-Akpor', 32, 161, 4.8197, 7.0253, 1),
