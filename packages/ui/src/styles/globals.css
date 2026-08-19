@@ -14,24 +14,29 @@
     from {
       height: 0;
     }
+
     to {
       height: var(--radix-accordion-content-height);
     }
   }
+
   @keyframes accordion-up {
     from {
       height: var(--radix-accordion-content-height);
     }
+
     to {
       height: 0;
     }
   }
 
   /* Define Inter as the default sans-serif font */
-  --font-sans: var(--font-inter), sans-serif;
+  --font-sans: var(--font-inter),
+  sans-serif;
 
   /* Define Gabarito as a separate custom font family */
-  --font-firasans: var(--font-firasans), sans-serif;
+  --font-firasans: var(--font-firasans),
+  sans-serif;
 
   --shadow-bullet: var(--shadow-bullet);
   --shadow-bullet-hover: 0px 0px 6px 0px rgba(84, 160, 255, 0.5);
@@ -142,15 +147,15 @@
 @layer base {
   :root {
     /* --background: rgb(251 246 250); */
-    --background: rgb(255 255 255);
+    --background: #f3f6f4;
     --background-2: rgb(246, 246, 246);
-    --foreground: rgb(9 9 11);
-    --card: rgb(255 255 255);
-    --card-foreground: rgb(9 9 11);
-    --popover: rgb(255 255 255);
-    --popover-foreground: rgb(9 9 11);
-    --secondary: rgb(0 226 135);
-    --secondary-foreground: rgb(25 78 57);
+    --foreground: #000307;
+    --card: #f3f6f4;
+    --card-foreground: #000307;
+    --popover: #f3f6f4;
+    --popover-foreground: #000307;
+    --secondary: #000307;
+    --secondary-foreground: #ffffff;
     --muted: rgb(244 244 245);
     --muted-foreground: rgb(113 113 122);
     --accent: rgb(244 244 245);
@@ -174,11 +179,11 @@
     --radius: 0.5rem;
 
     /* colors */
-    --primary: rgb(36, 101, 75);
-    --primary-accent: rgb(26, 91, 65);
-    --primary-foreground: rgb(255 255 255);
-    --purple: rgb(151, 71, 255);
-    --purple-accent: rgb(138 66 232);
+    --primary: #000307;
+    --primary-accent: #a5b244;
+    /* a darker accent */
+    --primary-foreground: #f3f6f4;
+    /* purple removed */
     --pink: rgb(219 11 98);
     --pink-accent: rgb(193 12 88);
     --green: rgb(0, 154, 73);
