@@ -11,7 +11,7 @@ import { ReactNode } from "react";
  */
 export function OdiUpLogo() {
   return (
-    <div className="flex items-center gap-4 text-primary w-full">
+    <div className="flex items-center gap-2 text-primary w-full">
       <LogoIcon className="size-8 shrink-0" />
       <p className="text-[24px] font-semibold hidden md:block w-full text-center md:text-left">
         OdiUp.
