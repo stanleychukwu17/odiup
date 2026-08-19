@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	// _ "odiup/api/docs"
+	_ "odiup/api/docs"
 	"odiup/api/internal/config"
 	"odiup/api/internal/db/queries"
 	"odiup/api/internal/logger"
