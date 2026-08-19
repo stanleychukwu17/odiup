@@ -94,18 +94,6 @@ func (q *Queries) GetCountryByID(ctx context.Context, id int16) (CCountry, error
 	return i, err
 }
 
-const getNigeriaZoneByID = `-- name: GetNigeriaZoneByID :one
-SELECT id, name, state_ids FROM c_zones_nigeria
-WHERE id = $1 LIMIT 1
-`
-
-func (q *Queries) GetNigeriaZoneByID(ctx context.Context, id int16) (CZonesNigerium, error) {
-	row := q.db.QueryRow(ctx, getNigeriaZoneByID, id)
-	var i CZonesNigerium
-	err := row.Scan(&i.ID, &i.Name, &i.StateIds)
-	return i, err
-}
-
 const getRegionByID = `-- name: GetRegionByID :one
 SELECT id, name FROM c_regions
 WHERE id = $1 LIMIT 1
@@ -119,7 +107,7 @@ func (q *Queries) GetRegionByID(ctx context.Context, id int16) (CRegion, error) 
 }
 
 const getStateByID = `-- name: GetStateByID :one
-SELECT id, name, country_id, country_code, latitude, longitude, senatorial_districts_count, federal_constituencies_count, lgas_count, state_constituencies_count, wards_count, polling_units_count FROM c_states
+SELECT id, name, country_id, country_code, latitude, longitude FROM c_states
 WHERE country_id = $1 AND id = $2 LIMIT 1
 `
 
@@ -138,18 +126,12 @@ func (q *Queries) GetStateByID(ctx context.Context, arg GetStateByIDParams) (CSt
 		&i.CountryCode,
 		&i.Latitude,
 		&i.Longitude,
-		&i.SenatorialDistrictsCount,
-		&i.FederalConstituenciesCount,
-		&i.LgasCount,
-		&i.StateConstituenciesCount,
-		&i.WardsCount,
-		&i.PollingUnitsCount,
 	)
 	return i, err
 }
 
 const getStatesByCountryID = `-- name: GetStatesByCountryID :many
-SELECT id, name, country_id, country_code, latitude, longitude, senatorial_districts_count, federal_constituencies_count, lgas_count, state_constituencies_count, wards_count, polling_units_count FROM c_states
+SELECT id, name, country_id, country_code, latitude, longitude FROM c_states
 WHERE country_id = $1
 ORDER BY name ASC
 `
@@ -170,12 +152,6 @@ func (q *Queries) GetStatesByCountryID(ctx context.Context, countryID int16) ([]
 			&i.CountryCode,
 			&i.Latitude,
 			&i.Longitude,
-			&i.SenatorialDistrictsCount,
-			&i.FederalConstituenciesCount,
-			&i.LgasCount,
-			&i.StateConstituenciesCount,
-			&i.WardsCount,
-			&i.PollingUnitsCount,
 		); err != nil {
 			return nil, err
 		}
@@ -228,31 +204,6 @@ func (q *Queries) ListCountries(ctx context.Context) ([]CCountry, error) {
 			&i.Emoji,
 			&i.EmojiUnicode,
 		); err != nil {
-			return nil, err
-		}
-		items = append(items, i)
-	}
-	if err := rows.Err(); err != nil {
-		return nil, err
-	}
-	return items, nil
-}
-
-const listNigeriaZones = `-- name: ListNigeriaZones :many
-SELECT id, name, state_ids FROM c_zones_nigeria
-ORDER BY name ASC
-`
-
-func (q *Queries) ListNigeriaZones(ctx context.Context) ([]CZonesNigerium, error) {
-	rows, err := q.db.Query(ctx, listNigeriaZones)
-	if err != nil {
-		return nil, err
-	}
-	defer rows.Close()
-	var items []CZonesNigerium
-	for rows.Next() {
-		var i CZonesNigerium
-		if err := rows.Scan(&i.ID, &i.Name, &i.StateIds); err != nil {
 			return nil, err
 		}
 		items = append(items, i)

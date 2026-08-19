@@ -57,30 +57,18 @@ type CRegion struct {
 }
 
 type CState struct {
-	ID                         int16          `json:"id"`
-	Name                       string         `json:"name"`
-	CountryID                  int16          `json:"country_id"`
-	CountryCode                string         `json:"country_code"`
-	Latitude                   pgtype.Numeric `json:"latitude"`
-	Longitude                  pgtype.Numeric `json:"longitude"`
-	SenatorialDistrictsCount   int32          `json:"senatorial_districts_count"`
-	FederalConstituenciesCount int32          `json:"federal_constituencies_count"`
-	LgasCount                  int32          `json:"lgas_count"`
-	StateConstituenciesCount   int32          `json:"state_constituencies_count"`
-	WardsCount                 int32          `json:"wards_count"`
-	PollingUnitsCount          int32          `json:"polling_units_count"`
+	ID          int16          `json:"id"`
+	Name        string         `json:"name"`
+	CountryID   int16          `json:"country_id"`
+	CountryCode string         `json:"country_code"`
+	Latitude    pgtype.Numeric `json:"latitude"`
+	Longitude   pgtype.Numeric `json:"longitude"`
 }
 
 type CSubregion struct {
 	ID       int16  `json:"id"`
 	Name     string `json:"name"`
 	RegionID int16  `json:"region_id"`
-}
-
-type CZonesNigerium struct {
-	ID       int16   `json:"id"`
-	Name     string  `json:"name"`
-	StateIds []int16 `json:"state_ids"`
 }
 
 type File struct {
